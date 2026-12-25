@@ -1,0 +1,199 @@
+# Routing judge packet
+
+You are judging which skill an AI agent should pick for each request. You see only the listing below.
+For each request, answer with the one skill name from the listing that fits best. Answer as JSON:
+`{ "R01": "skill-name", "R02": "skill-name", ... }`. Answer every request. Use only names from the listing.
+
+## The skill listing
+
+- accessibility-audit: Audits a build or prototype against WCAG 2.2 AA by hand: keyboard, focus, names, contrast, zoom, target size, motion, errors, words. Says what each problem stops a person doing and what was not tested. Use for "is this accessible", "check the contrast", "does this work by keyboard". Do NOT use to run scenarios (exploratory-qa), try the job as a persona (persona-uat), critique a design (design-lens-review) or file findings (tests-to-bugs).
+- behavioural-read: Reads a decision, price, offer or nudge for perceived value and framing, sets credible alternatives beside the obvious one (one that looks irrational) and designs the smallest honest test. Use for "behavioural read", "how will people see this price", "a cheaper way to change this behaviour", "reframe this". Do NOT use for a full council decision (convene-council), the business case (leadership-review) or a screen's usability (design-lens-review).
+- build-basis: Step in story-to-tests: lists every promise a story and its PRD make, each claim quoted, shown or derived from a dated source, with the conflicts and silences between sources. Use for "build the basis for STORY-001", "list the claims in this story", "what does this story promise". Do NOT use to find a story's gaps (check-basis), to write test scenarios (write-scenarios) or to run the whole chain (story-to-tests).
+- build-personas: Builds evidence-based personas: segments the market as a grid, labels every line evidence, inference or assumption, tests for distinctness, realism and safety, and derives the panel, test personas, buyer and blocker seats and an anti-persona. Use for "build our personas", "who are our users", "turn these interviews into personas", "refresh the personas". Do NOT use for set-up (start-here) or a panel's verdict on a design (user-panel-review).
+- build-vertical: Writes an industry starter for a field none of the shipped ones cover: who buys and uses, segments, risks and rules, metrics and vocabulary, each cited, dated and checked. Use for "there's no starter for my industry", "teach the factory about logistics", "set it up for my sector", "what rules apply in our field". Do NOT use to research one idea (research-brief), to review one PRD's risks (risk-register) or for users (build-personas).
+- check-basis: Step in story-to-tests: a fresh reader checks a test basis against the story and PRD for missed, unsupported, wrong and stale claims, then puts each criterion through five gap lenses and proposes a criterion or a question for each gap. Use for "check this basis", "what is this story missing", "find the gaps before build". Do NOT use to grade a finished output (verify-before-send), to grill a PRD (grill-me) or to rewrite a story (prd-to-stories).
+- check-factory: The weekly checkup: reads the record back, asks for outcomes on calls past their check date, flags stale personas, stuck ideas and corrections seen twice, and proposes autonomy promotions. Use for "run the checkup", "what's overdue", "did our calls hold", "can the factory do more on its own". Do NOT use to move an idea on (use run-the-line), to score a release's metrics (use metrics-review) or to rebuild personas (use build-personas).
+- code-qa: Reads a repo or a change, without touching it, to show which acceptance criteria its tests cover, which they miss, and whether an approved test was loosened. Drafts the missing tests for engineers. Use for "which criteria have no tests", "what does this change put at risk", "review the tests on this PR", "which test would have caught this". Do NOT use to write a story's scenarios (story-to-tests) or to sort results into bugs (tests-to-bugs).
+- competitor-watch: Keeps a standing watch on a short list of rivals' public pages and reports only what changed since last time, each change dated, linked and read against your strategy and open bets. Use for "what are competitors up to", "has their pricing changed", "check on our rivals", "run the competitor watch". Do NOT use for a one-off deep study (research-brief), for why customers chose a rival (win-loss) or to scan for new problems (signal-radar).
+- convene-council: The chair: seats user personas, design lenses, leadership seats and the behavioural read on one decision, runs one to three rounds, names the clashes, resolves them and writes the decision. Use for "convene the council", "pressure-test this decision", "what would the council say", "get the panel to argue it out". Do NOT use to take one idea to Go, Not yet or No; use idea-to-verdict. Do NOT use to question a plan one step at a time; use grill-me.
+- decision-log: Keeps the decision record: reads what was decided (reversed first) before a call, writes one file per decision, and on a reversal marks the old file and lists everything that cites it. Use for "record this decision", "what have we already decided about this", "we're reversing DEC-004", "log that we changed our mind". Do NOT use to reach a decision by panel (convene-council) or questioning (grill-me), or for the weekly read-back (check-factory).
+- design-lens-review: Reviews a prototype, design, screenshot or live build through three to five design lenses, such as usability and accessibility, each run apart, with verdicts, clashes and ranked changes. Use for "review this design", "critique these screens", "run the design lenses on DES-001". Do NOT use for how users would take it (user-panel-review), to settle a decision (convene-council) or for a release check (accessibility-audit or persona-uat).
+- discovery-wayfinder: Charts a theme too big for one session as a map of decisions, then settles them one a session, so the thread is never lost between sittings. Use for "this is too big to work out in one go", "map out what we need to decide", "where do we even begin on this theme", "pick up the map". Do NOT use for a plan one sitting can settle (grill-me), a cited brief on one question (research-brief) or a Go on one idea (idea-to-verdict).
+- domain-model: Writes a PRD's domain model: one word, one meaning, invariants walked with worked numbers, events and edges, checked against every rule already written, each break raised as a question for the owner. Use for "model the domain", "walk the numbers on this PRD", "check the invariants", "does this break a rule we have". Do NOT use to pressure-test the PRD (grill-me), to write it (write-prd) or to grade a document (verify-before-send).
+- drive: Turns a rambling or dictated request into a short contract (goal, scope, done criteria, constraints, what waits for you), plays it back for a yes, then does the work with the right skills, checks it and hands back the result. Use for "just sort it", "take this and run with it", "here's a voice note", "/drive". Do NOT use when one skill owns the job (use it, or ask factory-compass) or to move an idea down the line (use run-the-line).
+- exploratory-qa: Runs a release's approved test scenarios on one named build, keeps evidence, then explores around them in short timed sessions aimed at the riskiest parts. Use for "test this build", "run the scenarios", "try to break it", "poke around for bugs". Do NOT use to write scenarios (story-to-tests), try it as a user would (persona-uat), check access needs (accessibility-audit) or rate and file what was found (tests-to-bugs).
+- factory-compass: The front door: reads the workspace, points a request at the single skill or brief chain of skills that suits it, and offers to start it. Explains the factory in two minutes. Use for "where do I start", "which skill for this", "what can the factory do", "I'm new to this". Do NOT use when the job is already named (go to that skill), for a messy request you want done (use drive), or to set up a workspace (use start-here).
+- feedback-to-idea: Turns raw signal (notes, transcripts, tickets, reviews, CSVs) into one de-duplicated idea with problem, hypothesis, success metric and sources, or attaches it to the idea that already covers it. Trigger on "turn this feedback into an idea", "is this already an idea", "log this signal", "sweep the signals folder". Do NOT use to research an idea; use research-brief. Do NOT use to decide on an idea; use idea-to-verdict.
+- grill-me: Questions you on a plan, decision or design one turn at a time, proposing an answer to each, and keeps going until no branch is left open. PRD mode writes the grill record and amends the PRD. Use for "grill me", "poke holes in this plan", "stress-test my PRD", "interview me on this decision". Do NOT use for a panel verdict on a decision (convene-council), to write the PRD in the first place (write-prd) or to cut it into stories (prd-to-stories).
+- groom-epic: Rewrites an epic (a parent item in a tracker, or a release in files) so someone new can read it top to bottom: what, why, who for, what done means, and the decisions that shaped it. Use for "tidy this epic", "this parent ticket is a mess", "write a definition of done for the release", "give this epic a better title". Do NOT use to write the spec (write-prd), cut or groom stories (prd-to-stories) or record a decision (decision-log).
+- idea-to-verdict: Takes one idea to a verdict: grooms it, de-duplicates it, gathers cited evidence for and against, convenes the council and records Go, Not yet or No as a decision with what would change it. Use for "is this idea worth doing", "take IDEA-004 to a verdict", "should we build this", "go or no-go on this". Do NOT use for raw feedback with no idea yet; use feedback-to-idea. Do NOT use for a decision that is not about one idea; use convene-council.
+- launch-pack: Builds the pack for a release worth more than notes: announcement, one-pager, a sheet for support and sales, and a rollout list, sized to what shipped. Use for "plan the launch", "write the announcement", "make a one-pager for this feature", "get sales and support ready". Do NOT use for release notes or a withdrawal notice (release-notes), to check a document before it goes out (verify-before-send) or to measure the result (metrics-review).
+- leadership-review: Tests an idea, PRD, price or plan against the leadership seats by role (finance, engineering, sales and the rest), each in its own pass, and returns verdicts, clashes and ranked changes. Use for "leadership review", "can we sell, support and fund this", "what would finance say", "pressure-test the business case". Do NOT use for a full council decision (convene-council), one idea's Go or No (idea-to-verdict) or a screen (design-lens-review).
+- log-correction: Turns what a person fixed in a skill's output into a correction line for that skill, checks whether it was seen before and, on a second sighting, drafts the check that stops a third. Changes nothing without a yes. Use for "that output was wrong, here's the fix", "log this correction", "the skill got it wrong", "report this skill". Do NOT use to grade an output (verify-before-send) or for the weekly sweep of corrections (check-factory).
+- metrics-review: Reads a release's success metrics back against real data and gives a one-page scorecard: hit, missed, too early or cannot be measured, and the one thing to do next. Use for "did it work", "review the metrics", "how did the pilot do against its targets", "run the monthly metrics review". Do NOT use to set targets (write-prd), to gather outside evidence (research-brief) or to chase every overdue call in the record (check-factory).
+- persona-uat: Lets each persona a release touches try to get their own job done on the working build, each run apart with every action and screen logged, to find confusing words and dead ends. Use for "run UAT with the personas", "can a new guide finish this", "try the app as our users". Do NOT use to judge a design or decision (user-panel-review), to run test scenarios (exploratory-qa) or for access standards (accessibility-audit).
+- prd-to-prototype: Builds a clickable HTML prototype from a PRD and its stories: every flow and every state, planned before it is built, opening from the file system with no build step or network. Use for "prototype this PRD", "mock up every state", "make the PRD clickable". Do NOT use to review a design (design-lens-review or user-panel-review), to cut a PRD into stories (prd-to-stories) or to build a version that really works (stories-to-build).
+- prd-to-stories: Cuts a grilled PRD into vertical slices sized S or M, each with tagged Given/When/Then criteria, an examples table and a build brief for engineers and coding agents, each source-checked against the PRD. Use for "write the stories", "cut this PRD into stories", "re-cut these layer stories", "groom this story". Do NOT use to write the PRD (write-prd), to settle its open questions (grill-me) or to derive test cases from a story (story-to-tests).
+- release-notes: Turns what shipped in a release into short notes for customers, the team and support, all from one table of what really went out. Use for "write the release notes", "we shipped this, tell people", "what's new in this release", "tell customers we're withdrawing this". Do NOT use for an announcement, one-pager or sales sheet (launch-pack), to turn test results into bugs or a verdict (tests-to-bugs) or to see whether it worked (metrics-review).
+- research-brief: Writes a research brief on an idea or topic from five perspectives, every claim cited and checked at its source, gaps named, and the brief linked from the idea. Trigger on "research this idea", "give me a researched brief on X", "what does the evidence say about", "look at this from every angle". Do NOT use to log new feedback; use feedback-to-idea. Do NOT use for a Go, Not yet or No call; use idea-to-verdict.
+- review-pack: Builds a short decision pack for a leadership or roadmap review: a front page, then one page a decision with the recommendation, evidence, cost, case against and what happens if nobody decides. Use for "I'm in front of the execs on Thursday", "prep the quarterly review", "what should leadership decide". Do NOT use to get the leadership view (leadership-review), to win one person over (stakeholder-case) or to launch a release (launch-pack).
+- risk-register: Keeps a risk register for a PRD, release or process: each risk pinned to a named flow and rated on fixed scales, with the control that covers it (or "no control"), who owns it and when to look again. Use for "risk review this PRD", "what could go wrong with payments here", "build a risk register", "is this safe to release". Do NOT use to pressure-test the PRD (grill-me), to write it (write-prd) or for a seat-by-seat challenge (leadership-review).
+- run-the-line: The chief: reads where an idea stands from its files, works the next station through that station's skill, has a separate pass grade the output, and applies the gate. Use for "run the line on IDEA-002", "what's next for this idea", "keep it moving", "where is it all up to". Do NOT use to do one station's job by name (use write-prd, prd-to-stories and the rest), to find a skill (use factory-compass) or for the weekly read-back (use check-factory).
+- signal-radar: Scans inside and public sources for signal: either for and against one idea, or across the backlog to find problems nobody has logged. Every item is linked and rated 1 to 5. Use for "find signal for this idea", "what are we missing", "scan for gaps", "run the radar". Do NOT use to log feedback you already hold (feedback-to-idea), for a full cited brief (research-brief) or to follow named rivals (competitor-watch).
+- stakeholder-case: Works out the real people a decision touches: what each wants, was told and stands to lose, then drafts a one-page memo and the order to talk to them before the meeting. Use for "who do I need to bring round", "help me get buy-in for this", "who will push back", "write the memo for this decision". Do NOT use for a simulated panel (convene-council, leadership-review) or to record a decision already made (decision-log).
+- start-here: The onboarding journey: a ten-minute tour of the line on a worked example, then set-up of a workspace with context, personas, line and gate, then a first real idea taken to a graded PRD, then the autonomy ladder. Use for "I'm new, where do I start", "set up the factory", "give me the tour", "onboard my team", "how do I level up". Do NOT use to route one request (factory-compass) or to build personas alone (build-personas).
+- stories-to-build: Hands ready stories to a coding agent or a team with a one-page build brief, tracks the build, checks it and links it back to each story. Also builds a small working prototype app. Use for "build these stories", "hand this to the coding agent", "give the team the build brief", "is the build done". Do NOT use for clickable screens (prd-to-prototype), cutting stories (prd-to-stories) or testing a build (exploratory-qa).
+- story-to-tests: Turns each story into a test basis: the claims the story and its PRD make, the gaps a tester would find, and scenarios with expected values, checked by a fresh reader. Use for "write the tests for this story", "is this story ready to test", "build the test basis for STORY-003", "what should we test". Do NOT use to cut or fix stories (prd-to-stories), to grade a document (verify-before-send) or to turn test results into bugs (tests-to-bugs).
+- strategy-frameworks: Turns a big strategic question into an argument: splits it into parts, applies one or two well-known frameworks using sourced facts only, and ends on one claim with what would prove it wrong. Use for "where should we play next", "why is this stuck", "how attractive is this market", "run a five forces". Do NOT use to score one idea (idea-to-verdict), watch rivals (competitor-watch) or gather evidence (research-brief).
+- tests-to-bugs: Turns test results into bugs, improvements and questions, each held against the rule that says what should happen, then gives a Red, Amber or Green release verdict. Use for "turn these results into bugs", "bug or just an improvement", "can we release this", "retest the fix". Do NOT use to write the scenarios (story-to-tests), to hunt for faults (exploratory-qa) or to map criteria to code tests (code-qa).
+- user-panel-review: Puts a design, decision or live build before the user panel, each persona run apart: would they accept it, adopt it, still use it after a week, survive their worst day with it? Proto-personas marked. Use for "what would our users say", "test this with the personas", "run the user panel on DES-001". Do NOT use for design principles (design-lens-review), settling a decision (convene-council) or UAT sign-off on a release (persona-uat).
+- verify-before-send: The grader: an independent check of any output before it moves on or goes out. Traces and recomputes every number, checks claims at source, lists hidden assumptions and checks the destination, then grades pass or fail and sets the light. Trigger on "verify these numbers", "grade this", "is this safe to share", "check this before I send it". Do NOT use to challenge a plan's thinking (use grill-me) or to test the product (use exploratory-qa).
+- wiki-ingest: Reads a source once and weaves what it teaches into the product brain: short linked pages, each line showing where it came from, with disagreements kept side by side. Use for "add this to the brain", "read this report into our wiki", "file these interview notes so we remember them", "start a product brain". Do NOT use to turn feedback into an idea (use feedback-to-idea) or to ask the brain something (use wiki-query).
+- wiki-lint: The brain's regular tidy: finds broken links, pages nobody can reach, lines with no source, old pages, two pages for one thing and claims that now conflict, fixes the safe ones and proposes the rest. Use for "tidy the brain", "check the wiki for broken links", "is the brain out of date", "clean up our notes pages". Do NOT use for the weekly look at calls and personas (use check-factory) or to add a source (use wiki-ingest).
+- wiki-query: Answers a question from the product brain in plain words, with links to where each point came from, says what the brain does not hold and which source would fill the gap, and offers to keep the answer. Use for "what do we know about X", "what does the brain say", "have we heard this before", "remind me what customers said on X". Do NOT use for new research (use research-brief) or to add a source (use wiki-ingest).
+- win-loss: Finds out why customers chose you or somebody else, from a CSV of closed deals and any notes. Tests each recorded reason, counts the patterns and suggests who to interview. Use for "why are we losing deals", "win-loss review", "why did they pick a competitor", "is it really the price". Do NOT use to score a release (metrics-review), to log one customer's feedback (feedback-to-idea) or to track a rival's pages (competitor-watch).
+- write-prd: Writes a PRD from a groomed idea, a research brief or a problem statement: problem, users from the persona panel, goals and success metrics with baselines, scope and non-scope, rules and open questions, with a test and a kill signal for every stage. Use for "write the PRD", "draft the spec for this idea", "turn IDEA-002 into a PRD". Do NOT use to pressure-test a PRD (grill-me) or to cut one into stories (prd-to-stories).
+- write-scenarios: Step in story-to-tests: writes a story's test scenarios from its checked basis, one check each, a positive and a negative for every breakable claim, every expected value from the story, PRD or a worked example. Use for "write the scenarios", "turn this basis into test cases", "what are the negative tests for STORY-001". Do NOT use for listing claims (build-basis), to find gaps (check-basis) or to turn results into bugs (tests-to-bugs).
+- write-skill: Writes a new skill for this factory to its standard: asks first whether it should exist, then drafts it, tries it on a real task and checks it. For contributors. Use for "make a skill that does X", "turn this way of working into a skill", "add a skill to the factory", "I keep repeating this prompt". Do NOT use to find an existing skill (factory-compass), to fix a wrong output (log-correction) or for an industry starter (build-vertical).
+
+## The requests
+
+- R01: I've just installed this. Where do I begin?
+- R02: Set up a workspace for my product, a scheduling app for dental clinics.
+- R03: Show me how the whole thing works on the example before I commit to anything.
+- R04: I've got a feature request from sales and no idea which of your tools to use for it.
+- R05: Which skill should I use to turn a PRD into tickets?
+- R06: Explain in two minutes what this factory actually is.
+- R07: ok so basically we keep getting complaints about refunds and I think maybe we need a policy page or something, also the finance team is annoyed, can you sort it out and come back to me with something
+- R08: Here's a voice note transcript of what I want done this afternoon. Turn it into a plan and do it.
+- R09: Build personas from these twelve interview transcripts.
+- R10: I have no research yet. Help me write down who our users probably are, and how to check.
+- R11: Our old persona deck is in signals/. Bring those personas up to standard and tell me what's missing.
+- R12: Run the line on IDEA-004.
+- R13: What's the next station for the onboarding idea? Do it.
+- R14: Take this idea through whatever comes next, with the grader after each step.
+- R15: Do the weekly checkup: anything stale, stuck or overdue?
+- R16: Which calls in the track record are past their check date?
+- R17: Has any station earned a promotion to Green?
+- R18: Turn these support tickets into an idea, unless we already have one for it.
+- R19: A customer emailed asking for bulk export. Log it against the right idea.
+- R20: Sweep the new files in signals/ and file them as ideas.
+- R21: Research the market for offline mode before we decide anything.
+- R22: I need a cited brief on why trial users churn, from several angles.
+- R23: What does the evidence say about usage-based pricing for tools like ours? Cite everything.
+- R24: Should we build IDEA-003? Give me a verdict.
+- R25: Take the group bookings idea through evidence and the council to Go, Not yet or No.
+- R26: Pressure-test our decision to drop the free tier with a panel of users and leaders.
+- R27: Convene a council on whether to move payouts to weekly.
+- R28: Get the personas, the design lenses and the finance seat to argue about this pricing change.
+- R29: Write the PRD for calendar sync.
+- R30: Turn this one-page brief into a proper spec with goals, metrics and scope.
+- R31: We have a Go on IDEA-006. Draft the requirements document.
+- R32: Grill me on this plan, one question at a time.
+- R33: Interrogate PRD-002 until every open branch is closed, and update it.
+- R34: I'm about to decide on a pricing model. Poke holes in my thinking.
+- R35: Cut PRD-002 into user stories.
+- R36: Break this spec into vertical slices with acceptance criteria and a brief for the coding agent.
+- R37: Re-cut these stories: they're too big and engineers can't estimate them.
+- R38: Check this board update before I send it: are the numbers right?
+- R39: Grade the research brief against its definition of done.
+- R40: Fact-check every claim in this announcement draft against its sources.
+- R41: I have a rough idea and want someone to challenge my assumptions before I write anything.
+- R42: I want a decision on whether this idea is worth pursuing, not a debate.
+- R43: Before writing the PRD, find out what users and competitors say about guide payouts.
+- R44: A new review contradicts how we describe our power users. What should change?
+- R45: I don't know what to do next with this idea; what does the factory suggest?
+- R46: Our personas are three months old. Are any of them stale?
+- R47: Before we write any tests, take STORY-004 and give me its test basis, gaps and scenarios in one go.
+- R48: Run the test-basis station on every story under PRD-001.
+- R49: Our stories are approved. What still needs testing, and what did the stories leave open?
+- R50: List every claim STORY-007 and its PRD make, with where each one comes from. Just the list, no gaps yet.
+- R51: What exactly does this story promise? I want each promise quoted from its source.
+- R52: Here is a basis someone built for STORY-002. Check it against the story and the PRD and tell me what it missed.
+- R53: Find the gaps this story's acceptance criteria leave open: refusals, edges, two people at once.
+- R54: Turn this checked basis into test scenarios with exact expected values.
+- R55: Write the Given, When, Then test cases for STORY-011 from its basis, one check per scenario.
+- R56: Model the terms and rules in PRD-001 and walk the numbers through every case where two bookings land at once.
+- R57: Does anything in this spec break when money or seats move? Check the invariants with worked numbers.
+- R58: The PRD uses 'departure' in two ways, I think. Pin down one meaning per term before we design.
+- R59: What could go wrong with payments and safety in this PRD, and who owns each risk?
+- R60: Build the risk register for the refund flow, with controls and review dates.
+- R61: A customer wants us to keep their card number on file in plain text. Draft the reply and log the risk.
+- R62: Make a clickable prototype of PRD-001, every flow and every state, in plain HTML.
+- R63: I need screens for the empty, error and stale states of calendar sync so people can click through them.
+- R64: Review this prototype against usability, accessibility and plain language.
+- R65: Here's a screenshot of our new settings page. Is the design any good, and how would we know?
+- R66: Would our guides and travellers actually use this design after the first week? Ask the personas.
+- R67: Put the new booking flow in front of our user panel and tell me who would quit over it.
+- R68: Should we invest in this at all? Get finance, sales, engineering and support to challenge it.
+- R69: What would legal and security say about this plan before it goes to the exec meeting?
+- R70: People say the wait feels long even though it's fast. What's the cheaper way to change how it feels?
+- R71: Look at our pricing page through behavioural economics: anchoring, defaults, framing.
+- R72: Record that we chose weekly sync over live sync, who decided, and when we check it.
+- R73: We're reversing DEC-004. Mark it, tell me everything that cites it, and log the lesson.
+- R74: The PRD skill keeps writing release dates and I keep deleting them. Log that so it gets fixed.
+- R75: The story skill got this wrong again. Same fix as last week. Make it a check.
+- R76: Convene the full council and decide whether this design goes ahead, with a chair's verdict.
+- R77: Grill the PRD one question at a time until every branch is closed.
+- R78: Grade these test scenarios before I send them to the team.
+- R79: Cut PRD-001 into vertical slices with acceptance criteria.
+- R80: Is IDEA-002 worth building? Get the council's verdict.
+- R81: The six stories are ready. Hand them to the coding agent and tell me when they're built.
+- R82: Give the engineering team one page saying what to build, in what order, and what to leave out.
+- R83: I want a small working app from these two stories, not just screens to click through.
+- R84: Run our agreed scenarios on the new test build, then poke around where it might break.
+- R85: The build is up on the test server. Try to break it.
+- R86: Get our solo guide persona to try connecting a calendar on the working build, without telling them how.
+- R87: Before real users touch the build, could each of our personas finish the job on it?
+- R88: Can someone who only uses a keyboard get through this page?
+- R89: Check the build against WCAG AA and tell me what stops people.
+- R90: Testing's finished and there's a pile of failures. Sort them out and tell me if we can release.
+- R91: The fix is in build 14. Can that bug be closed now?
+- R92: Which of this story's criteria does the test code actually cover?
+- R93: A bug got through last week. Which automated test should have caught it?
+- R94: We shipped calendar sync yesterday. Write up what's new for customers and support.
+- R95: Two items were pulled at the last minute. Make sure the write-up only says what really went out.
+- R96: Sales and support need a one-pager and answers to likely questions before we announce this.
+- R97: How big a launch does this release deserve, and what should we put together for it?
+- R98: The pilot ended. Did double-bookings fall by half, as the PRD said they would?
+- R99: Here's the export from the last eight weeks. Score it against our success metrics.
+- R100: Compare this month's numbers with last month's for the metrics we always watch.
+- R101: Read this report and add what matters to our wiki.
+- R102: File these interview notes so we don't forget them.
+- R103: Start a product brain from my notes folder.
+- R104: What do we already know about refunds?
+- R105: Has any customer told us this before?
+- R106: Remind me what our notes say about that competitor.
+- R107: Our wiki's a mess, can you tidy it?
+- R108: Any broken links or out-of-date pages in the brain?
+- R109: Do any of our brain pages contradict each other?
+- R110: Has anything come in lately that backs up or undercuts IDEA-002?
+- R111: Which customer problems have we never written down?
+- R112: Do a quarterly sweep of reviews and forums against our backlog.
+- R113: Sales say we're too dear. Do these closed accounts bear that out?
+- R114: Here's last quarter's CSV of who signed and who didn't. What decided it?
+- R115: Which customers who left should I ring, and what should I ask?
+- R116: Anything new on the other two firms' sites since last month?
+- R117: Did Trailhaus put its fees up?
+- R118: Every month, tell me if a rival's help pages change.
+- R119: We want to move into schools and I can't see the shape of it.
+- R120: Each meeting on this theme reopens everything we settled.
+- R121: What's the next thing to settle on outfitters?
+- R122: A new starter can't follow our release write-up in the tracker.
+- R123: How will we know this whole release is finished?
+- R124: Half of this parent ticket is out of date.
+- R125: I get 30 minutes with the CEO and finance. What do I bring?
+- R126: Which choices can't wait past this month?
+- R127: Put our open bets on a few pages for the directors.
+- R128: Finance and ops both have to say yes on Thursday. How do I prepare?
+- R129: Who should I speak to first about dropping this feature?
+- R130: Support will hate this. Help me explain it to them.
+- R131: Two directions, one team. Help me argue which.
+- R132: Is this industry worth entering?
+- R133: We agreed the plan in May and nothing has moved. Why?
+- R134: I do this every month; can the factory learn it?
+- R135: I want to contribute my interview method.
+- R136: Package our pricing check so others can run it.
+- R137: We make farm software and none of the starters fit.
+- R138: What does someone new to insurance need to know before building for it?
+- R139: Add travel to the industries.

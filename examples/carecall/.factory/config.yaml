@@ -1,0 +1,23 @@
+# Workspace settings for the CareCall example. Everything in it is invented.
+product: CareCall
+owner: Leila Okoro
+vertical: health-and-care   # a folder in verticals/, or "custom"
+adapters:
+  ideas: files              # files | github-issues | linear | jira | notion
+  docs: files
+  designs: html             # html | penpot | figma
+  metrics: csv              # csv | posthog | amplitude
+teach: false                # true adds a teaching note after each step
+autonomy_level: 1           # 1 copilot, 2 line, 3 trusted stations, 4 factory
+setup_role: designer        # pm | founder | designer | engineer | leader
+# Notes on the line (factory/line.yaml), approved by Leila Okoro on 8 February 2027.
+# - model is off: release 1 has one message, one yes and one stop. No quantities to test.
+# - prototype and design-review are off: the only screen is one question at the front desk,
+#   and this mini example ends at Stories. Leila Okoro draws it before the build.
+# - signal, research and verdict stay required, though a designer may make them optional:
+#   Leila Okoro starts from raw signals, and a verdict without research can never reach Go.
+# Mini cuts, to keep the folder under 30 files:
+# - the panel is two user personas and one test persona. No buyer seat, no anti-persona.
+# - one run record (factory/runs/RUN-2027-02-08-1/run-record.md) holds what a full run splits
+#   into interview, triage, transcripts and audit files.
+# - root decisions from the grill stay in the grill record and the PRD, not in files of their own.

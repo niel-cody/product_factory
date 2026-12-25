@@ -1,0 +1,25 @@
+id,kind,closed,outcome,rival,recorded_reason,note
+D-01,solo guide,2027-01-06,won,SummitSeat,product,Says past clients look for them on Waypoint first
+D-02,solo guide,2027-01-11,lost,Trailhaus,price,Says the other site reads their calendar and ours does not
+D-03,outfitter,2027-01-14,lost,Trailhaus,price,Office types our dates by hand; the other site reads their feed
+D-04,solo guide,2027-01-15,won,Trailhaus,price,Compared 12% with 15%
+D-05,outfitter,2027-01-18,lost,Trailhaus,product,Two double-bookings here in January; moved the week after
+D-06,solo guide,2027-01-20,lost,SummitSeat,price,Asked us twice to match 10%
+D-07,solo guide,2027-01-25,won,SummitSeat,product,Most of their bookings already come from Waypoint
+D-08,solo guide,2027-01-27,lost,SummitSeat,price,
+D-09,outfitter,2027-01-29,lost,SummitSeat,product,Wants one weekly payment for the accountant
+D-10,outfitter,2027-02-01,won,Trailhaus,price,Compared 12% with 15%; does not mind typing dates
+D-11,solo guide,2027-02-03,lost,Trailhaus,product,Wants a site that reads their calendar
+D-12,solo guide,2027-02-05,lost,SummitSeat,support,Waited nine days for an answer about signing up
+D-13,solo guide,2027-02-09,won,SummitSeat,support,We set up the first trip with them on a call
+D-14,outfitter,2027-02-12,lost,Trailhaus,price,Sells team days and wants private departures
+D-15,solo guide,2027-02-15,lost,SummitSeat,other,
+D-16,solo guide,2027-02-17,won,Trailhaus,price,
+D-17,solo guide,2027-03-01,lost,Trailhaus,product,Double-booked here twice since January
+D-18,outfitter,2027-03-03,lost,SummitSeat,price,Wants the full fare up front
+D-19,solo guide,2027-03-08,won,SummitSeat,product,Likes that we check certificates every year
+D-20,solo guide,2027-03-11,lost,SummitSeat,other,Stopped answering
+D-21,solo guide,2027-03-15,won,SummitSeat,support,We answered the same day
+D-22,solo guide,2027-03-18,lost,SummitSeat,price,Met their team at a trade fair and signed that day
+D-23,solo guide,2027-03-23,won,SummitSeat,product,Can move the balance date on long trips
+D-24,outfitter,2027-03-29,won,SummitSeat,other,

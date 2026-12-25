@@ -1,0 +1,53 @@
+node --test test/STORY-029.test.mjs, before STORY-029's code was written. Cut to names, errors and counts.
+not ok 1 - STORY-029 S01: above the button, on a held seat too, the guide reads what marking does
+  error: |-
+    The expression evaluated to a falsy value:
+not ok 2 - STORY-029 S02: marked, then a try that fails: still closed
+  error: 'a button "/This is my Waypoint booking.*09:00 to 13:00/" is on the page'
+  code: 'ERR_ASSERTION'
+not ok 3 - STORY-029 S04: a mark frees one departure, and not the other the same time overlaps
+  error: 'a button "/This is my Waypoint booking.*Sat 12 June, 09:00 to 14:00/" is on the page'
+  code: 'ERR_ASSERTION'
+not ok 4 - STORY-029 S05: a private client at the same hours needs a mark of its own
+  error: 'a button "/This is my Waypoint booking.*09:00 to 13:00/" is on the page'
+  code: 'ERR_ASSERTION'
+not ok 5 - STORY-029 S06: undone, the busy time counts again at the next read
+  error: 'a button "/This is my Waypoint booking.*09:00 to 13:00/" is on the page'
+  code: 'ERR_ASSERTION'
+not ok 6 - STORY-029 S07: a marked time that moves counts again, and is offered again
+  error: 'a button "/This is my Waypoint booking.*09:00 to 13:00/" is on the page'
+  code: 'ERR_ASSERTION'
+not ok 7 - STORY-029 S09: only a close held by a tentative time alone was for nothing
+  error: 'Robin Ashdown is in the counts'
+  code: 'ERR_ASSERTION'
+not ok 8 - STORY-029 S10: one of two busy times is marked, and the close still counts
+  error: 'Robin Ashdown is in the counts'
+  code: 'ERR_ASSERTION'
+not ok 9 - STORY-029 S11: a mark undone and closed again is one close, for nothing once it ends
+  error: 'a button "/This is my Waypoint booking.*09:00 to 13:00/" is on the page'
+  code: 'ERR_ASSERTION'
+not ok 10 - STORY-029 S12: 4 for nothing of 40 is not above one in ten
+  error: 'Robin Ashdown is in the counts'
+  code: 'ERR_ASSERTION'
+not ok 11 - STORY-029 S13: 60 of 100 marked leaves 8 for nothing of 40, which is above, once every time has ended
+  error: 'Robin Ashdown is in the counts'
+  code: 'ERR_ASSERTION'
+not ok 12 - STORY-029 S14: Sam Rivera sees both counts for each guide, and no date or time
+  error: 'Robin Ashdown is in the counts'
+  code: 'ERR_ASSERTION'
+not ok 13 - STORY-029 S17: three clashes, and one with one busy time is marked: 2 clashes left
+  error: 'a button "/This is my Waypoint booking.*Fri 28 May, 09:00 to 14:00/" is on the page'
+  code: 'ERR_ASSERTION'
+not ok 14 - STORY-029 S18: a marked tentative time that becomes firm at the same hours stays marked
+  error: 'a button "/This is my Waypoint booking.*09:00 to 13:00/" is on the page'
+  code: 'ERR_ASSERTION'
+not ok 15 - STORY-029 two entries at the same hours: the mark stays with its own entry
+  error: 'a button "/This is my Waypoint booking.*09:00 to 13:00/" is on the page'
+  code: 'ERR_ASSERTION'
+not ok 16 - STORY-029 entries with no id of their own: if one of two goes, neither is taken as marked
+  error: 'a button "/This is my Waypoint booking.*09:00 to 13:00/" is on the page'
+  code: 'ERR_ASSERTION'
+ok 17 - STORY-029 only the guide, and only on a clash, can mark
+# tests 17
+# pass 1
+# fail 16

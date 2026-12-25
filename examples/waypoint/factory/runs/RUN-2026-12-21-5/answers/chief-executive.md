@@ -1,0 +1,32 @@
+Judgement: pass with changes
+
+In one line: A cheap, reversible test that the strategy's group research line allows, but it lands on three support agents in peak season beside the sync bet's January review. Run it only if DEC-001 is signed, the support lead confirms capacity, and the sync work keeps first call on support's time.
+
+Findings:
+- [E: context/strategy.md] The strategy names group bookings for research only: "We will research it, but it does not get build time until the evidence is clearer." This test is research, builds nothing and changes no screen. It serves that line. It serves no goal in the goals table directly.
+- [E: context/strategy.md] The company's goal for the next two quarters is availability travellers can trust, and "Growth comes after trust, not before it." Group bookings are growth. The test moves IDEA-001's evidence, which is the backlog. It does not move the strategy this half.
+- [E: decisions/DEC-001-private-group-departures-verdict.md] DEC-001-C7 holds any private departures build until guide calendar sync is live. So a good result changes nothing built before sync. The result feeds the 2 March read and the PER-006 plan, nothing more. That is fine, as long as nobody reads a pass as a reason to build.
+- [E: context/strategy.md] Support is three agents, and ski touring bookings peak from late December to March. The test runs 7 January to 17 February, inside the peak.
+- [E: signals/2026-11-24-support-thread-export.md] Support handled 1,148 tickets in October. 36% of traveller tickets were about availability, cancellations or double-bookings, up from 29% in July. The strategy's goal is below 15%. Support is the team that goal leans on.
+- [E: decisions/DEC-002-guide-calendar-sync-verdict.md] DEC-002-C6 asks the support lead to review the 100 most recent double-booking tickets opened in January 2027, read by 2027-02-26, before any sync build. That review and this test fall on the same team in the same weeks. Sync is the strategy's first bet. The group test is not.
+- [I] What support adds per request: asking the guide or office on the day the request arrives, a scripted relay by arm, tagging by DEC-001-C2's tags, and one question seven days later. At about 15 requests a week against roughly 265 tickets a week, the volume is small. The discipline, same-day asks and two scripts by alternate week, is the real cost in peak season. REV-001 lists this cost as an assumption and does not size it in hours.
+- [E: signals/2026-11-30-group-requests.csv] Requests ran about 13.5 a week in September, 13.25 in October and 17 in November; 41 of 175 converted. The log stops on 29 November, so January volume is a guess.
+- [I] At about 45 requests a side, the test cannot read a conversion gap under about 15 points, and REV-001 says so. Its read rests on reaching eight answers per arm from organisers who got a yes and did not book. At about 10 bookings an arm, that pool is perhaps 35 a side before anyone declines to answer. Six weeks of peak support time could end in "has not read" on one or both arms.
+- [E: decisions/DEC-001-private-group-departures-verdict.md] DEC-001 is unsigned, status proposed. Its open question, whether the research slot is worth Sam Rivera's time in peak season, is the same question as this one. REV-001 assumes DEC-001 is signed before 7 January.
+- [I] The test keeps the "we will not do" lines. "Run the group for me" asks are tagged and answered as today, so Waypoint does not become an outfitter's booking system. The guide or office sets the maximum, so Waypoint takes no safety call. Zero groups above a guide's maximum is the hard line.
+- [I] It is cheap to undo. It is a support script, not a build. The one harm that is hard to undo is a guide or office losing trust because a group arrived larger than they agreed. The hard line and the case-by-case cancellation read cover it.
+- [A] The strategy's "keep the outfitters" goal is not yet tracked. Offices agreeing to have their name and limit passed on before booking is assumed, not checked.
+
+Required changes:
+1. Start gate (the test's dates and assumptions). The test starts only if Sam Rivera signs DEC-001 by 6 January 2027. If not, it slips by whole weeks rather than starting without the decision that owns it. Why: the test sits inside DEC-001's research slot, and that slot's worth in peak season is still undecided.
+2. Support capacity (cost). Before 7 January, the support lead confirms in writing that three agents can run the test beside the DEC-002-C6 review and peak availability tickets. Put a rough hours-per-week figure in the cost line. State that DEC-002-C6 has first call on support's time. Why: every yes is a no to something, and the thing at risk is the strategy's first bet.
+3. A stop line on load (stop signals). If the availability share of traveller tickets in any test week runs above October's 36%, or the support lead says the DEC-002-C6 review will miss 26 February, the test pauses at the end of that week. Sam Rivera watches it weekly. Why: the test must not cost the goal the company is actually measured on.
+4. A mid-point check (review). At the end of week four, count answers to the one question per arm. If either arm has fewer than four, Sam Rivera decides then whether to stop, rather than spending the last two weeks on a test that cannot read. Why: it caps what a null result costs.
+5. Say what a result does and does not change (verdict and cost). Add one line: a result supporting the named yes changes support's reply, and nothing is built before sync is live, under DEC-001-C7. Why: so a pass is not read as a case for group build time this half.
+6. Outfitter trust (stop signals). Any office that objects, during the test or in the five calls, to its name or limit being passed on comes out of the named-yes arm at once, and the case goes in the 2 March read. Why: "keep the outfitters" is a strategy goal with no tracking yet.
+
+Confidence: medium. It would rise if the support lead confirms capacity with hours named and DEC-001 is signed before January. It would fall if January group volume or response rates look too thin to reach eight answers an arm, or if peak-season availability tickets climb.
+
+Evidence type: mostly inference
+
+What would make you say no: The support lead says the test puts January's double-booking review or the peak availability queue at risk, or DEC-001 is still unsigned on 6 January.

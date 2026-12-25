@@ -1,0 +1,73 @@
+Copied output from the hand run on commit daedee1, 2027-05-07. Invented data only.
+
+ROWS THAT TOUCH MONEY, PERMISSION OR PERSONAL DATA
+
+026 S01 (a) "Connect a calendar" on Lena Brook's guide calendar: 0
+026 S01 (b) connect request sent directly: 404 Waypoint Page not found | connected calendars: 0
+026 S12 (a) support reads: 12 | June | Crib Goch ridge day | 09:00 to 13:00 Chamonix time, 0 of 3 booked | Closed | Busy (connected calendar)
+026 S12 (b) pages, data files and logs holding it: Dentist 0, Rootcanal 0, Bangorplace 0, Gwenguest 0
+027 S05 This time is busy in calendar.example.com. Change it there first. It then opens by itself. |  | We next read it by 19:00. Some calendars take a few hours to show changes. [/departures/crib-05-18/reopen] | state: Closed | Your calendar is busy 10:00 to 12:00 / Closed Wed 12 May, 18:30
+027 S14 support sends the reopen request directly: 403 Waypoint This time is busy in calendar.example.com. Change it there first. It then opens by itself. | state: Closed | Your calendar is busy 10:00 to 12:00 / Closed Wed 12 May, 18:30
+027 S08 This time is busy in calendar.example.com. Change it there first. |  | We next read it by 19:00. Some calendars take a few hours to show changes. [/departures/crib-05-18/reopen] | state: Closed by you | Your calendar is also busy 10:00 to 12:00
+028 S01 before 09:00: 4 of 6 booked, 1 held Open | 
+028 S01 (a) after the 09:00 read: 4 of 6 booked, 1 held | (b) 1 clash | Is a busy time just your Waypoint booking, copied into your calendar? Mark it. A seat you are holding counts too. Marking puts the departure back on sale. | Sun 16 May, Rock climbing taster, Ogwen | 09:00 to 16:00 | 4 of 6 booked, 1 held until Sat 15 May, 08:30 | Calendar busy | 10:00 to 11:00
+028 S17 paid on bookings before and after: £755 £755 | messages about a refund: 0
+028 S18 new checkout at 09:05: 409 Waypoint Rock climbing taster, Ogwen This date is closed. Sun 16 May takes no new bookings. Nothing was charged. | checkouts: 1 | seats: 4 of 6 booked, 1 held
+028 S03 (a) 6 of 6 booked | (b) confirmation pages with the line: 2
+  page: Waypoint | Payment received | This date has closed to new bookings. Please check with your guide before you book travel. | Trip | Rock climbing taster, Ogwen | Guide | Robin Ashdown | Date | Sun 16 May, 09:00 to 16:00 | Seats | 1 | Paid | £70 | We have emailed this to you too.
+028 S05 email: Waypoint | To | Tom Reyes | Sent | Thu 13 May, 11:00 | Payment received | This date has closed to new bookings. Please check with your guide before you book travel. | Trip: Rock climbing taster, Ogwen | Guide: Robin Ashdown | Date: Sun 16 May, 09:00 to 16:00 | Seats: 1 | Paid: £70
+030 S15 support reads: Waypoint | Support view of Robin Ashdown, solo guide | Calendars and departures | calendar.example.com | Last read | Thu 13 May, 14:05 | Only the guide can connect or remove this calendar. | May 2027 | Fri | 14 | May | Evening slate climb, Llanberis | 17:30 to | "Did not work" on the page: 0
+030 S11 to S14 messages: 0 1 1 2 | S12: Waypoint | To | Robin Ashdown | Sent | Fri 14 May, 14:05 | We cannot read calendar.example.com | We have not been able to read your calendar since Thu 13 May, 14:05. Departures it closed stay closed, and new busy times will not close anything. Check the link, or close dates by hand. | Waypoint does not show a saved link. Check it in your own calendar's sharing settings. | Open connected calendars
+031 S15 support tries to remove: 403 Waypoint Only the guide can connect or remove this calendar. | calendars: 1
+031 S15 support tries to connect: 403 Waypoint Only the guide can connect or remove this calendar. | calendars: 1
+031 S11 first guide offers: 0 | connect request: 404 Waypoint Page not found | calendars: 0
+031 S11 second guide offers: 0 | connect request: 404 Waypoint Page not found | calendars: 0
+031 S01 listed: ["crib-05-15","lead-05-22","crib-05-25"] | 031 S07 after a read lands and Remove is pressed, listed: ["crib-05-15","lead-05-22","dep-1","crib-05-25"] | 24 May: Closed | calendar.example.com is busy 10:00 to 11:00 / Closed Wed 12 May, 19:00 | calendars: 2
+026 S03 calendars: 0 | data and log files holding the refused link: 0
+026 S14 pages holding the link: 0 | log holding it: 0 | files holding it: [".data/links.json"]
+031 S05 busy times held by calendar: ["5","4"]
+031 S05 after removing the first: ["4"]
+031 S06 files holding its link: 0 | marks held: 0
+031 S16 after restoring the older .data: files holding the link: 0 | calendars: 1
+031 S13 held: ["5"]
+031 S14 held at 13:59: ["4"]
+031 S13 and S14 held at 14:00, still not read, two ended: ["3"]
+
+FINDINGS, EACH RUN AT LEAST TWICE FROM A CLEAN START
+
+F03: an entry in a zone the file itself defines as +02:00, 17:00 to 18:00, is 16:00 to 17:00 in London. The 18 May departure ends at 16:30.
+17:00 at +02:00 is 16:00 London, dep ends 16:30: Open | 
+17:00 at +02:00 is 16:00 London, dep ends 16:30: Open | 
+
+F04: an entry from 10:00 to 10:30, repeating every hour from 14 May. The 15 May departure runs 08:30 to 16:30.
+hourly since 14 May 2027 | Open | 
+Waypoint Guide calendar Connected, but no busy times found We read calendar.example.com on Wed 12 May at 18:30. It shows no busy times, so no departures closed. If you expected some, you may have pasted the link to a different calendar. Some calendars take a few hours to show changes. Remove it and paste another link Keep this calendar
+every 60 minutes, COUNT | Open | 
+
+F05: one calendar clears and the other becomes busy before one read. 0 = the clearing calendar was connected first, 1 = second. The two numbers are closes and closes for nothing.
+0 Closed | climbs.example.org is busy 09:00 to 10:00 / Closed Wed 12 May, 19:00 / Clash Deci Robin Ashdown 2 0  {"crib-05-15":["2027-05-12T17:30:00.000Z","2027-05-12T18:00:00.000Z"]}
+1 Closed | climbs.example.org is busy 09:00 to 10:00 / Closed Wed 12 May, 18:30 / Clash Deci Robin Ashdown 1 0  {"crib-05-15":["2027-05-12T17:30:00.000Z"]}
+0 Closed | climbs.example.org is busy 09:00 to 10:00 / Closed Wed 12 May, 19:00 / Clash Deci Robin Ashdown 2 0  {"crib-05-15":["2027-05-12T17:30:00.000Z","2027-05-12T18:00:00.000Z"]}
+1 Closed | climbs.example.org is busy 09:00 to 10:00 / Closed Wed 12 May, 18:30 / Clash Deci Robin Ashdown 1 0  {"crib-05-15":["2027-05-12T17:30:00.000Z"]}
+
+F08: Back pressed on the Payment received page, from a checkout and from a held seat.
+http://127.0.0.1:4210/checkouts/checkout-1 Waypoint
+Page not found
+http://127.0.0.1:4210/holds/hold-s1 Waypoint
+Page not found
+
+F09: what is stored for one busy time.
+
+===== z
+run 1
+base [{"id":"busy-1","start":"2027-05-15T11:00:00Z","end":"2027-05-15T13:00:00Z","tentative":false,"code":"872a0d1cab16d94b"}]
+title changed [{"id":"busy-1","start":"2027-05-15T11:00:00Z","end":"2027-05-15T13:00:00Z","tentative":false,"code":"872a0d1cab16d94b"}]
+id changed [{"id":"busy-1","start":"2027-05-15T11:00:00Z","end":"2027-05-15T13:00:00Z","tentative":false,"code":"b2c75ca310bc3f44"}]
+time changed [{"id":"busy-1","start":"2027-05-15T10:00:00Z","end":"2027-05-15T13:00:00Z","tentative":false,"code":"872a0d1cab16d94b"}]
+same calendar connected twice [ '872a0d1cab16d94b', '872a0d1cab16d94b' ]
+run 2
+base [{"id":"busy-1","start":"2027-05-15T11:00:00Z","end":"2027-05-15T13:00:00Z","tentative":false,"code":"872a0d1cab16d94b"}]
+title changed [{"id":"busy-1","start":"2027-05-15T11:00:00Z","end":"2027-05-15T13:00:00Z","tentative":false,"code":"872a0d1cab16d94b"}]
+id changed [{"id":"busy-1","start":"2027-05-15T11:00:00Z","end":"2027-05-15T13:00:00Z","tentative":false,"code":"b2c75ca310bc3f44"}]
+time changed [{"id":"busy-1","start":"2027-05-15T10:00:00Z","end":"2027-05-15T13:00:00Z","tentative":false,"code":"872a0d1cab16d94b"}]
+same calendar connected twice [ '872a0d1cab16d94b', '872a0d1cab16d94b' ]

@@ -1,0 +1,48 @@
+node --test test/STORY-031.test.mjs, before STORY-031's code was written. Cut to names, errors and counts.
+not ok 1 - STORY-031 S01: the list holds what only this calendar closed
+  error: |-
+    Expected values to be strictly deep-equal:
+not ok 2 - STORY-031 S02: a second list holds what stays closed
+  error: |-
+    Expected values to be strictly deep-equal:
+not ok 3 - STORY-031 S03: with one ticked to close by hand, the other two open at once
+  error: 'a button "Remove calendar" is on the page'
+  code: 'ERR_ASSERTION'
+not ok 4 - STORY-031 S04: the guide keeps the calendar, and nothing changes
+  error: "Cannot read properties of null (reading '1')"
+  code: 'ERR_TEST_FAILURE'
+not ok 5 - STORY-031 S05: 5 of the 9 busy times go with the calendar
+  error: 'a button "Remove calendar" is on the page'
+  code: 'ERR_ASSERTION'
+not ok 6 - STORY-031 S06: no link and no mark is left, in the data or the logs
+  error: 'a button "Remove calendar" is on the page'
+  code: 'ERR_ASSERTION'
+not ok 7 - STORY-031 S07: a read closes another date while the list is open, so the guide is shown it first
+  error: 'a button "Remove calendar" is on the page'
+  code: 'ERR_ASSERTION'
+not ok 8 - STORY-031 S08: before adding a second guide, the warning lists every date
+  error: 'You are Robin Ashdown. It is Thu 13 May, 08:30 in London. Home Change person Move the clock Outbox Waypoint Page not found'
+  code: 'ERR_ASSERTION'
+not ok 9 - STORY-031 S09: the calendars go, then the guide is added, and what they closed is open
+  error: 'a button "Stop sync and add the guide" is on the page'
+  code: 'ERR_ASSERTION'
+not ok 10 - STORY-031 S10: the guide goes back, and both calendars stay
+  error: "Cannot read properties of null (reading '1')"
+  code: 'ERR_TEST_FAILURE'
+not ok 11 - STORY-031 S11: with two guides on the account, neither can connect a calendar
+  error: 'a button "Stop sync and add the guide" is on the page'
+  code: 'ERR_ASSERTION'
+ok 12 - STORY-031 S13: busy times go when they end, though the calendar cannot be read
+ok 13 - STORY-031 S14: a marked busy time goes as it ends, with its mark
+not ok 14 - STORY-031 S15: support can neither remove a calendar nor connect one
+  error: 'support: You are Support agent. It is Thu 13 May, 08:30 in London. Home Change person Move the clock Outbox Waypoint Page not found'
+  code: 'ERR_ASSERTION'
+not ok 15 - STORY-031 S16: a backup from before the removal is restored, and the link does not come back
+  error: 'a button "Remove calendar" is on the page'
+  code: 'ERR_ASSERTION'
+not ok 16 - STORY-031 a date the other calendar is busy on, but has not closed yet, stays closed
+  error: |-
+    Expected values to be strictly deep-equal:
+# tests 16
+# pass 2
+# fail 14

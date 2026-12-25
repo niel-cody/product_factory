@@ -1,0 +1,38 @@
+node --test test/STORY-026.test.mjs, before STORY-026's code was written. Cut to names, errors and counts.
+not ok 1 - STORY-026 S01: a guide who is not invited gets no offer, and cannot connect another way
+  error: "Cannot find module 'build/server.mjs' imported from build/test/helper.mjs"
+not ok 2 - STORY-026 S02: above the button, the connect screen says what Waypoint keeps
+  error: "Cannot find module 'build/server.mjs' imported from build/test/helper.mjs"
+not ok 3 - STORY-026 S03: a link to a web page is refused, and nothing is saved
+  error: "Cannot find module 'build/server.mjs' imported from build/test/helper.mjs"
+not ok 4 - STORY-026 S04: a link that opens nothing is refused in the agreed words
+  error: "Cannot find module 'build/server.mjs' imported from build/test/helper.mjs"
+not ok 5 - STORY-026 S05: two calendars on one site are numbered
+  error: "Cannot find module 'build/server.mjs' imported from build/test/helper.mjs"
+not ok 6 - STORY-026 S06: a tentative time from 12:59 closes the departure at the next read, 30 minutes on
+  error: "Cannot find module 'build/server.mjs' imported from build/test/helper.mjs"
+not ok 7 - STORY-026 S07: a busy time that ends as the departure starts leaves it open
+  error: "Cannot find module 'build/server.mjs' imported from build/test/helper.mjs"
+not ok 8 - STORY-026 S08: 12:00 to 14:00 in London is 13:00 to 15:00 in Chamonix, so it stays open
+  error: "Cannot find module 'build/server.mjs' imported from build/test/helper.mjs"
+not ok 9 - STORY-026 S09: connecting a calendar busy all day closes the departure at once
+  error: "Cannot find module 'build/server.mjs' imported from build/test/helper.mjs"
+not ok 10 - STORY-026 S10: a time with no zone is read as Chamonix time
+  error: "Cannot find module 'build/server.mjs' imported from build/test/helper.mjs"
+not ok 11 - STORY-026 S11: a trip of three days runs to midnight on the last
+  error: "Cannot find module 'build/server.mjs' imported from build/test/helper.mjs"
+not ok 12 - STORY-026 S12: nothing about the event is kept or shown, and support sees only that it is busy
+  error: "Cannot find module 'build/server.mjs' imported from build/test/helper.mjs"
+not ok 13 - STORY-026 S14: the link is in no log and on no page
+  error: "Cannot find module 'build/server.mjs' imported from build/test/helper.mjs"
+not ok 14 - STORY-026 S15: an entry marked free closes nothing
+  error: "Cannot find module 'build/server.mjs' imported from build/test/helper.mjs"
+not ok 15 - STORY-026 S16: a weekly entry from 5 June closes 12 June
+  error: "Cannot find module 'build/server.mjs' imported from build/test/helper.mjs"
+not ok 16 - STORY-026 S17: an all-day time ends at midnight in Chamonix, not in UTC
+  error: "Cannot find module 'build/server.mjs' imported from build/test/helper.mjs"
+not ok 17 - STORY-026 unit: overlap, on the rows E4 to E9, E11, E13, E14 and S17
+  error: "Cannot find module 'build/lib/ics.mjs' imported from build/test/STORY-026.test.mjs"
+# tests 17
+# pass 0
+# fail 17

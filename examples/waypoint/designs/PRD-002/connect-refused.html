@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="design" content="DES-001">
+  <meta name="state" content="Connect a calendar: refused: link cannot be read">
+  <title>Connect a calendar: refused: link cannot be read</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="proto.js" defer></script>
+</head>
+<body>
+  <nav class="frame" aria-label="Prototype">
+    <p><b>1.3 Connect a calendar</b>, step 3 of 5<br>Refused: link cannot be read. Wed 12 May 2027, 18:33</p>
+    <p class="nav"><a href="index.html">Map</a> <a href="connect-form.html">Previous</a> <a href="connect-empty.html">Next</a>
+      <label for="marks"><input type="checkbox" id="marks"> Mark drafted words</label></p>
+  </nav>
+  <main>
+    <p class="brand">Waypoint</p>
+    <p class="back"><a href="calendar-first.html"><span class="drafted">Guide calendar</span></a></p>
+    <h1><span class="drafted">Connect your calendar</span></h1>
+    <div class="field">
+      <label for="link"><span class="drafted">Your calendar's link</span></label>
+      <input id="link" type="url" value="https://calendar.example.com/week" aria-invalid="true" aria-describedby="link-error" autocomplete="off">
+      <p class="error" id="link-error" role="alert"><strong><span class="drafted">We could not read this link.</span></strong> <span class="drafted">It opens a web page, not a calendar. Nothing was saved.</span></p>
+      <div class="help" id="link-help">
+        <p><span class="drafted">You may have copied the address of the page your calendar is on. Look instead for:</span></p>
+        <ul class="plain">
+          <li><span class="drafted">a link called private, secret or subscribe</span></li>
+          <li><span class="drafted">one that ends in .ics</span></li>
+        </ul>
+        <p><span class="drafted">A link for inviting people to your calendar will not work.</span></p>
+      </div>
+    </div>
+    <div class="terms">
+      <h2><span class="drafted">What we keep</span></h2>
+      <p><span data-source="PRD-002 words on screen, connect screen">We keep two things.</span></p>
+      <ul class="plain">
+        <li><span data-source="PRD-002 words on screen, connect screen">Your calendar's link, when you are busy, which times are tentative and which you mark as Waypoint bookings: until each time ends, or you remove the calendar.</span></li>
+        <li><span data-source="PRD-002 words on screen, connect screen">How often and when your calendar closes a departure, and how often only for a tentative time: until 30 June 2027, even if you remove it.</span></li>
+      </ul>
+    </div>
+    <p><a class="btn " href="calendar-closed.html" data-wait="Reading your calendar"><span class="drafted">Connect calendar</span></a></p>
+    <p role="status" class="vh" id="wait"></p>
+  </main>
+  <aside class="note" id="note" aria-label="Note for reviewers">
+    <p><strong>Shows.</strong> Rule 3: refused at once, with the reason, and nothing saved.</p>
+    <p>In the build, the refusal is announced as an alert and focus moves to the link box. The link stays in the box so the guide can see what they pasted. The help is not the help that has just failed.</p>
+    <p><strong>Words.</strong> PRD for what we keep; the refusal and help drafted.</p>
+    <p><strong>Answered, Q-P12.</strong> How much help the guide gets to find their calendar's link. <strong>Answer:</strong> Changed by Sam Rivera: short steps, and different help once a link is refused.</p>
+  </aside>
+</body>
+</html>

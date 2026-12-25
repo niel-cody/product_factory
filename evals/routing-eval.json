@@ -1,0 +1,701 @@
+{
+  "description": "Plain-language requests, weighted to near-miss pairs. Each is judged by three fresh judges who see only the skill listing. A request takes the pick two of three agree on; no majority is a split and scores as a miss.",
+  "pass_mark": 0.93,
+  "requests": [
+    {
+      "id": "R01",
+      "request": "I've just installed this. Where do I begin?",
+      "expect": "start-here"
+    },
+    {
+      "id": "R02",
+      "request": "Set up a workspace for my product, a scheduling app for dental clinics.",
+      "expect": "start-here"
+    },
+    {
+      "id": "R03",
+      "request": "Show me how the whole thing works on the example before I commit to anything.",
+      "expect": "start-here"
+    },
+    {
+      "id": "R04",
+      "request": "I've got a feature request from sales and no idea which of your tools to use for it.",
+      "expect": "factory-compass"
+    },
+    {
+      "id": "R05",
+      "request": "Which skill should I use to turn a PRD into tickets?",
+      "expect": "factory-compass"
+    },
+    {
+      "id": "R06",
+      "request": "Explain in two minutes what this factory actually is.",
+      "expect": "factory-compass"
+    },
+    {
+      "id": "R07",
+      "request": "ok so basically we keep getting complaints about refunds and I think maybe we need a policy page or something, also the finance team is annoyed, can you sort it out and come back to me with something",
+      "expect": "drive"
+    },
+    {
+      "id": "R08",
+      "request": "Here's a voice note transcript of what I want done this afternoon. Turn it into a plan and do it.",
+      "expect": "drive"
+    },
+    {
+      "id": "R09",
+      "request": "Build personas from these twelve interview transcripts.",
+      "expect": "build-personas"
+    },
+    {
+      "id": "R10",
+      "request": "I have no research yet. Help me write down who our users probably are, and how to check.",
+      "expect": "build-personas"
+    },
+    {
+      "id": "R11",
+      "request": "Our old persona deck is in signals/. Bring those personas up to standard and tell me what's missing.",
+      "expect": "build-personas"
+    },
+    {
+      "id": "R12",
+      "request": "Run the line on IDEA-004.",
+      "expect": "run-the-line"
+    },
+    {
+      "id": "R13",
+      "request": "What's the next station for the onboarding idea? Do it.",
+      "expect": "run-the-line"
+    },
+    {
+      "id": "R14",
+      "request": "Take this idea through whatever comes next, with the grader after each step.",
+      "expect": "run-the-line"
+    },
+    {
+      "id": "R15",
+      "request": "Do the weekly checkup: anything stale, stuck or overdue?",
+      "expect": "check-factory"
+    },
+    {
+      "id": "R16",
+      "request": "Which calls in the track record are past their check date?",
+      "expect": "check-factory"
+    },
+    {
+      "id": "R17",
+      "request": "Has any station earned a promotion to Green?",
+      "expect": "check-factory"
+    },
+    {
+      "id": "R18",
+      "request": "Turn these support tickets into an idea, unless we already have one for it.",
+      "expect": "feedback-to-idea"
+    },
+    {
+      "id": "R19",
+      "request": "A customer emailed asking for bulk export. Log it against the right idea.",
+      "expect": "feedback-to-idea"
+    },
+    {
+      "id": "R20",
+      "request": "Sweep the new files in signals/ and file them as ideas.",
+      "expect": "feedback-to-idea"
+    },
+    {
+      "id": "R21",
+      "request": "Research the market for offline mode before we decide anything.",
+      "expect": "research-brief"
+    },
+    {
+      "id": "R22",
+      "request": "I need a cited brief on why trial users churn, from several angles.",
+      "expect": "research-brief"
+    },
+    {
+      "id": "R23",
+      "request": "What does the evidence say about usage-based pricing for tools like ours? Cite everything.",
+      "expect": "research-brief"
+    },
+    {
+      "id": "R24",
+      "request": "Should we build IDEA-003? Give me a verdict.",
+      "expect": "idea-to-verdict"
+    },
+    {
+      "id": "R25",
+      "request": "Take the group bookings idea through evidence and the council to Go, Not yet or No.",
+      "expect": "idea-to-verdict"
+    },
+    {
+      "id": "R26",
+      "request": "Pressure-test our decision to drop the free tier with a panel of users and leaders.",
+      "expect": "convene-council"
+    },
+    {
+      "id": "R27",
+      "request": "Convene a council on whether to move payouts to weekly.",
+      "expect": "convene-council"
+    },
+    {
+      "id": "R28",
+      "request": "Get the personas, the design lenses and the finance seat to argue about this pricing change.",
+      "expect": "convene-council"
+    },
+    {
+      "id": "R29",
+      "request": "Write the PRD for calendar sync.",
+      "expect": "write-prd"
+    },
+    {
+      "id": "R30",
+      "request": "Turn this one-page brief into a proper spec with goals, metrics and scope.",
+      "expect": "write-prd"
+    },
+    {
+      "id": "R31",
+      "request": "We have a Go on IDEA-006. Draft the requirements document.",
+      "expect": "write-prd"
+    },
+    {
+      "id": "R32",
+      "request": "Grill me on this plan, one question at a time.",
+      "expect": "grill-me"
+    },
+    {
+      "id": "R33",
+      "request": "Interrogate PRD-002 until every open branch is closed, and update it.",
+      "expect": "grill-me"
+    },
+    {
+      "id": "R34",
+      "request": "I'm about to decide on a pricing model. Poke holes in my thinking.",
+      "expect": "grill-me"
+    },
+    {
+      "id": "R35",
+      "request": "Cut PRD-002 into user stories.",
+      "expect": "prd-to-stories"
+    },
+    {
+      "id": "R36",
+      "request": "Break this spec into vertical slices with acceptance criteria and a brief for the coding agent.",
+      "expect": "prd-to-stories"
+    },
+    {
+      "id": "R37",
+      "request": "Re-cut these stories: they're too big and engineers can't estimate them.",
+      "expect": "prd-to-stories"
+    },
+    {
+      "id": "R38",
+      "request": "Check this board update before I send it: are the numbers right?",
+      "expect": "verify-before-send"
+    },
+    {
+      "id": "R39",
+      "request": "Grade the research brief against its definition of done.",
+      "expect": "verify-before-send"
+    },
+    {
+      "id": "R40",
+      "request": "Fact-check every claim in this announcement draft against its sources.",
+      "expect": "verify-before-send"
+    },
+    {
+      "id": "R41",
+      "request": "I have a rough idea and want someone to challenge my assumptions before I write anything.",
+      "expect": "grill-me"
+    },
+    {
+      "id": "R42",
+      "request": "I want a decision on whether this idea is worth pursuing, not a debate.",
+      "expect": "idea-to-verdict"
+    },
+    {
+      "id": "R43",
+      "request": "Before writing the PRD, find out what users and competitors say about guide payouts.",
+      "expect": "research-brief"
+    },
+    {
+      "id": "R44",
+      "request": "A new review contradicts how we describe our power users. What should change?",
+      "expect": "feedback-to-idea"
+    },
+    {
+      "id": "R45",
+      "request": "I don't know what to do next with this idea; what does the factory suggest?",
+      "expect": "factory-compass"
+    },
+    {
+      "id": "R46",
+      "request": "Our personas are three months old. Are any of them stale?",
+      "expect": "check-factory"
+    },
+    {
+      "id": "R47",
+      "request": "Before we write any tests, take STORY-004 and give me its test basis, gaps and scenarios in one go.",
+      "expect": "story-to-tests"
+    },
+    {
+      "id": "R48",
+      "request": "Run the test-basis station on every story under PRD-001.",
+      "expect": "story-to-tests"
+    },
+    {
+      "id": "R49",
+      "request": "Our stories are approved. What still needs testing, and what did the stories leave open?",
+      "expect": "story-to-tests"
+    },
+    {
+      "id": "R50",
+      "request": "List every claim STORY-007 and its PRD make, with where each one comes from. Just the list, no gaps yet.",
+      "expect": "build-basis"
+    },
+    {
+      "id": "R51",
+      "request": "What exactly does this story promise? I want each promise quoted from its source.",
+      "expect": "build-basis"
+    },
+    {
+      "id": "R52",
+      "request": "Here is a basis someone built for STORY-002. Check it against the story and the PRD and tell me what it missed.",
+      "expect": "check-basis"
+    },
+    {
+      "id": "R53",
+      "request": "Find the gaps this story's acceptance criteria leave open: refusals, edges, two people at once.",
+      "expect": "check-basis"
+    },
+    {
+      "id": "R54",
+      "request": "Turn this checked basis into test scenarios with exact expected values.",
+      "expect": "write-scenarios"
+    },
+    {
+      "id": "R55",
+      "request": "Write the Given, When, Then test cases for STORY-011 from its basis, one check per scenario.",
+      "expect": "write-scenarios"
+    },
+    {
+      "id": "R56",
+      "request": "Model the terms and rules in PRD-001 and walk the numbers through every case where two bookings land at once.",
+      "expect": "domain-model"
+    },
+    {
+      "id": "R57",
+      "request": "Does anything in this spec break when money or seats move? Check the invariants with worked numbers.",
+      "expect": "domain-model"
+    },
+    {
+      "id": "R58",
+      "request": "The PRD uses 'departure' in two ways, I think. Pin down one meaning per term before we design.",
+      "expect": "domain-model"
+    },
+    {
+      "id": "R59",
+      "request": "What could go wrong with payments and safety in this PRD, and who owns each risk?",
+      "expect": "risk-register"
+    },
+    {
+      "id": "R60",
+      "request": "Build the risk register for the refund flow, with controls and review dates.",
+      "expect": "risk-register"
+    },
+    {
+      "id": "R61",
+      "request": "A customer wants us to keep their card number on file in plain text. Draft the reply and log the risk.",
+      "expect": "risk-register"
+    },
+    {
+      "id": "R62",
+      "request": "Make a clickable prototype of PRD-001, every flow and every state, in plain HTML.",
+      "expect": "prd-to-prototype"
+    },
+    {
+      "id": "R63",
+      "request": "I need screens for the empty, error and stale states of calendar sync so people can click through them.",
+      "expect": "prd-to-prototype"
+    },
+    {
+      "id": "R64",
+      "request": "Review this prototype against usability, accessibility and plain language.",
+      "expect": "design-lens-review"
+    },
+    {
+      "id": "R65",
+      "request": "Here's a screenshot of our new settings page. Is the design any good, and how would we know?",
+      "expect": "design-lens-review"
+    },
+    {
+      "id": "R66",
+      "request": "Would our guides and travellers actually use this design after the first week? Ask the personas.",
+      "expect": "user-panel-review"
+    },
+    {
+      "id": "R67",
+      "request": "Put the new booking flow in front of our user panel and tell me who would quit over it.",
+      "expect": "user-panel-review"
+    },
+    {
+      "id": "R68",
+      "request": "Should we invest in this at all? Get finance, sales, engineering and support to challenge it.",
+      "expect": "leadership-review"
+    },
+    {
+      "id": "R69",
+      "request": "What would legal and security say about this plan before it goes to the exec meeting?",
+      "expect": "leadership-review"
+    },
+    {
+      "id": "R70",
+      "request": "People say the wait feels long even though it's fast. What's the cheaper way to change how it feels?",
+      "expect": "behavioural-read"
+    },
+    {
+      "id": "R71",
+      "request": "Look at our pricing page through behavioural economics: anchoring, defaults, framing.",
+      "expect": "behavioural-read"
+    },
+    {
+      "id": "R72",
+      "request": "Record that we chose weekly sync over live sync, who decided, and when we check it.",
+      "expect": "decision-log"
+    },
+    {
+      "id": "R73",
+      "request": "We're reversing DEC-004. Mark it, tell me everything that cites it, and log the lesson.",
+      "expect": "decision-log"
+    },
+    {
+      "id": "R74",
+      "request": "The PRD skill keeps writing release dates and I keep deleting them. Log that so it gets fixed.",
+      "expect": "log-correction"
+    },
+    {
+      "id": "R75",
+      "request": "The story skill got this wrong again. Same fix as last week. Make it a check.",
+      "expect": "log-correction"
+    },
+    {
+      "id": "R76",
+      "request": "Convene the full council and decide whether this design goes ahead, with a chair's verdict.",
+      "expect": "convene-council"
+    },
+    {
+      "id": "R77",
+      "request": "Grill the PRD one question at a time until every branch is closed.",
+      "expect": "grill-me"
+    },
+    {
+      "id": "R78",
+      "request": "Grade these test scenarios before I send them to the team.",
+      "expect": "verify-before-send"
+    },
+    {
+      "id": "R79",
+      "request": "Cut PRD-001 into vertical slices with acceptance criteria.",
+      "expect": "prd-to-stories"
+    },
+    {
+      "id": "R80",
+      "request": "Is IDEA-002 worth building? Get the council's verdict.",
+      "expect": "idea-to-verdict"
+    },
+    {
+      "id": "R81",
+      "request": "The six stories are ready. Hand them to the coding agent and tell me when they're built.",
+      "expect": "stories-to-build"
+    },
+    {
+      "id": "R82",
+      "request": "Give the engineering team one page saying what to build, in what order, and what to leave out.",
+      "expect": "stories-to-build"
+    },
+    {
+      "id": "R83",
+      "request": "I want a small working app from these two stories, not just screens to click through.",
+      "expect": "stories-to-build"
+    },
+    {
+      "id": "R84",
+      "request": "Run our agreed scenarios on the new test build, then poke around where it might break.",
+      "expect": "exploratory-qa"
+    },
+    {
+      "id": "R85",
+      "request": "The build is up on the test server. Try to break it.",
+      "expect": "exploratory-qa"
+    },
+    {
+      "id": "R86",
+      "request": "Get our solo guide persona to try connecting a calendar on the working build, without telling them how.",
+      "expect": "persona-uat"
+    },
+    {
+      "id": "R87",
+      "request": "Before real users touch the build, could each of our personas finish the job on it?",
+      "expect": "persona-uat"
+    },
+    {
+      "id": "R88",
+      "request": "Can someone who only uses a keyboard get through this page?",
+      "expect": "accessibility-audit"
+    },
+    {
+      "id": "R89",
+      "request": "Check the build against WCAG AA and tell me what stops people.",
+      "expect": "accessibility-audit"
+    },
+    {
+      "id": "R90",
+      "request": "Testing's finished and there's a pile of failures. Sort them out and tell me if we can release.",
+      "expect": "tests-to-bugs"
+    },
+    {
+      "id": "R91",
+      "request": "The fix is in build 14. Can that bug be closed now?",
+      "expect": "tests-to-bugs"
+    },
+    {
+      "id": "R92",
+      "request": "Which of this story's criteria does the test code actually cover?",
+      "expect": "code-qa"
+    },
+    {
+      "id": "R93",
+      "request": "A bug got through last week. Which automated test should have caught it?",
+      "expect": "code-qa"
+    },
+    {
+      "id": "R94",
+      "request": "We shipped calendar sync yesterday. Write up what's new for customers and support.",
+      "expect": "release-notes"
+    },
+    {
+      "id": "R95",
+      "request": "Two items were pulled at the last minute. Make sure the write-up only says what really went out.",
+      "expect": "release-notes"
+    },
+    {
+      "id": "R96",
+      "request": "Sales and support need a one-pager and answers to likely questions before we announce this.",
+      "expect": "launch-pack"
+    },
+    {
+      "id": "R97",
+      "request": "How big a launch does this release deserve, and what should we put together for it?",
+      "expect": "launch-pack"
+    },
+    {
+      "id": "R98",
+      "request": "The pilot ended. Did double-bookings fall by half, as the PRD said they would?",
+      "expect": "metrics-review"
+    },
+    {
+      "id": "R99",
+      "request": "Here's the export from the last eight weeks. Score it against our success metrics.",
+      "expect": "metrics-review"
+    },
+    {
+      "id": "R100",
+      "request": "Compare this month's numbers with last month's for the metrics we always watch.",
+      "expect": "metrics-review"
+    },
+    {
+      "id": "R101",
+      "request": "Read this report and add what matters to our wiki.",
+      "expect": "wiki-ingest"
+    },
+    {
+      "id": "R102",
+      "request": "File these interview notes so we don't forget them.",
+      "expect": "wiki-ingest"
+    },
+    {
+      "id": "R103",
+      "request": "Start a product brain from my notes folder.",
+      "expect": "wiki-ingest"
+    },
+    {
+      "id": "R104",
+      "request": "What do we already know about refunds?",
+      "expect": "wiki-query"
+    },
+    {
+      "id": "R105",
+      "request": "Has any customer told us this before?",
+      "expect": "wiki-query"
+    },
+    {
+      "id": "R106",
+      "request": "Remind me what our notes say about that competitor.",
+      "expect": "wiki-query"
+    },
+    {
+      "id": "R107",
+      "request": "Our wiki's a mess, can you tidy it?",
+      "expect": "wiki-lint"
+    },
+    {
+      "id": "R108",
+      "request": "Any broken links or out-of-date pages in the brain?",
+      "expect": "wiki-lint"
+    },
+    {
+      "id": "R109",
+      "request": "Do any of our brain pages contradict each other?",
+      "expect": "wiki-lint"
+    },
+    {
+      "id": "R110",
+      "request": "Has anything come in lately that backs up or undercuts IDEA-002?",
+      "expect": "signal-radar"
+    },
+    {
+      "id": "R111",
+      "request": "Which customer problems have we never written down?",
+      "expect": "signal-radar"
+    },
+    {
+      "id": "R112",
+      "request": "Do a quarterly sweep of reviews and forums against our backlog.",
+      "expect": "signal-radar"
+    },
+    {
+      "id": "R113",
+      "request": "Sales say we're too dear. Do these closed accounts bear that out?",
+      "expect": "win-loss"
+    },
+    {
+      "id": "R114",
+      "request": "Here's last quarter's CSV of who signed and who didn't. What decided it?",
+      "expect": "win-loss"
+    },
+    {
+      "id": "R115",
+      "request": "Which customers who left should I ring, and what should I ask?",
+      "expect": "win-loss"
+    },
+    {
+      "id": "R116",
+      "request": "Anything new on the other two firms' sites since last month?",
+      "expect": "competitor-watch"
+    },
+    {
+      "id": "R117",
+      "request": "Did Trailhaus put its fees up?",
+      "expect": "competitor-watch"
+    },
+    {
+      "id": "R118",
+      "request": "Every month, tell me if a rival's help pages change.",
+      "expect": "competitor-watch"
+    },
+    {
+      "id": "R119",
+      "request": "We want to move into schools and I can't see the shape of it.",
+      "expect": "discovery-wayfinder"
+    },
+    {
+      "id": "R120",
+      "request": "Each meeting on this theme reopens everything we settled.",
+      "expect": "discovery-wayfinder"
+    },
+    {
+      "id": "R121",
+      "request": "What's the next thing to settle on outfitters?",
+      "expect": "discovery-wayfinder"
+    },
+    {
+      "id": "R122",
+      "request": "A new starter can't follow our release write-up in the tracker.",
+      "expect": "groom-epic"
+    },
+    {
+      "id": "R123",
+      "request": "How will we know this whole release is finished?",
+      "expect": "groom-epic"
+    },
+    {
+      "id": "R124",
+      "request": "Half of this parent ticket is out of date.",
+      "expect": "groom-epic"
+    },
+    {
+      "id": "R125",
+      "request": "I get 30 minutes with the CEO and finance. What do I bring?",
+      "expect": "review-pack"
+    },
+    {
+      "id": "R126",
+      "request": "Which choices can't wait past this month?",
+      "expect": "review-pack"
+    },
+    {
+      "id": "R127",
+      "request": "Put our open bets on a few pages for the directors.",
+      "expect": "review-pack"
+    },
+    {
+      "id": "R128",
+      "request": "Finance and ops both have to say yes on Thursday. How do I prepare?",
+      "expect": "stakeholder-case"
+    },
+    {
+      "id": "R129",
+      "request": "Who should I speak to first about dropping this feature?",
+      "expect": "stakeholder-case"
+    },
+    {
+      "id": "R130",
+      "request": "Support will hate this. Help me explain it to them.",
+      "expect": "stakeholder-case"
+    },
+    {
+      "id": "R131",
+      "request": "Two directions, one team. Help me argue which.",
+      "expect": "strategy-frameworks"
+    },
+    {
+      "id": "R132",
+      "request": "Is this industry worth entering?",
+      "expect": "strategy-frameworks"
+    },
+    {
+      "id": "R133",
+      "request": "We agreed the plan in May and nothing has moved. Why?",
+      "expect": "strategy-frameworks"
+    },
+    {
+      "id": "R134",
+      "request": "I do this every month; can the factory learn it?",
+      "expect": "write-skill"
+    },
+    {
+      "id": "R135",
+      "request": "I want to contribute my interview method.",
+      "expect": "write-skill"
+    },
+    {
+      "id": "R136",
+      "request": "Package our pricing check so others can run it.",
+      "expect": "write-skill"
+    },
+    {
+      "id": "R137",
+      "request": "We make farm software and none of the starters fit.",
+      "expect": "build-vertical"
+    },
+    {
+      "id": "R138",
+      "request": "What does someone new to insurance need to know before building for it?",
+      "expect": "build-vertical"
+    },
+    {
+      "id": "R139",
+      "request": "Add travel to the industries.",
+      "expect": "build-vertical"
+    }
+  ]
+}

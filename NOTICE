@@ -1,0 +1,17 @@
+Pixie Dust Industries Product Factory
+Copyright 2026 Pixie Dust Industries
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It builds on, and credits, the following:
+
+- The open Agent Skills format (agentskills.io/specification), which every skill follows.
+- Sanzo Wada, "A Dictionary of Color Combinations" (1933), the source of the palette's spirit.
+  The colour values are our own.
+- Newsreader, designed by Production Type, and Geist and Geist Mono, designed by Vercel,
+  all under the SIL Open Font License 1.1. The fonts are loaded by the site, not shipped here.
+- The design lenses credit their published sources by principle in councils/lenses/.
+  No lens impersonates a living person.
+- The behavioural read credits behavioural economics as a field, not any one author.
+
+Every example person, product and company in examples/ is invented.

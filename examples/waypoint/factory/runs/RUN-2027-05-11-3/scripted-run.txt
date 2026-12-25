@@ -1,0 +1,148 @@
+node --test, run in a fresh copy of build/ at commit bc87c32, 2027-05-11, by a fresh tester that did not build it. Result lines and totals only.
+
+ok 1 - STORY-026 S01: a guide who is not invited gets no offer, and cannot connect another way
+ok 2 - STORY-026 S02: above the button, the connect screen says what Waypoint keeps
+ok 3 - STORY-026 S03: a link to a web page is refused, and nothing is saved
+ok 4 - STORY-026 S04: a link that opens nothing is refused in the agreed words
+ok 5 - STORY-026 S05: two calendars on one site are numbered
+ok 6 - STORY-026 S06: a tentative time from 12:59 closes the departure at the next read, 30 minutes on
+ok 7 - STORY-026 S07: a busy time that ends as the departure starts leaves it open
+ok 8 - STORY-026 S08: 12:00 to 14:00 in London is 13:00 to 15:00 in Chamonix, so it stays open
+ok 9 - STORY-026 S09: connecting a calendar busy all day closes the departure at once
+ok 10 - STORY-026 S10: a time with no zone is read as Chamonix time
+ok 11 - STORY-026 S11: a trip of three days runs to midnight on the last
+ok 12 - STORY-026 S12: nothing about the event is kept or shown, and support sees only that it is busy
+ok 13 - STORY-026 S14: the link is in no log and on no page
+ok 14 - STORY-026 S15: an entry marked free closes nothing
+ok 15 - STORY-026 S16: a weekly entry from 5 June closes 12 June
+ok 16 - STORY-026 S17: an all-day time ends at midnight in Chamonix, not in UTC
+ok 17 - STORY-026 unit: overlap, on the rows E4 to E9, E11, E13, E14 and S17
+ok 18 - STORY-026 S18: a zone the calendar file defines is converted
+ok 19 - STORY-026 S19: an entry that repeats every hour from the day before closes the departure
+ok 20 - STORY-026 S20: of an entry, only its start, its end and that it is tentative are kept
+ok 21 - STORY-026 S21: a daily entry with no end, and a departure on 2029-05-11: Closed
+ok 22 - STORY-026 S22: a daily entry with no end, and a departure on 2029-05-18: Open
+ok 23 - STORY-026 T01: neither the organiser nor the entry's id is stored, and only rule 5's fields are kept
+ok 24 - STORY-026 T02: after a day of failed reads, the link is in no log, message or page
+ok 25 - STORY-026 T03: a link that opens nothing is not in the log
+ok 26 - STORY-026 T05: a guide's calendar closes no other guide's departure
+ok 27 - STORY-026 T08: of a tentative time, support reads only that the calendar is busy
+ok 28 - STORY-026 a calendar with one entry that cannot be read is refused, with the reason, and nothing is saved
+ok 29 - STORY-027 S01: the busy time goes, and the next read opens the departure
+ok 30 - STORY-027 S02: one of two calendars clears, and the departure stays closed
+ok 31 - STORY-027 S03: the calendar clears, and the close by hand stays
+ok 32 - STORY-027 S04: with the calendar clear, the guide lifts their own close
+ok 33 - STORY-027 S05: pressing Reopen while busy is refused, and names the calendar
+ok 34 - STORY-027 S07: two calendars on one site are named by number
+ok 35 - STORY-027 S08: closed by hand too, the refusal does not promise to open
+ok 36 - STORY-027 S09: that refused press did not lift the close by hand
+ok 37 - STORY-027 S10: an earlier start runs into a busy time, so the next read closes it
+ok 38 - STORY-027 S11: a start moved clear of the busy time opens at the next read
+ok 39 - STORY-027 S12: before that read, pressing Reopen says when it is checked
+ok 40 - STORY-027 S17: a new meeting point moves the hours to its own time zone
+ok 41 - STORY-027 S13: a departure listed while the calendar cannot be read closes on what Waypoint holds
+ok 42 - STORY-027 S14: a support agent who sends the request another way reads the same refusal
+ok 43 - STORY-027 S16: with a calendar connected, the guide calendar says what to do about a phone booking
+ok 44 - STORY-027 S18: a date that has passed is refused, and the Date field says so
+ok 45 - STORY-027 each other field that is refused is named too
+ok 46 - STORY-027 S19: the pages of two departures of one trip have titles that tell them apart
+ok 47 - STORY-027 T07: an open departure whose new date or length meets a busy time closes at the next read
+ok 48 - STORY-028 S01: a read that closes a departure leaves its four bookings, and shows the clash
+ok 49 - STORY-028 S17: nothing is refunded, and the travellers are sent nothing
+ok 50 - STORY-028 S18: once closed, a new traveller can neither start a checkout nor pay
+ok 51 - STORY-028 S03: a held seat and a checkout under way can both still be paid, and both are told
+ok 52 - STORY-028 S05: a seat held after the close can be paid, and the email says the date has closed
+ok 53 - STORY-028 S06: three clashes in one read make one message, with no busy times in it
+ok 54 - STORY-028 S08: closing a departure with no bookings and no held seats sends nothing
+ok 55 - STORY-028 S09: a held seat that is then paid is the same clash, so no second message
+ok 56 - STORY-028 S19: the busy time goes, and the clash leaves the list
+ok 57 - STORY-028 S11: the busy time comes back, which is a new clash and a second message
+ok 58 - STORY-028 S10: a checkout paid just after the close is listed at the next read
+ok 59 - STORY-028 S12: closed by hand only, a guide with a calendar connected: the traveller is told
+ok 60 - STORY-028 S13: paid while still open, at 08:59, the traveller is told nothing more
+ok 61 - STORY-028 S14: closed by hand, no calendar connected: the traveller is told nothing more
+ok 62 - STORY-028 S15: on the trip page, a date a calendar closed looks exactly like one closed by hand
+ok 63 - STORY-028 S16: no traveller page or email calls availability synced, live or real time
+ok 64 - STORY-028 S20: from the confirmation page, "Message your guide" opens a page for a message to them
+ok 65 - STORY-028 the log says nothing of any message, whatever its kind
+ok 66 - STORY-029 S01: above the button, on a held seat too, the guide reads what marking does
+ok 67 - STORY-029 S02: marked, then a try that fails: still closed
+ok 68 - STORY-029 S04: a mark frees one departure, and not the other the same time overlaps
+ok 69 - STORY-029 S05: a private client added at a marked time's hours closes the departure
+ok 70 - STORY-029 S06: undone, the busy time counts again at the next read
+ok 71 - STORY-029 S07: a marked time that moves counts again, and is offered again
+ok 72 - STORY-029 S09: only a close held by a tentative time alone was for nothing
+ok 73 - STORY-029 S10: one of two busy times is marked, and the close still counts
+ok 74 - STORY-029 S11: a mark undone and closed again is one close, for nothing once it ends
+ok 75 - STORY-029 S12: 4 for nothing of 40 is not above one in ten
+ok 76 - STORY-029 S13: 60 of 100 marked leaves 8 for nothing of 40, which is above, once every time has ended
+ok 77 - STORY-029 S14: Sam Rivera sees both counts for each guide, and no date or time
+ok 78 - STORY-029 S15: on 29 June, a removed calendar's closing times and counts are still held
+ok 79 - STORY-029 S16: on 1 July, none are
+ok 80 - STORY-029 S17: three clashes, and one with one busy time is marked: 2 clashes left
+ok 81 - STORY-029 S18: a marked tentative time that becomes firm at the same hours stays marked
+ok 82 - STORY-029 two entries at the same hours, one marked: if either goes, neither is taken as marked
+ok 83 - STORY-029 entries with no id of their own: if one of two goes, neither is taken as marked
+ok 84 - STORY-029 only the guide, and only on a clash, can mark
+ok 85 - STORY-029 S19: a mark pressed on a page that shows the old hours marks nothing
+ok 86 - STORY-029 S20: on 1 July, nothing stored says when a calendar still connected closed a departure
+ok 87 - STORY-029 S23: on 1 July, no booking shows that its date had closed, and none paid later keeps it past a read
+ok 88 - STORY-029 S24: on 1 July, no date shows that a calendar had closed it and when it reopened, and later ones do
+ok 89 - STORY-029 S21: of two marked entries at the same hours, one goes, and the departure closes
+ok 90 - STORY-029 S22: one calendar clears as another turns busy, and it is one close
+ok 91 - STORY-029 T06: only the end of a marked time moves, or only its start, and the departure closes
+ok 92 - STORY-029 T09: closed by hand, then by a calendar: its closing time is kept, and closes stay 0
+ok 93 - STORY-029 an entry moves before the guide marks it, and the close still leaves the counts
+ok 94 - STORY-030 S01: three days of failed tries, and the departure stays closed
+ok 95 - STORY-030 S02: moved clear while the calendar fails, and the failed try does not open it
+ok 96 - STORY-030 S03: read again, it opens
+ok 97 - STORY-030 S04: the other calendar clears, and the one that fails still keeps it closed
+ok 98 - STORY-030 S05: the guide removes the calendar that fails, and the departure opens at once
+ok 99 - STORY-030 S06: beside the calendar that fails: its last read, and the try that did not work
+ok 100 - STORY-030 S07: beside the other: read at 16:05, and it worked
+ok 101 - STORY-030 S08: beside each, that some calendars are slow
+ok 102 - STORY-030 S09: one minute after the first failed try, the guide calendar says so
+ok 103 - STORY-030 S10: a try works, and the notice goes
+ok 104 - STORY-030 S11: after 23 hours 30 minutes, no message
+ok 105 - STORY-030 S12: after 24 hours, one message, in the agreed words, that names the site and shows no link
+ok 106 - STORY-030 S13: a day later, still failing, no other
+ok 107 - STORY-030 S14: read once, then failing for 24 hours again: a second message
+ok 108 - STORY-030 S15: support sees the site and its last read, and no failed try
+ok 109 - STORY-030 S16: the one entry that closed a departure can no longer be read, and it stays closed
+ok 110 - STORY-031 S01: the list holds what only this calendar closed
+ok 111 - STORY-031 S02: a second list holds what stays closed
+ok 112 - STORY-031 S03: with one ticked to close by hand, the other two open at once
+ok 113 - STORY-031 S04: the guide keeps the calendar, and nothing changes
+ok 114 - STORY-031 S05: 5 of the 9 busy times go with the calendar
+ok 115 - STORY-031 S06: no link and no mark is left, in the data or the logs
+ok 116 - STORY-031 S07: a read closes another date while the list is open, so the guide is shown it first
+ok 117 - STORY-031 S08: before adding a second guide, the warning lists every date
+ok 118 - STORY-031 S09: the calendars go, then the guide is added, and what they closed is open
+ok 119 - STORY-031 S10: the guide goes back, and both calendars stay
+ok 120 - STORY-031 S11: with two guides on the account, neither can connect a calendar
+ok 121 - STORY-031 S13: busy times go when they end, though the calendar cannot be read
+ok 122 - STORY-031 S14: a marked busy time goes as it ends, with its mark
+ok 123 - STORY-031 S15: support can neither remove a calendar nor connect one
+ok 124 - STORY-031 S16: a backup from before the removal is restored, and the link does not come back
+ok 125 - STORY-031 a date the other calendar is busy on, but has not closed yet, stays closed
+ok 126 - STORY-031 a calendar with nothing in it is removed on the way to pasting another link
+ok 127 - STORY-031 S17: a departure on the open list is moved, so the guide is shown the list again
+ok 128 - STORY-031 S18: Enter on a tick box in the removal list removes nothing
+ok 129 - STORY-031 S19: Enter on a tick box in the second guide warning removes nothing
+ok 130 - STORY-031 T04: a time with no zone goes when it ends, and one already over is never kept
+ok 131 - calendar files: a weekly time keeps its clock time when the clocks go back
+ok 132 - calendar files: a skipped hour moves on, a repeated hour is the first
+ok 133 - calendar files: repeats by weekday, by place in the month, and until a date
+ok 134 - calendar files: one date of a repeat can be left out, moved or cancelled
+ok 135 - calendar files: lengths, folded lines, alarms and other names for a zone
+ok 136 - calendar files: a file cut off half way is not a calendar
+ok 137 - calendar files: a zone the file defines changes with its summer time
+ok 138 - calendar files: repeats every few hours, by weekday, until a time, and with one left out
+ok 139 - calendar files: an entry that cannot be read fails the whole file
+
+# tests 139
+# pass 139
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0

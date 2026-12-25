@@ -1,0 +1,229 @@
+{
+  "description": "Realistic situations, each paired with the skill meant to answer it. Each skill's Output contract must ask for the four parts of standards/output-contract.md (baseline, trade-off, confidence, check date). Where a situation names a proof, an output from an example, that output must carry them too.",
+  "situations": [
+    {
+      "id": "Q01",
+      "skill": "accessibility-audit",
+      "situation": "The prototype is ready and an outfitter's office will use it by keyboard. Can we ship it?"
+    },
+    {
+      "id": "Q02",
+      "skill": "behavioural-read",
+      "situation": "We are about to add a discount to make groups book sooner.",
+      "proof": "examples/waypoint/ideas/REV-001-group-booking-behavioural-read.md"
+    },
+    {
+      "id": "Q03",
+      "skill": "build-personas",
+      "situation": "We have six interviews and forty reviews and no agreed picture of who we serve.",
+      "proof": "examples/waypoint/context/personas/README.md"
+    },
+    {
+      "id": "Q04",
+      "skill": "build-vertical",
+      "situation": "We sell to schools and none of the starters fits."
+    },
+    {
+      "id": "Q05",
+      "skill": "check-basis",
+      "situation": "The tester has a draft basis and wants to know what the story forgot."
+    },
+    {
+      "id": "Q06",
+      "skill": "check-factory",
+      "situation": "It is Monday. Which of our calls are due, and did they hold?"
+    },
+    {
+      "id": "Q07",
+      "skill": "code-qa",
+      "situation": "The release goes out on Friday and nobody knows which criteria have tests."
+    },
+    {
+      "id": "Q08",
+      "skill": "competitor-watch",
+      "situation": "A rival changed its pricing page last week. Does it matter to us?",
+      "proof": "examples/waypoint/factory/runs/RUN-2027-04-06-1/watch.md"
+    },
+    {
+      "id": "Q09",
+      "skill": "convene-council",
+      "situation": "Two of us disagree on whether a tentative entry should close a date."
+    },
+    {
+      "id": "Q10",
+      "skill": "decision-log",
+      "situation": "We agreed in a call to limit release 1 to solo guides.",
+      "proof": "examples/waypoint/decisions/DEC-058-release-1-is-solo-guides-only.md"
+    },
+    {
+      "id": "Q11",
+      "skill": "design-lens-review",
+      "situation": "The screens are drawn and engineering starts on Monday."
+    },
+    {
+      "id": "Q12",
+      "skill": "discovery-wayfinder",
+      "situation": "Outfitter calendars keep coming up and nobody knows where to begin.",
+      "proof": "examples/waypoint/decisions/DEC-064-outfitter-pilot-reads-the-company-feed.md"
+    },
+    {
+      "id": "Q13",
+      "skill": "domain-model",
+      "situation": "The PRD uses three words for the same thing and the sums do not add up."
+    },
+    {
+      "id": "Q14",
+      "skill": "drive",
+      "situation": "Take this voice note and sort the whole thing out."
+    },
+    {
+      "id": "Q15",
+      "skill": "exploratory-qa",
+      "situation": "The build is up. Is it safe to give to fifty guides?"
+    },
+    {
+      "id": "Q16",
+      "skill": "feedback-to-idea",
+      "situation": "Eleven support tickets this month mention calendars.",
+      "proof": "examples/waypoint/ideas/IDEA-002-guide-calendar-sync.md"
+    },
+    {
+      "id": "Q17",
+      "skill": "grill-me",
+      "situation": "I think this PRD is finished. Find the holes.",
+      "proof": "examples/waypoint/decisions/DEC-059-guide-marks-own-booking.md"
+    },
+    {
+      "id": "Q18",
+      "skill": "idea-to-verdict",
+      "situation": "Should we build calendar sync or not?",
+      "proof": "examples/waypoint/decisions/DEC-002-guide-calendar-sync-verdict.md"
+    },
+    {
+      "id": "Q19",
+      "skill": "launch-pack",
+      "situation": "The pilot starts next week and support has not been told."
+    },
+    {
+      "id": "Q20",
+      "skill": "leadership-review",
+      "situation": "Money and support time are at stake. What would the chief executive ask?",
+      "proof": "examples/waypoint/ideas/REV-002-leadership-review-of-the-support-test.md"
+    },
+    {
+      "id": "Q21",
+      "skill": "metrics-review",
+      "situation": "The pilot ended yesterday. Did it work?"
+    },
+    {
+      "id": "Q22",
+      "skill": "persona-uat",
+      "situation": "Would a first-time guide finish connecting a calendar without help?"
+    },
+    {
+      "id": "Q23",
+      "skill": "prd-to-prototype",
+      "situation": "The PRD is agreed and the team wants to see it."
+    },
+    {
+      "id": "Q24",
+      "skill": "prd-to-stories",
+      "situation": "Engineering wants to start. Cut this into stories."
+    },
+    {
+      "id": "Q25",
+      "skill": "release-notes",
+      "situation": "What do we tell guides about what shipped?"
+    },
+    {
+      "id": "Q26",
+      "skill": "research-brief",
+      "situation": "We think double-bookings are common. Is that true?",
+      "proof": "examples/waypoint/research/RES-002-guide-calendar-sync.md"
+    },
+    {
+      "id": "Q27",
+      "skill": "review-pack",
+      "situation": "Leadership meets on Tuesday with ten minutes for discovery.",
+      "proof": "examples/waypoint/ideas/REV-005-leadership-review-pack.md"
+    },
+    {
+      "id": "Q28",
+      "skill": "risk-register",
+      "situation": "This touches refunds and personal data. What could hurt us?"
+    },
+    {
+      "id": "Q29",
+      "skill": "run-the-line",
+      "situation": "Take IDEA-002 as far as it will go today."
+    },
+    {
+      "id": "Q30",
+      "skill": "signal-radar",
+      "situation": "What are we missing in the feedback?",
+      "proof": "examples/waypoint/factory/runs/RUN-2027-04-06-1/scan.md"
+    },
+    {
+      "id": "Q31",
+      "skill": "stakeholder-case",
+      "situation": "The head of support is against this and we meet tomorrow."
+    },
+    {
+      "id": "Q32",
+      "skill": "start-here",
+      "situation": "I have just installed this. Set it up for my company."
+    },
+    {
+      "id": "Q33",
+      "skill": "stories-to-build",
+      "situation": "The stories are ready. Get them built and tested."
+    },
+    {
+      "id": "Q34",
+      "skill": "story-to-tests",
+      "situation": "How will we know STORY-026 works?"
+    },
+    {
+      "id": "Q35",
+      "skill": "strategy-frameworks",
+      "situation": "Where can we win against a rival that charges less?"
+    },
+    {
+      "id": "Q36",
+      "skill": "tests-to-bugs",
+      "situation": "Three checks failed. What now?"
+    },
+    {
+      "id": "Q37",
+      "skill": "user-panel-review",
+      "situation": "What would our guides make of this design?"
+    },
+    {
+      "id": "Q38",
+      "skill": "verify-before-send",
+      "situation": "This goes to the board in an hour. Is every number right?"
+    },
+    {
+      "id": "Q39",
+      "skill": "win-loss",
+      "situation": "Why did fourteen guides choose someone else?",
+      "proof": "examples/waypoint/factory/runs/RUN-2027-04-06-1/win-loss.md"
+    },
+    {
+      "id": "Q40",
+      "skill": "write-prd",
+      "situation": "The verdict is Go. Write it up.",
+      "proof": "examples/waypoint/prds/PRD-002-calendar-sync-for-solo-guides.md"
+    },
+    {
+      "id": "Q41",
+      "skill": "write-scenarios",
+      "situation": "The basis is checked. Write the scenarios."
+    },
+    {
+      "id": "Q42",
+      "skill": "write-skill",
+      "situation": "We have done this same job four times by hand."
+    }
+  ]
+}

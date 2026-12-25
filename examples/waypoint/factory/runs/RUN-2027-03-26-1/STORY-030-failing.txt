@@ -1,0 +1,28 @@
+node --test test/STORY-030.test.mjs, before STORY-030's code was written. Cut to names, errors and counts.
+ok 1 - STORY-030 S01: three days of failed tries, and the departure stays closed
+ok 2 - STORY-030 S02: moved clear while the calendar fails, and the failed try does not open it
+ok 3 - STORY-030 S03: read again, it opens
+ok 4 - STORY-030 S04: the other calendar clears, and the one that fails still keeps it closed
+ok 5 - STORY-030 S06: beside the calendar that fails: its last read, and the try that did not work
+ok 6 - STORY-030 S07: beside the other: read at 16:05, and it worked
+ok 7 - STORY-030 S08: beside each, that some calendars are slow
+not ok 8 - STORY-030 S09: one minute after the first failed try, the guide calendar says so
+  error: 'You are Robin Ashdown. It is Thu 13 May, 14:36 in London. Home Change person Move the clock Outbox Waypoint Guide calendar Your calendar last read Thu 13 May, 14:05. Some calendars take a few hours to show chan
+  code: 'ERR_ASSERTION'
+not ok 9 - STORY-030 S10: a try works, and the notice goes
+  error: |-
+    Expected values to be strictly equal:
+ok 10 - STORY-030 S11: after 23 hours 30 minutes, no message
+not ok 11 - STORY-030 S12: after 24 hours, one message, in the agreed words, that names the site and shows no link
+  error: |-
+    Expected values to be strictly equal:
+not ok 12 - STORY-030 S13: a day later, still failing, no other
+  error: |-
+    Expected values to be strictly equal:
+not ok 13 - STORY-030 S14: read once, then failing for 24 hours again: a second message
+  error: |-
+    Expected values to be strictly equal:
+ok 14 - STORY-030 S15: support sees the site and its last read, and no failed try
+# tests 14
+# pass 9
+# fail 5

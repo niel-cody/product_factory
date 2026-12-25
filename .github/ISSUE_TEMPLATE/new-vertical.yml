@@ -1,0 +1,28 @@
+name: New vertical starter
+description: Propose a starter for an industry the factory does not cover yet.
+labels: [vertical]
+body:
+  - type: input
+    id: industry
+    attributes:
+      label: Industry
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who it covers
+      description: Typical products, buyers and users.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public sources
+      description: Regulation, standards or industry bodies the starter should cite.
+  - type: checkboxes
+    id: draft
+    attributes:
+      label: Draft
+      options:
+        - label: I have run build-vertical and can open a pull request with the five files.

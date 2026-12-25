@@ -1,0 +1,8 @@
+_private/
+node_modules/
+.next/
+out/
+.DS_Store
+.env*
+dist/
+/waypoint-tour/

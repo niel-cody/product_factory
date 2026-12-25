@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="design" content="DES-001">
+  <meta name="state" content="Decide on clashes: waiting: marked, opens at the next read">
+  <title>Decide on clashes: waiting: marked, opens at the next read</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="proto.js" defer></script>
+</head>
+<body>
+  <nav class="frame" aria-label="Prototype">
+    <p><b>2.4 Decide on clashes</b>, step 4 of 5<br>Waiting: marked, opens at the next read. Wed 12 May 2027, 18:40</p>
+    <p class="nav"><a href="index.html">Map</a> <a href="clash-one-marked.html">Previous</a> <a href="clash-changed.html">Next</a>
+      <label for="marks"><input type="checkbox" id="marks"> Mark drafted words</label></p>
+  </nav>
+  <main>
+    <p class="brand">Waypoint</p>
+    <p class="back"><a href="calendar-reopened.html"><span class="drafted">Guide calendar</span></a></p>
+    <h1><span class="drafted">2 clashes left</span></h1>
+    <div class="alert" role="status">
+      <p><strong><span class="drafted">Marked: Fri 28 May, 09:00 to 14:00.</span></strong> <span class="drafted">It goes back on sale by 19:05, when we next read your calendar, if nothing else closes it.</span></p>
+    </div>
+    <div class="how">
+    <p><span class="drafted">Is a busy time just your Waypoint booking, copied into your calendar? Mark it. A seat you are holding counts too. <strong>Marking puts the departure back on sale.</strong></span></p>
+    <p><span class="drafted">If it is anything else, leave it. The bookings and any held seat stand, and the departure stays closed to new ones.</span></p>
+    </div>
+    <section class="clash" id="may-15">
+      <h2>Sat 15 May, Crib Goch ridge day</h2>
+    <dl class="facts">
+      <div><dt><span class="drafted">Departure</span></dt><dd>08:30 to 16:30</dd></div>
+      <div><dt><span class="drafted">Seats</span></dt><dd><span class="drafted">2 of 3 booked</span></dd></div>
+      <div><dt><span class="drafted">State</span></dt><dd><span data-source="PRD-002 rule 24">Closed</span><span class="drafted">, 1 busy time left to decide</span></dd></div>
+    </dl>
+    <dl class="facts">
+      <div><dt><span class="drafted">Calendar busy</span></dt><dd>12:00 to 14:00 <span class="sub"><span class="drafted">Marked as your Waypoint booking.</span> <a href="#note"><span class="drafted">Undo</span><span class="vh"> the mark on 12:00 to 14:00, Sat 15 May</span></a></span></dd></div>
+    </dl>
+    <dl class="facts">
+      <div><dt><span class="drafted">Calendar busy</span></dt><dd>15:00 to 16:00</dd></div>
+    </dl>
+      <a class="btn second" href="#note"><span data-source="PRD-002 rule 24">This is my Waypoint booking</span><span class="vh">, Sat 15 May, 15:00 to 16:00</span></a>
+      <p class="act"><a href="#note"><span class="drafted">See the bookings for Sat 15 May</span></a></p>
+    </section>
+    <section class="clash" id="may-22">
+      <h2>Sat 22 May, Learn to lead, two days</h2>
+    <dl class="facts">
+      <div><dt><span class="drafted">Departure</span></dt><dd>Sat 09:00 to Sun 17:00</dd></div>
+      <div><dt><span class="drafted">Calendar busy</span></dt><dd>Sun 10:00 to 16:00</dd></div>
+      <div><dt><span class="drafted">Seats</span></dt><dd><span class="drafted">0 of 4 booked, 1 held until Fri 14 May, 17:00</span></dd></div>
+    </dl>
+    <p><span data-source="PRD-002 rule 25">Held seats can still be paid for.</span></p>
+      <a class="btn second" href="#note"><span data-source="PRD-002 rule 24">This is my Waypoint booking</span><span class="vh">, Sun 23 May, 10:00 to 16:00</span></a>
+      <p class="act"><a href="#note"><span class="drafted">See the held seat for Sat 22 May</span></a></p>
+    </section>
+    <h2><span class="drafted">Waiting to open</span></h2>
+    <section class="clash" id="may-28">
+      <h3>Fri 28 May, Glacier walk, Chamonix</h3>
+    <dl class="facts">
+      <div><dt><span class="drafted">Departure</span></dt><dd>09:00 to 14:00 Chamonix time</dd></div>
+      <div><dt><span class="drafted">Seats</span></dt><dd><span class="drafted">2 of 6 booked</span></dd></div>
+      <div><dt><span class="drafted">State</span></dt><dd><span data-source="PRD-002 rule 24">Closed</span><span class="drafted">, opens by 19:05</span></dd></div>
+      <div><dt><span class="drafted">Calendar busy</span></dt><dd>09:00 to 14:00 Chamonix time <span class="sub"><span class="drafted">Marked as your Waypoint booking.</span> <a href="clash-one-marked.html"><span class="drafted">Undo</span><span class="vh"> the mark on 09:00 to 14:00, Fri 28 May</span></a></span></dd></div>
+    </dl>
+
+    </section>
+  </main>
+  <aside class="note" id="note" aria-label="Note for reviewers">
+    <p><strong>Shows.</strong> Rule 24: the busy time is ignored for this departure, and the next read reopens it.</p>
+    <p>The departure waits for the 19:05 read (D12). The guide calendar link opens the next morning, when Fri 28 May is on sale.</p>
+    <p><strong>Words.</strong> PRD for Closed, “This is my Waypoint booking” and the held seat line; the rest drafted.</p>
+    <p><strong>Answered, Q-P6.</strong> Whether a guide can take back “This is my Waypoint booking”. <strong>Answer:</strong> Yes, for as long as the mark lasts. The busy time counts again, so the departure stays closed, or closes at the next read if it had opened.</p>
+  </aside>
+</body>
+</html>

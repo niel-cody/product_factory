@@ -1,0 +1,13 @@
+node --test test/STORY-027.test.mjs: the new checks on the build before the fixes. Cut to names, values and counts.
+not ok 16 - STORY-027 S18: a date that has passed is refused, and the Date field says so
+  expected: 1
+  actual: 0
+not ok 17 - STORY-027 each other field that is refused is named too
+  expected: 1
+  actual: 0
+not ok 18 - STORY-027 S19: the pages of two departures of one trip have titles that tell them apart
+  expected: true
+  actual: false
+# tests 19
+# pass 16
+# fail 3

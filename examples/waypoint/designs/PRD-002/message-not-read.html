@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="design" content="DES-001">
+  <meta name="state" content="Look after connected calendars: stale: not read for 24 hours">
+  <title>Look after connected calendars: stale: not read for 24 hours</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="proto.js" defer></script>
+</head>
+<body>
+  <nav class="frame" aria-label="Prototype">
+    <p><b>4.4 Look after connected calendars</b>, step 4 of 6<br>Stale: not read for 24 hours. Fri 14 May 2027, 14:05</p>
+    <p class="nav"><a href="index.html">Map</a> <a href="calendars-failed.html">Previous</a> <a href="calendar-remove.html">Next</a>
+      <label for="marks"><input type="checkbox" id="marks"> Mark drafted words</label></p>
+  </nav>
+  <main>
+    <p class="brand">Waypoint</p>
+    <dl class="mailhead">
+      <div><dt><span class="drafted">From</span></dt><dd>Waypoint</dd></div>
+      <div><dt><span class="drafted">Sent</span></dt><dd>Fri 14 May, 14:05</dd></div>
+    </dl>
+    <h1><span class="drafted">We cannot read calendar.example.com</span></h1>
+    <p><span data-source="PRD-002 words on screen, calendar not read for 24 hours">We have not been able to read your calendar since Thu 13 May, 14:05. Departures it closed stay closed, and new busy times will not close anything. Check the link, or close dates by hand.</span></p>
+    <p><span class="drafted">Waypoint does not show a saved link. Check it in your own calendar's sharing settings.</span></p>
+    <p class="act"><a href="calendars-failed.html"><span class="drafted">Open connected calendars</span></a></p>
+  </main>
+  <aside class="note" id="note" aria-label="Note for reviewers">
+    <p><strong>Shows.</strong> Rule 19: one message once a calendar has not been read for 24 hours.</p>
+    <p>It is sent once. A new failure after a good read sends a new one. The link opens Connected calendars as drawn on Thursday.</p>
+    <p><strong>Words.</strong> PRD for the message; the rest drafted.</p>
+    <p><strong>Answered, Q-P4.</strong> How the messages in rules 19 and 25 reach the guide. <strong>Answer:</strong> The way Waypoint tells guides about a new booking today. They are drawn as emails.</p>
+  </aside>
+</body>
+</html>

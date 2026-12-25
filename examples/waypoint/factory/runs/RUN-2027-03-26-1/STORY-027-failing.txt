@@ -1,0 +1,39 @@
+node --test test/STORY-027.test.mjs, before STORY-027's code was written. Cut to names, errors and counts.
+not ok 1 - STORY-027 S01: the busy time goes, and the next read opens the departure
+  error: |-
+    Expected values to be strictly equal:
+ok 2 - STORY-027 S02: one of two calendars clears, and the departure stays closed
+ok 3 - STORY-027 S03: the calendar clears, and the close by hand stays
+not ok 4 - STORY-027 S04: with the calendar clear, the guide lifts their own close
+  error: |-
+    Expected values to be strictly equal:
+not ok 5 - STORY-027 S05: pressing Reopen while busy is refused, and names the calendar
+  error: 'You are Robin Ashdown. It is Thu 13 May, 12:05 in London. Home Change person Move the clock Outbox Waypoint Guide calendar Your calendar last read Thu 13 May, 12:05. The latest try worked. S
+not ok 6 - STORY-027 S07: two calendars on one site are named by number
+  error: 'You are Robin Ashdown. It is Thu 13 May, 12:05 in London. Home Change person Move the clock Outbox Waypoint Guide calendar calendar.example.com 1 last read Thu 13 May, 12:05. The latest try 
+not ok 7 - STORY-027 S08: closed by hand too, the refusal does not promise to open
+  error: 'You are Robin Ashdown. It is Thu 13 May, 12:05 in London. Home Change person Move the clock Outbox Waypoint Guide calendar Your calendar last read Thu 13 May, 12:05. The latest try worked. S
+not ok 8 - STORY-027 S09: that refused press did not lift the close by hand
+  error: 'You are Robin Ashdown. It is Thu 13 May, 12:05 in London. Home Change person Move the clock Outbox Waypoint Guide calendar Your calendar last read Thu 13 May, 12:05. The latest try worked. S
+not ok 9 - STORY-027 S10: an earlier start runs into a busy time, so the next read closes it
+  error: |-
+    Expected values to be strictly equal:
+not ok 10 - STORY-027 S11: a start moved clear of the busy time opens at the next read
+  error: |-
+    Expected values to be strictly equal:
+not ok 11 - STORY-027 S12: before that read, pressing Reopen says when it is checked
+  error: |-
+    Expected values to be strictly equal:
+not ok 12 - STORY-027 S17: a new meeting point moves the hours to its own time zone
+  error: |-
+    Expected values to be strictly equal:
+not ok 13 - STORY-027 S13: a departure listed while the calendar cannot be read closes on what Waypoint holds
+  error: "Cannot read properties of undefined (reading 'id')"
+not ok 14 - STORY-027 S14: a support agent who sends the request another way reads the same refusal
+  error: 'You are Support agent. It is Thu 13 May, 12:05 in London. Home Change person Move the clock Outbox Waypoint Only a guide can open this page.'
+not ok 15 - STORY-027 S16: with a calendar connected, the guide calendar says what to do about a phone booking
+  error: |-
+    The expression evaluated to a falsy value:
+# tests 15
+# pass 2
+# fail 13

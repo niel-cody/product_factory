@@ -1,0 +1,19 @@
+node --test test/STORY-026.test.mjs: the new checks on the build before the fixes. Cut to names, values and counts.
+not ok 18 - STORY-026 S18: a zone the calendar file defines is converted
+  expected: 'Closed'
+  actual: 'Open'
+not ok 19 - STORY-026 S19: an entry that repeats every hour from the day before closes the departure
+  expected: 'Closed'
+  actual: 'Open'
+not ok 20 - STORY-026 S20: of an entry, only its start, its end and that it is tentative are kept
+  expected:
+  actual:
+not ok 21 - STORY-026 T01: neither the organiser nor the entry's id is stored, and only rule 5's fields are kept
+  expected:
+  actual:
+not ok 26 - STORY-026 a calendar with one entry that cannot be read is refused, with the reason, and nothing is saved
+  expected: 422
+  actual: 200
+# tests 26
+# pass 21
+# fail 5

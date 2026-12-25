@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DES-001: Calendar sync for solo guides, prototype map</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="map">
+  <main>
+    <h1>Calendar sync for solo guides: prototype map</h1>
+    <p>DES-001, built from PRD-002 as updated 24 March 2027. 24 screens, no open questions. Drawn for a phone, 390 pixels wide.</p>
+    <p>Tick “Mark drafted words” above any screen: a <span class="legend">dashed underline</span> means the words are a proposal. Words with a source in brackets come from PRD-002. Trips, dates and seat counts are invented.</p>
+    <p>Buttons that act, such as Reopen, Undo and Remove calendar, are links here so the screens open without a script. In the build they must be real buttons. A control that jumps to the grey note leads to something not drawn.</p>
+    <p><a class="btn" href="calendar-first.html">Start at the first screen</a></p>
+    <h2>1. Connect a calendar (solo guide)</h2>
+    <ul class="flow">
+      <li><span class="n">1.1</span><span><a href="calendar-first.html">First use</a><br>Rules 1 and 2: connecting is optional, and starts in the guide calendar.</span></li>
+      <li><span class="n">1.2</span><span><a href="connect-form.html">Normal: paste the link</a><br>Rules 2, 4 and 8: paste a link, after reading what Waypoint keeps.</span></li>
+      <li><span class="n">1.3</span><span><a href="connect-refused.html">Refused: link cannot be read</a><br>Rule 3: refused at once, with the reason, and nothing saved.</span></li>
+      <li><span class="n">1.4</span><span><a href="connect-empty.html">Empty: no busy times found</a><br>Rules 2, 6 and 18: connected and read, with nothing in it.</span></li>
+      <li><span class="n">1.5</span><span><a href="calendar-closed.html">Success: the first read closes departures</a><br>Rules 5, 9 to 12, 18 and 21: busy times close what they overlap, and only that.</span></li>
+    </ul>
+    <h2>2. Decide on clashes (solo guide)</h2>
+    <ul class="flow">
+      <li><span class="n">2.1</span><span><a href="clash-message.html">Normal: one message lists every new clash</a><br>Rule 25: one message a read, and never the busy times.</span></li>
+      <li><span class="n">2.2</span><span><a href="clashes.html">Normal: three clashes to decide</a><br>Rules 12, 13, 14 and 24: each departure beside its busy time, and the guide decides.</span></li>
+      <li><span class="n">2.3</span><span><a href="clash-one-marked.html">Partial: one of two busy times marked</a><br>Rule 24: each entry needs its own mark, so the departure stays closed.</span></li>
+      <li><span class="n">2.4</span><span><a href="clash-marked.html">Waiting: marked, opens at the next read</a><br>Rule 24: the busy time is ignored for this departure, and the next read reopens it.</span></li>
+      <li><span class="n">2.5</span><span><a href="clash-changed.html">Edge: a marked time has changed</a><br>Rule 24: a changed time counts again, and the guide is asked.</span></li>
+    </ul>
+    <h2>3. Run the guide calendar (solo guide)</h2>
+    <ul class="flow">
+      <li><span class="n">3.1</span><span><a href="departure-reopen-refused.html">Refused: reopen while busy</a><br>Rule 15: nobody can reopen it while a calendar shows the time as busy.</span></li>
+      <li><span class="n">3.2</span><span><a href="calendar-reopened.html">Normal: a time clears and its departure opens</a><br>Rules 16 and 24: opens by itself, unless the guide also closed it by hand.</span></li>
+      <li><span class="n">3.3</span><span><a href="departure-changed.html">Waiting: a changed start and a marked time</a><br>Rules 24 and 28: the next read closes or reopens each one.</span></li>
+    </ul>
+    <h2>4. Look after connected calendars (solo guide)</h2>
+    <ul class="flow">
+      <li><span class="n">4.1</span><span><a href="calendars-read.html">Normal: two calendars, both read</a><br>Rules 2, 6, 8 and 18: when each was last read, and never its link.</span></li>
+      <li><span class="n">4.2</span><span><a href="calendar-failed.html">Partial: the guide calendar when one read fails</a><br>Rules 17, 18 and 21: the guide calendar says at once that a read did not work.</span></li>
+      <li><span class="n">4.3</span><span><a href="calendars-failed.html">Partial: one calendar cannot be read</a><br>Rules 17 and 18: the failed try shows, and closed departures stay closed.</span></li>
+      <li><span class="n">4.4</span><span><a href="message-not-read.html">Stale: not read for 24 hours</a><br>Rule 19: one message once a calendar has not been read for 24 hours.</span></li>
+      <li><span class="n">4.5</span><span><a href="calendar-remove.html">Undo: what reopens, before removing</a><br>Rules 15, 20, 26 and 29: every departure that will reopen, with a way to close it or keep the calendar.</span></li>
+      <li><span class="n">4.6</span><span><a href="calendar-removed.html">Success: removed, and departures reopened</a><br>Rule 20: what only that calendar closed opens at once.</span></li>
+    </ul>
+    <h2>5. Add a second guide (solo guide)</h2>
+    <ul class="flow">
+      <li><span class="n">5.1</span><span><a href="second-guide.html">Edge: a second guide stops sync</a><br>Rule 27: a plain warning, the list, and a way back.</span></li>
+      <li><span class="n">5.2</span><span><a href="second-guide-stopped.html">Success: sync stopped, before the guide is added</a><br>Rules 20 and 27: the calendars go first, and what they closed is back on sale.</span></li>
+    </ul>
+    <h2>6. Support looks at the account (support agent)</h2>
+    <ul class="flow">
+      <li><span class="n">6.1</span><span><a href="support-refused.html">Refused: only the guide can remove a calendar</a><br>Who may change it, rows 1 and 3: what support sees, and the refusal.</span></li>
+    </ul>
+    <h2>7. A traveller books (traveller)</h2>
+    <ul class="flow">
+      <li><span class="n">7.1</span><span><a href="traveller-trip.html">Normal: closed is closed</a><br>Rule 22: closed by a busy time looks exactly like closed by hand.</span></li>
+      <li><span class="n">7.2</span><span><a href="traveller-paid.html">Edge: paid after the date closed</a><br>Rules 14, 22 and 30: the traveller is asked to check with the guide before booking travel.</span></li>
+    </ul>
+    <h2>Not on any screen</h2>
+    <ul class="plain">
+      <li><strong>Rule 1, the listing form.</strong> It never asks for a calendar, so it does not change.</li>
+      <li><strong>Rule 2, guides who are not invited.</strong> They see no offer.</li>
+      <li><strong>Rule 6, numbering two calendars on one site.</strong> The two calendars drawn are on different sites. Two on one site would carry a number after the name.</li>
+      <li><strong>Rule 7, deleting ended busy times.</strong> Nothing on a screen changes when it happens. The connect screen promises it.</li>
+      <li><strong>Rule 14, holding a seat after the close.</strong> It works as after a close by hand today, so it has no new screen.</li>
+      <li><strong>Rules 23 and 29, the pilot count and closing times.</strong> The guide never sees them, beyond the words on the connect screen.</li>
+      <li><strong>Order 4, the 14 days' notice if sync stops.</strong> It comes only after the July decision, and the PRD gives no words for it.</li>
+      <li><strong>A summary of everything that changed since the guide last looked.</strong> Sam Rivera left it until the pilot shows somebody wants it. Each row has a date and time instead.</li>
+    </ul>
+  </main>
+</body>
+</html>

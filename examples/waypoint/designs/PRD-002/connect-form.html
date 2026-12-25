@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="design" content="DES-001">
+  <meta name="state" content="Connect a calendar: normal: paste the link">
+  <title>Connect a calendar: normal: paste the link</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="proto.js" defer></script>
+</head>
+<body>
+  <nav class="frame" aria-label="Prototype">
+    <p><b>1.2 Connect a calendar</b>, step 2 of 5<br>Normal: paste the link. Wed 12 May 2027, 18:32</p>
+    <p class="nav"><a href="index.html">Map</a> <a href="calendar-first.html">Previous</a> <a href="connect-refused.html">Next</a>
+      <label for="marks"><input type="checkbox" id="marks"> Mark drafted words</label></p>
+  </nav>
+  <main>
+    <p class="brand">Waypoint</p>
+    <p class="back"><a href="calendar-first.html"><span class="drafted">Guide calendar</span></a></p>
+    <h1><span class="drafted">Connect your calendar</span></h1>
+    <div class="field">
+      <label for="link"><span class="drafted">Your calendar's link</span></label>
+      <input id="link" type="url" value="" aria-describedby="link-help" autocomplete="off">
+      <div class="help" id="link-help">
+        <p><span class="drafted">To find it:</span></p>
+        <ol class="plain">
+          <li><span class="drafted">Open your calendar in a web browser. Phone apps often leave the link out.</span></li>
+          <li><span class="drafted">Open the settings for that one calendar.</span></li>
+          <li><span class="drafted">Look under sharing or publishing.</span></li>
+          <li><span class="drafted">Copy the link that ends in .ics.</span></li>
+        </ol>
+        <p><span class="drafted">A spreadsheet or a paper diary will not work.</span></p>
+      </div>
+    </div>
+    <div class="terms">
+      <h2><span class="drafted">What we keep</span></h2>
+      <p><span data-source="PRD-002 words on screen, connect screen">We keep two things.</span></p>
+      <ul class="plain">
+        <li><span data-source="PRD-002 words on screen, connect screen">Your calendar's link, when you are busy, which times are tentative and which you mark as Waypoint bookings: until each time ends, or you remove the calendar.</span></li>
+        <li><span data-source="PRD-002 words on screen, connect screen">How often and when your calendar closes a departure, and how often only for a tentative time: until 30 June 2027, even if you remove it.</span></li>
+      </ul>
+    </div>
+    <p><a class="btn " href="calendar-closed.html" data-wait="Reading your calendar"><span class="drafted">Connect calendar</span></a></p>
+    <p role="status" class="vh" id="wait"></p>
+  </main>
+  <aside class="note" id="note" aria-label="Note for reviewers">
+    <p><strong>Shows.</strong> Rules 2, 4 and 8: paste a link, after reading what Waypoint keeps.</p>
+    <p>Press the button to see the wait: it reads “Reading your calendar”, cannot be pressed twice, and is announced as a status. Nothing is saved until the read works.</p>
+    <p><strong>Words.</strong> PRD for what we keep; the rest drafted.</p>
+    <p><strong>Answered, Q-P2.</strong> What the guide sees while the first read runs. <strong>Answer:</strong> The connect screen stays, with the button reading “Reading your calendar”. Nothing is saved until the link has been read.</p>
+    <p><strong>Answered, Q-P12.</strong> How much help the guide gets to find their calendar's link. <strong>Answer:</strong> Changed by Sam Rivera: short steps, and different help once a link is refused.</p>
+  </aside>
+</body>
+</html>

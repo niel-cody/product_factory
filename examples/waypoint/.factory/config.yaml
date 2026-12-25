@@ -1,0 +1,12 @@
+# Workspace settings for the Waypoint example.
+product: Waypoint
+owner: Sam Rivera
+vertical: marketplaces      # a folder in verticals/, or "custom"
+adapters:
+  ideas: files              # files | github-issues | linear | jira | notion
+  docs: files
+  designs: html             # html | penpot | figma
+  metrics: csv              # csv | posthog | amplitude
+teach: false                # true adds a teaching note after each step
+autonomy_level: 1           # 1 copilot, 2 line, 3 trusted stations, 4 factory
+setup_role: pm              # pm | founder | designer | engineer | leader

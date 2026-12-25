@@ -1,0 +1,13 @@
+node --test test/STORY-031.test.mjs: the new checks on the build before the fixes. Cut to names, values and counts.
+not ok 18 - STORY-031 S17: a departure on the open list is moved, so the guide is shown the list again
+  expected: 2
+  actual: 1
+not ok 19 - STORY-031 S18: Enter on a tick box in the removal list removes nothing
+  expected: 2
+  actual: 1
+not ok 20 - STORY-031 S19: Enter on a tick box in the second guide warning removes nothing
+  expected: 2
+  actual: 0
+# tests 21
+# pass 18
+# fail 3

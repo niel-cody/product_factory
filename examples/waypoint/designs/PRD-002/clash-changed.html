@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="design" content="DES-001">
+  <meta name="state" content="Decide on clashes: edge: a marked time has changed">
+  <title>Decide on clashes: edge: a marked time has changed</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="proto.js" defer></script>
+</head>
+<body>
+  <nav class="frame" aria-label="Prototype">
+    <p><b>2.5 Decide on clashes</b>, step 5 of 5<br>Edge: a marked time has changed. Thu 13 May 2027, 12:05</p>
+    <p class="nav"><a href="index.html">Map</a> <a href="clash-marked.html">Previous</a> <a href="departure-reopen-refused.html">Next</a>
+      <label for="marks"><input type="checkbox" id="marks"> Mark drafted words</label></p>
+  </nav>
+  <main>
+    <p class="brand">Waypoint</p>
+    <p class="back"><a href="calendar-reopened.html"><span class="drafted">Guide calendar</span></a></p>
+    <h1><span class="drafted">Is this still your Waypoint booking?</span></h1>
+    <p><span class="drafted">You marked this busy time as your own booking. It has since changed in your calendar, so the departure is closed.</span></p>
+    <dl class="facts">
+      <div><dt><span class="drafted">Trip</span></dt><dd>Glacier walk, Chamonix</dd></div>
+      <div><dt><span class="drafted">Departure</span></dt><dd>Fri 28 May, 09:00 to 14:00 Chamonix time</dd></div>
+      <div><dt><span class="drafted">Calendar busy</span></dt><dd>09:00 to 16:00 Chamonix time <span class="sub"><span class="drafted">08:00 to 15:00 in London</span></span></dd></div>
+      <div><dt><span class="drafted">Seats</span></dt><dd><span class="drafted">2 of 6 booked</span></dd></div>
+      <div><dt><span class="drafted">State</span></dt><dd><span data-source="PRD-002 rule 24">Closed</span></dd></div>
+    </dl>
+    <p><span class="drafted">Mark it again and the departure goes back on sale by 12:35. If it is anything else, leave it. The 2 bookings stand, and the departure stays closed.</span></p>
+    <p><a class="btn second" href="#note"><span data-source="PRD-002 rule 24">This is my Waypoint booking</span><span class="vh">, Fri 28 May, 09:00 to 16:00</span></a></p>
+    <p class="act"><a href="#note"><span class="drafted">See the bookings for Fri 28 May</span></a></p>
+  </main>
+  <aside class="note" id="note" aria-label="Note for reviewers">
+    <p><strong>Shows.</strong> Rule 24: a changed time counts again, and the guide is asked.</p>
+    <p>The read that found the change closed the departure. Only the new time shows, because Waypoint has no reason to keep the old one. Screen 3.3 shows the guide calendar after the guide marks it again.</p>
+    <p><strong>Words.</strong> PRD for Closed and “This is my Waypoint booking”; the rest drafted.</p>
+    <p><strong>Answered, Q-P7.</strong> Whether a marked time that changes sends the message in rule 25. <strong>Answer:</strong> Yes. Marking cleared the first clash, so this is a new one.</p>
+  </aside>
+</body>
+</html>

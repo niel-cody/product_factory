@@ -1,0 +1,14 @@
+# The gate. Every action a skill takes belongs to one class, and each class has a light.
+# Green runs alone. Amber waits for a person, with the exact change to approve. Red stops and asks.
+# A new workspace starts with everything Amber except workspace drafts.
+default: amber
+classes:
+  write-workspace-draft:   { light: green }   # drafts inside the workspace only
+  amend-approved-artifact: { light: amber }   # changing something a person approved
+  write-external-tool:     { light: amber }   # anything through an adapter other than files
+  publish-or-send:         { light: red }     # email, post, publish, share outside
+  delete:                  { light: red }
+  spend-money:             { light: red }
+# Appended by check-factory when a person accepts a promotion: class, light, date, evidence.
+# A class earns Green with 8 of its last 10 graded passes and no correction.
+promotions: []

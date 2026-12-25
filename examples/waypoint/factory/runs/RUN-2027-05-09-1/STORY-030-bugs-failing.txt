@@ -1,0 +1,7 @@
+node --test test/STORY-030.test.mjs: the new checks on the build before the fixes. Cut to names, values and counts.
+not ok 16 - STORY-030 S16: the one entry that closed a departure can no longer be read, and it stays closed
+  expected: 'Closed'
+  actual: 'Open'
+# tests 16
+# pass 15
+# fail 1

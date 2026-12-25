@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="design" content="DES-001">
+  <meta name="state" content="A traveller books: normal: closed is closed">
+  <title>A traveller books: normal: closed is closed</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="proto.js" defer></script>
+</head>
+<body>
+  <nav class="frame" aria-label="Prototype">
+    <p><b>7.1 A traveller books</b>, step 1 of 2<br>Normal: closed is closed. Thu 13 May 2027, 13:20</p>
+    <p class="nav"><a href="index.html">Map</a> <a href="support-refused.html">Previous</a> <a href="traveller-paid.html">Next</a>
+      <label for="marks"><input type="checkbox" id="marks"> Mark drafted words</label></p>
+  </nav>
+  <main>
+    <p class="brand">Waypoint</p>
+    <h1>Crib Goch ridge day</h1>
+    <p><span class="drafted">With Robin Ashdown. Eryri, North Wales.</span></p>
+    <dl class="facts">
+      <div><dt><span class="drafted">Price</span></dt><dd><span class="drafted">£120 a seat</span></dd></div>
+      <div><dt><span class="drafted">Length</span></dt><dd><span class="drafted">8 hours</span></dd></div>
+      <div><dt><span class="drafted">Group</span></dt><dd><span class="drafted">3 at most</span></dd></div>
+    </dl>
+    <h2 class="month">May 2027</h2>
+    <ul class="deps">
+      <li class="dep is-closed">
+        <span class="date"><span class="dow">Sat</span> <span class="num">15</span><span class="vh"> May</span></span>
+        <span class="what"><strong>08:30 to 16:30</strong></span>
+        <span class="state"><span data-source="PRD-002 rule 22">Closed</span></span>
+      </li>
+      <li class="dep is-open">
+        <span class="date"><span class="dow">Tue</span> <span class="num">18</span><span class="vh"> May</span></span>
+        <span class="what"><strong>08:30 to 16:30</strong><span><span class="drafted">3 seats left</span></span></span>
+        <span class="state"><span data-source="PRD-002 rule 16">Open</span></span>
+      </li>
+      <li class="dep is-closed">
+        <span class="date"><span class="dow">Thu</span> <span class="num">20</span><span class="vh"> May</span></span>
+        <span class="what"><strong>08:30 to 16:30</strong></span>
+        <span class="state"><span data-source="PRD-002 rule 22">Closed</span></span>
+      </li>
+      <li class="dep is-closed">
+        <span class="date"><span class="dow">Tue</span> <span class="num">25</span><span class="vh"> May</span></span>
+        <span class="what"><strong>08:30 to 16:30</strong></span>
+        <span class="state"><span data-source="PRD-002 rule 22">Closed</span></span>
+      </li>
+    </ul>
+  </main>
+  <aside class="note" id="note" aria-label="Note for reviewers">
+    <p><strong>Shows.</strong> Rule 22: closed by a busy time looks exactly like closed by hand.</p>
+    <p>Sat 15 May and Tue 25 May are closed by busy times, and Thu 20 May by hand. They look the same, and nothing on the page mentions a calendar or sync. Holding a seat works as it does today (rule 14). Booking is unchanged, so it is not drawn.</p>
+    <p><strong>Words.</strong> PRD for Open and Closed; the rest drafted.</p>
+    <p><strong>Answered, Q-P11.</strong> What a traveller sees on a closed departure. <strong>Answer:</strong> The date stays on the page with the word “Closed” and no reason.</p>
+  </aside>
+</body>
+</html>

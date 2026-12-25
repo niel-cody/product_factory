@@ -1,0 +1,18 @@
+# Workspace settings, filled in by start-here on 5 February 2027.
+product: "Ledgerline"
+owner: "Nia Calloway"
+vertical: financial-services-and-payments
+adapters:
+  ideas: files
+  docs: files
+  designs: html
+  metrics: csv
+teach: true                 # a founder new to product work
+autonomy_level: 1
+setup_role: founder
+# Notes on this mini example
+# - Three stations are off in factory/line.yaml: model, prototype and design-review.
+#   The example shows Signal to Stories in 15 minutes. Waypoint shows those three in full.
+# - The model station's run_if holds here (the PRD touches money). Switching it off is a cut made
+#   for length, not advice. A real team should run domain-model on this PRD.
+# - One persona was written. The anti-persona, seats and test personas were left out for length.

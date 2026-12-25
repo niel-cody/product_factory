@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Invented for the Waypoint example//EN
+BEGIN:VEVENT
+UID:c1@example.com
+DTSTART;TZID=Europe/London:20270531T090000
+DTEND;TZID=Europe/London:20270531T130000
+SUMMARY:Marketplace booking, two climbers
+END:VEVENT
+BEGIN:VEVENT
+UID:c2@example.com
+DTSTART;TZID=Europe/London:20270514T090000
+DTEND;TZID=Europe/London:20270514T120000
+SUMMARY:Marketplace booking, one climber
+END:VEVENT
+END:VCALENDAR

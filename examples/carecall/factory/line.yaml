@@ -1,0 +1,145 @@
+# CareCall's line: the default with model, prototype and design-review off. Why: .factory/config.yaml.
+# The chief (run-the-line) walks it in order and works the first station whose output is missing.
+# Switch a station off with `enabled: false`, or add your own entry. The line is a default, not a rule.
+line: default
+stations:
+  - id: signal
+    stage: discover
+    skill: feedback-to-idea
+    needs: []
+    output: { type: idea, folder: ideas }
+    done_when: "idea has problem, hypothesis, success metric and at least one source, and is de-duplicated against every other idea"
+    optional: false
+
+  - id: research
+    stage: discover
+    skill: research-brief
+    needs: [signal]
+    output: { type: research, folder: research }
+    done_when: "brief covers five perspectives, every claim is cited and labelled, gaps are named, and the idea links to it"
+    optional: false
+
+  - id: verdict
+    stage: discover
+    skill: idea-to-verdict
+    # Research is a required input here, so the chief never takes an idea to a verdict without a brief.
+    # idea-to-verdict run on its own may go on without one, and then caps confidence at low.
+    needs: [research]
+    output: { type: verdict, folder: decisions }
+    done_when: "council verdict of Go, Not yet or No is recorded as a decision with the output contract, and the idea links to it"
+    optional: false
+    proceed_if: "verdict is Go"
+
+  - id: prd
+    stage: define
+    skill: write-prd
+    also: [risk-register]
+    also_if: "the idea touches money, health, personal data, safety or regulation"
+    needs: [verdict]
+    output: { type: prd, folder: prds }
+    done_when: "PRD has problem, users, goals and success metrics, scope and non-scope, rules, and open questions, and links to the idea and verdict"
+    optional: false
+
+  - id: grill
+    stage: define
+    skill: grill-me
+    mode: prd
+    needs: [prd]
+    output: { type: grill, folder: prds, suffix: grill }
+    done_when: "grill record has no open branches and every answer is reflected in the amended PRD"
+    optional: false
+
+  - id: model
+    enabled: false
+    stage: define
+    skill: domain-model
+    needs: [grill]
+    output: { type: model, folder: models }
+    done_when: "every invariant tested with worked numbers; every break answered by a decision"
+    optional: true
+    run_if: "the PRD touches quantities, money, inventory, scheduling or permissions"
+
+  - id: prototype
+    enabled: false
+    stage: design
+    skill: prd-to-prototype
+    needs: [grill]
+    output: { type: design, folder: designs }
+    done_when: "clickable HTML covers every flow and every state, and the PRD links to it"
+    optional: false
+
+  - id: design-review
+    enabled: false
+    stage: design
+    skill: design-lens-review
+    also: [user-panel-review]
+    needs: [prototype]
+    output: { type: review, folder: designs }
+    done_when: "findings and a verdict sit beside the prototype, and every blocker is resolved"
+    optional: false
+
+  - id: stories
+    stage: deliver
+    skill: prd-to-stories
+    needs: [grill]
+    output: { type: story, folder: stories }
+    done_when: "stories are vertical slices sized S or M, with Given/When/Then criteria, an examples table and a build brief, each linked to the PRD"
+    optional: false
+
+  - id: test-basis
+    stage: deliver
+    skill: story-to-tests
+    needs: [stories]
+    output: { type: test, folder: tests, suffix: basis }
+    done_when: "each story has a test basis with claims, gaps and scenarios, and every gap is answered"
+    optional: false
+
+  - id: ready
+    stage: deliver
+    skill: none
+    needs: [stories, test-basis]
+    output: { type: none }
+    done_when: "every artifact above is graded pass"
+    optional: false
+
+  - id: build
+    stage: build
+    skill: stories-to-build
+    needs: [ready]
+    output: { type: story, folder: stories }
+    done_when: "each story links to the PR or build that delivers it, with build notes"
+    optional: false
+
+  - id: verify
+    stage: verify
+    skill: exploratory-qa
+    also: [persona-uat, accessibility-audit, tests-to-bugs]
+    needs: [build]
+    output: { type: test, folder: tests, suffix: results }
+    done_when: "results are recorded, bugs are filed, and a Red, Amber or Green release verdict is recorded"
+    optional: false
+
+  - id: launch
+    stage: launch
+    skill: release-notes
+    also: [launch-pack]
+    needs: [verify]
+    output: { type: release, folder: launch }
+    done_when: "release notes, announcement, one-pager and enablement sit in the launch folder, or the pack says why a piece is left out"
+    optional: false
+
+  - id: measure
+    stage: learn
+    skill: metrics-review
+    needs: [launch]
+    output: { type: metric, folder: record }
+    done_when: "a scorecard against the PRD's success metrics is recorded with its outcome"
+    optional: false
+
+  - id: read-back
+    stage: learn
+    skill: check-factory
+    needs: [measure]
+    output: { type: none }
+    done_when: "every call due is compared with what happened, the track record is updated and corrections are logged"
+    optional: false

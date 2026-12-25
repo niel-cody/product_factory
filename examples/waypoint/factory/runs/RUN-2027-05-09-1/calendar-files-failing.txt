@@ -1,0 +1,6 @@
+node --test test/calendar-files.test.mjs, before the fixes. Cut to names, errors and counts.
+not ok 1 - test/calendar-files.test.mjs
+  error: 'test failed'
+# tests 1
+# pass 0
+# fail 1

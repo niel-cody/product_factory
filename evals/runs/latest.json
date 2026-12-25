@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-23",
+  "judges": 3,
+  "correct": 137,
+  "total": 139,
+  "score": 0.986,
+  "listing_hash": "eb176100b63ce788",
+  "requests_hash": "e459d0c9437e9bcf",
+  "skills": 49,
+  "splits": [],
+  "misses": [
+    "R44: expected feedback-to-idea, got build-personas",
+    "R45: expected factory-compass, got run-the-line"
+  ],
+  "run": "routing-2026-12-23-eb176100b63ce788.json"
+}

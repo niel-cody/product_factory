@@ -1,0 +1,6 @@
+node --test test/STORY-028.test.mjs: the new checks on the build before the fixes. Cut to names, values and counts.
+not ok 17 - STORY-028 S20: from the confirmation page, "Message your guide" opens a page for a message to them
+  expected: true
+# tests 17
+# pass 16
+# fail 1

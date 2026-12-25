@@ -1,0 +1,41 @@
+{
+  "now": "2027-05-12T17:30:00.000Z",
+  "people": [
+    {"id": "robin", "role": "guide", "name": "Robin Ashdown", "invited": true, "zone": "Europe/London"},
+    {"id": "lena", "role": "guide", "name": "Lena Brook", "invited": false, "zone": "Europe/London"},
+    {"id": "support", "role": "support", "name": "Support agent"},
+    {"id": "ada", "role": "traveller", "name": "Ada Finch"},
+    {"id": "tom", "role": "traveller", "name": "Tom Reyes"},
+    {"id": "sam", "role": "manager", "name": "Sam Rivera"}
+  ],
+  "places": {"llanberis": {"name": "Llanberis", "zone": "Europe/London"}, "pen": {"name": "Pen-y-Pass", "zone": "Europe/London"}, "ogwen": {"name": "Ogwen", "zone": "Europe/London"}, "chamonix": {"name": "Chamonix", "zone": "Europe/Paris"}},
+  "trips": [
+    {"id": "slate", "guideId": "robin", "name": "Evening slate climb, Llanberis", "area": "Eryri, North Wales", "price": 45, "seats": 4, "days": 1, "minutes": 180, "place": "llanberis"},
+    {"id": "crib", "guideId": "robin", "name": "Crib Goch ridge day", "area": "Eryri, North Wales", "price": 120, "seats": 3, "days": 1, "minutes": 480, "place": "pen"},
+    {"id": "taster", "guideId": "robin", "name": "Rock climbing taster, Ogwen", "area": "Eryri, North Wales", "price": 70, "seats": 6, "days": 1, "minutes": 420, "place": "ogwen"},
+    {"id": "lead", "guideId": "robin", "name": "Learn to lead, two days", "area": "Eryri, North Wales", "price": 220, "seats": 4, "days": 2, "minutes": 480, "place": "ogwen"},
+    {"id": "glacier", "guideId": "robin", "name": "Glacier walk, Chamonix", "area": "Chamonix, France", "price": 95, "seats": 6, "days": 1, "minutes": 300, "place": "chamonix"},
+    {"id": "tryfan", "guideId": "robin", "name": "Multi-pitch day, Tryfan", "area": "Eryri, North Wales", "price": 160, "seats": 2, "days": 1, "minutes": 480, "place": "ogwen"},
+    {"id": "sunrise", "guideId": "lena", "name": "Sunrise walk", "area": "Eryri, North Wales", "price": 40, "seats": 8, "days": 1, "minutes": 240, "place": "pen"}
+  ],
+  "departures": [
+    {"id": "slate-05-14", "guideId": "robin", "tripId": "slate", "date": "2027-05-14", "start": "17:30", "minutes": 180, "days": 1, "place": "llanberis", "seats": 4},
+    {"id": "crib-05-15", "guideId": "robin", "tripId": "crib", "date": "2027-05-15", "start": "08:30", "minutes": 480, "days": 1, "place": "pen", "seats": 3},
+    {"id": "taster-05-16", "guideId": "robin", "tripId": "taster", "date": "2027-05-16", "start": "09:00", "minutes": 420, "days": 1, "place": "ogwen", "seats": 6},
+    {"id": "crib-05-18", "guideId": "robin", "tripId": "crib", "date": "2027-05-18", "start": "08:30", "minutes": 480, "days": 1, "place": "pen", "seats": 3},
+    {"id": "crib-05-20", "guideId": "robin", "tripId": "crib", "date": "2027-05-20", "start": "08:30", "minutes": 480, "days": 1, "place": "pen", "seats": 3, "closedByHand": true, "closedAt": "2027-05-10T08:00:00.000Z"},
+    {"id": "lead-05-22", "guideId": "robin", "tripId": "lead", "date": "2027-05-22", "start": "09:00", "minutes": 480, "days": 2, "place": "ogwen", "seats": 4},
+    {"id": "crib-05-25", "guideId": "robin", "tripId": "crib", "date": "2027-05-25", "start": "08:30", "minutes": 480, "days": 1, "place": "pen", "seats": 3},
+    {"id": "glacier-05-28", "guideId": "robin", "tripId": "glacier", "date": "2027-05-28", "start": "09:00", "minutes": 300, "days": 1, "place": "chamonix", "seats": 6},
+    {"id": "tryfan-05-31", "guideId": "robin", "tripId": "tryfan", "date": "2027-05-31", "start": "09:00", "minutes": 480, "days": 1, "place": "ogwen", "seats": 2},
+    {"id": "sunrise-05-29", "guideId": "lena", "tripId": "sunrise", "date": "2027-05-29", "start": "04:30", "minutes": 240, "days": 1, "place": "pen", "seats": 8}
+  ],
+  "bookings": [
+    {"id": "booking-s1", "departureId": "slate-05-14", "traveller": "ada", "seats": 1, "paid": 45, "paidAt": "2027-05-04T10:00:00.000Z"},
+    {"id": "booking-s2", "departureId": "crib-05-15", "traveller": "tom", "seats": 2, "paid": 240, "paidAt": "2027-05-04T10:00:00.000Z"},
+    {"id": "booking-s3", "departureId": "glacier-05-28", "traveller": "ada", "seats": 2, "paid": 190, "paidAt": "2027-05-04T10:00:00.000Z"}
+  ],
+  "holds": [
+    {"id": "hold-s1", "departureId": "lead-05-22", "traveller": "ada", "seats": 1, "heldAt": "2027-05-12T16:00:00.000Z"}
+  ]
+}

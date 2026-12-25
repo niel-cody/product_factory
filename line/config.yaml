@@ -1,0 +1,14 @@
+# Workspace settings. start-here fills this in during set-up.
+product: ""                 # the product's name
+owner: ""                   # a person; the default owner of new artifacts
+vertical: custom            # a folder in verticals/, or "custom"
+adapters:
+  ideas: files              # files | github-issues | linear | jira | notion
+  docs: files
+  designs: html             # html | penpot | figma
+  metrics: csv              # csv | posthog
+# adapter_targets:         # where an outside tool writes, for each slot that uses one
+#   ideas: owner/repo
+teach: false                # true adds a teaching note after each step
+autonomy_level: 1           # 1 copilot, 2 line, 3 trusted stations, 4 factory
+setup_role: pm              # pm | founder | designer | engineer | leader

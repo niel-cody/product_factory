@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="design" content="DES-001">
+  <meta name="state" content="Look after connected calendars: normal: two calendars, both read">
+  <title>Look after connected calendars: normal: two calendars, both read</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="proto.js" defer></script>
+</head>
+<body>
+  <nav class="frame" aria-label="Prototype">
+    <p><b>4.1 Look after connected calendars</b>, step 1 of 6<br>Normal: two calendars, both read. Thu 13 May 2027, 13:10</p>
+    <p class="nav"><a href="index.html">Map</a> <a href="departure-changed.html">Previous</a> <a href="calendar-failed.html">Next</a>
+      <label for="marks"><input type="checkbox" id="marks"> Mark drafted words</label></p>
+  </nav>
+  <main>
+    <p class="brand">Waypoint</p>
+    <p class="back"><a href="calendar-reopened.html"><span class="drafted">Guide calendar</span></a></p>
+    <h1><span class="drafted">Connected calendars</span></h1>
+    <p><span class="drafted">Waypoint reads each calendar every 30 minutes.</span></p>
+    <section class="cal">
+      <h2>calendar.example.com</h2>
+    <dl class="facts">
+      <div><dt><span class="drafted">Connected</span></dt><dd>Wed 12 May</dd></div>
+      <div><dt><span class="drafted">Last read</span></dt><dd>Thu 13 May, 13:05</dd></div>
+      <div><dt><span class="drafted">Latest try</span></dt><dd><span class="drafted">Worked</span></dd></div>
+    </dl>
+    <p><span data-source="PRD-002 rule 18">Some calendars take a few hours to show changes.</span></p>
+    <p class="act"><a href="calendar-remove.html"><span class="drafted">Remove calendar.example.com</span></a></p>
+    </section>
+    <section class="cal">
+      <h2>climbs.example.org</h2>
+    <dl class="facts">
+      <div><dt><span class="drafted">Connected</span></dt><dd>Thu 13 May</dd></div>
+      <div><dt><span class="drafted">Last read</span></dt><dd>Thu 13 May, 13:05</dd></div>
+      <div><dt><span class="drafted">Latest try</span></dt><dd><span class="drafted">Worked</span></dd></div>
+    </dl>
+    <p><span data-source="PRD-002 rule 18">Some calendars take a few hours to show changes.</span></p>
+    <p class="act"><a href="#note"><span class="drafted">Remove climbs.example.org</span></a></p>
+    </section>
+    <p><a class="btn second" href="connect-form.html"><span class="drafted">Connect another calendar</span></a></p>
+  </main>
+  <aside class="note" id="note" aria-label="Note for reviewers">
+    <p><strong>Shows.</strong> Rules 2, 6, 8 and 18: when each was last read, and never its link.</p>
+    <p>The guide has since connected a second calendar. Each shows only the name of its site; two on one site would be numbered (rule 6). The link cannot be seen again.</p>
+    <p><strong>Words.</strong> PRD for the slow calendar line; the rest drafted.</p>
+    <p><strong>Answered, Q-P9.</strong> How a guide tells apart two calendars from the same site. <strong>Answer:</strong> Number them. Rule 6 said so on 2027-03-24, after Sam Rivera first agreed to the day each was connected, which still shows.</p>
+  </aside>
+</body>
+</html>

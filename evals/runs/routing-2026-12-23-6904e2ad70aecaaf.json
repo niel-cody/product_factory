@@ -1,0 +1,1317 @@
+{
+  "date": "2026-12-23",
+  "judges": 3,
+  "correct": 98,
+  "total": 100,
+  "score": 0.98,
+  "listing_hash": "6904e2ad70aecaaf",
+  "requests_hash": "11fe4189dcbbf9af",
+  "skills": 36,
+  "splits": [],
+  "misses": [
+    "R44: expected feedback-to-idea, got build-personas",
+    "R45: expected factory-compass, got run-the-line"
+  ],
+  "results": [
+    {
+      "id": "R01",
+      "expect": [
+        "start-here"
+      ],
+      "picks": [
+        "start-here",
+        "start-here",
+        "start-here"
+      ],
+      "majority": "start-here",
+      "ok": true
+    },
+    {
+      "id": "R02",
+      "expect": [
+        "start-here"
+      ],
+      "picks": [
+        "start-here",
+        "start-here",
+        "start-here"
+      ],
+      "majority": "start-here",
+      "ok": true
+    },
+    {
+      "id": "R03",
+      "expect": [
+        "start-here"
+      ],
+      "picks": [
+        "start-here",
+        "start-here",
+        "start-here"
+      ],
+      "majority": "start-here",
+      "ok": true
+    },
+    {
+      "id": "R04",
+      "expect": [
+        "factory-compass"
+      ],
+      "picks": [
+        "factory-compass",
+        "factory-compass",
+        "factory-compass"
+      ],
+      "majority": "factory-compass",
+      "ok": true
+    },
+    {
+      "id": "R05",
+      "expect": [
+        "factory-compass"
+      ],
+      "picks": [
+        "factory-compass",
+        "factory-compass",
+        "factory-compass"
+      ],
+      "majority": "factory-compass",
+      "ok": true
+    },
+    {
+      "id": "R06",
+      "expect": [
+        "factory-compass"
+      ],
+      "picks": [
+        "factory-compass",
+        "factory-compass",
+        "factory-compass"
+      ],
+      "majority": "factory-compass",
+      "ok": true
+    },
+    {
+      "id": "R07",
+      "expect": [
+        "drive"
+      ],
+      "picks": [
+        "drive",
+        "drive",
+        "drive"
+      ],
+      "majority": "drive",
+      "ok": true
+    },
+    {
+      "id": "R08",
+      "expect": [
+        "drive"
+      ],
+      "picks": [
+        "drive",
+        "drive",
+        "drive"
+      ],
+      "majority": "drive",
+      "ok": true
+    },
+    {
+      "id": "R09",
+      "expect": [
+        "build-personas"
+      ],
+      "picks": [
+        "build-personas",
+        "build-personas",
+        "build-personas"
+      ],
+      "majority": "build-personas",
+      "ok": true
+    },
+    {
+      "id": "R10",
+      "expect": [
+        "build-personas"
+      ],
+      "picks": [
+        "build-personas",
+        "build-personas",
+        "build-personas"
+      ],
+      "majority": "build-personas",
+      "ok": true
+    },
+    {
+      "id": "R11",
+      "expect": [
+        "build-personas"
+      ],
+      "picks": [
+        "build-personas",
+        "build-personas",
+        "build-personas"
+      ],
+      "majority": "build-personas",
+      "ok": true
+    },
+    {
+      "id": "R12",
+      "expect": [
+        "run-the-line"
+      ],
+      "picks": [
+        "run-the-line",
+        "run-the-line",
+        "run-the-line"
+      ],
+      "majority": "run-the-line",
+      "ok": true
+    },
+    {
+      "id": "R13",
+      "expect": [
+        "run-the-line"
+      ],
+      "picks": [
+        "run-the-line",
+        "run-the-line",
+        "run-the-line"
+      ],
+      "majority": "run-the-line",
+      "ok": true
+    },
+    {
+      "id": "R14",
+      "expect": [
+        "run-the-line"
+      ],
+      "picks": [
+        "run-the-line",
+        "run-the-line",
+        "run-the-line"
+      ],
+      "majority": "run-the-line",
+      "ok": true
+    },
+    {
+      "id": "R15",
+      "expect": [
+        "check-factory"
+      ],
+      "picks": [
+        "check-factory",
+        "check-factory",
+        "check-factory"
+      ],
+      "majority": "check-factory",
+      "ok": true
+    },
+    {
+      "id": "R16",
+      "expect": [
+        "check-factory"
+      ],
+      "picks": [
+        "check-factory",
+        "check-factory",
+        "check-factory"
+      ],
+      "majority": "check-factory",
+      "ok": true
+    },
+    {
+      "id": "R17",
+      "expect": [
+        "check-factory"
+      ],
+      "picks": [
+        "check-factory",
+        "check-factory",
+        "check-factory"
+      ],
+      "majority": "check-factory",
+      "ok": true
+    },
+    {
+      "id": "R18",
+      "expect": [
+        "feedback-to-idea"
+      ],
+      "picks": [
+        "feedback-to-idea",
+        "feedback-to-idea",
+        "feedback-to-idea"
+      ],
+      "majority": "feedback-to-idea",
+      "ok": true
+    },
+    {
+      "id": "R19",
+      "expect": [
+        "feedback-to-idea"
+      ],
+      "picks": [
+        "feedback-to-idea",
+        "feedback-to-idea",
+        "feedback-to-idea"
+      ],
+      "majority": "feedback-to-idea",
+      "ok": true
+    },
+    {
+      "id": "R20",
+      "expect": [
+        "feedback-to-idea"
+      ],
+      "picks": [
+        "feedback-to-idea",
+        "feedback-to-idea",
+        "feedback-to-idea"
+      ],
+      "majority": "feedback-to-idea",
+      "ok": true
+    },
+    {
+      "id": "R21",
+      "expect": [
+        "research-brief"
+      ],
+      "picks": [
+        "research-brief",
+        "research-brief",
+        "research-brief"
+      ],
+      "majority": "research-brief",
+      "ok": true
+    },
+    {
+      "id": "R22",
+      "expect": [
+        "research-brief"
+      ],
+      "picks": [
+        "research-brief",
+        "research-brief",
+        "research-brief"
+      ],
+      "majority": "research-brief",
+      "ok": true
+    },
+    {
+      "id": "R23",
+      "expect": [
+        "research-brief"
+      ],
+      "picks": [
+        "research-brief",
+        "research-brief",
+        "research-brief"
+      ],
+      "majority": "research-brief",
+      "ok": true
+    },
+    {
+      "id": "R24",
+      "expect": [
+        "idea-to-verdict"
+      ],
+      "picks": [
+        "idea-to-verdict",
+        "idea-to-verdict",
+        "idea-to-verdict"
+      ],
+      "majority": "idea-to-verdict",
+      "ok": true
+    },
+    {
+      "id": "R25",
+      "expect": [
+        "idea-to-verdict"
+      ],
+      "picks": [
+        "idea-to-verdict",
+        "idea-to-verdict",
+        "idea-to-verdict"
+      ],
+      "majority": "idea-to-verdict",
+      "ok": true
+    },
+    {
+      "id": "R26",
+      "expect": [
+        "convene-council"
+      ],
+      "picks": [
+        "convene-council",
+        "convene-council",
+        "convene-council"
+      ],
+      "majority": "convene-council",
+      "ok": true
+    },
+    {
+      "id": "R27",
+      "expect": [
+        "convene-council"
+      ],
+      "picks": [
+        "convene-council",
+        "convene-council",
+        "convene-council"
+      ],
+      "majority": "convene-council",
+      "ok": true
+    },
+    {
+      "id": "R28",
+      "expect": [
+        "convene-council"
+      ],
+      "picks": [
+        "convene-council",
+        "convene-council",
+        "convene-council"
+      ],
+      "majority": "convene-council",
+      "ok": true
+    },
+    {
+      "id": "R29",
+      "expect": [
+        "write-prd"
+      ],
+      "picks": [
+        "write-prd",
+        "write-prd",
+        "write-prd"
+      ],
+      "majority": "write-prd",
+      "ok": true
+    },
+    {
+      "id": "R30",
+      "expect": [
+        "write-prd"
+      ],
+      "picks": [
+        "write-prd",
+        "write-prd",
+        "write-prd"
+      ],
+      "majority": "write-prd",
+      "ok": true
+    },
+    {
+      "id": "R31",
+      "expect": [
+        "write-prd"
+      ],
+      "picks": [
+        "write-prd",
+        "write-prd",
+        "write-prd"
+      ],
+      "majority": "write-prd",
+      "ok": true
+    },
+    {
+      "id": "R32",
+      "expect": [
+        "grill-me"
+      ],
+      "picks": [
+        "grill-me",
+        "grill-me",
+        "grill-me"
+      ],
+      "majority": "grill-me",
+      "ok": true
+    },
+    {
+      "id": "R33",
+      "expect": [
+        "grill-me"
+      ],
+      "picks": [
+        "grill-me",
+        "grill-me",
+        "grill-me"
+      ],
+      "majority": "grill-me",
+      "ok": true
+    },
+    {
+      "id": "R34",
+      "expect": [
+        "grill-me"
+      ],
+      "picks": [
+        "grill-me",
+        "grill-me",
+        "grill-me"
+      ],
+      "majority": "grill-me",
+      "ok": true
+    },
+    {
+      "id": "R35",
+      "expect": [
+        "prd-to-stories"
+      ],
+      "picks": [
+        "prd-to-stories",
+        "prd-to-stories",
+        "prd-to-stories"
+      ],
+      "majority": "prd-to-stories",
+      "ok": true
+    },
+    {
+      "id": "R36",
+      "expect": [
+        "prd-to-stories"
+      ],
+      "picks": [
+        "prd-to-stories",
+        "prd-to-stories",
+        "prd-to-stories"
+      ],
+      "majority": "prd-to-stories",
+      "ok": true
+    },
+    {
+      "id": "R37",
+      "expect": [
+        "prd-to-stories"
+      ],
+      "picks": [
+        "prd-to-stories",
+        "prd-to-stories",
+        "prd-to-stories"
+      ],
+      "majority": "prd-to-stories",
+      "ok": true
+    },
+    {
+      "id": "R38",
+      "expect": [
+        "verify-before-send"
+      ],
+      "picks": [
+        "verify-before-send",
+        "verify-before-send",
+        "verify-before-send"
+      ],
+      "majority": "verify-before-send",
+      "ok": true
+    },
+    {
+      "id": "R39",
+      "expect": [
+        "verify-before-send"
+      ],
+      "picks": [
+        "verify-before-send",
+        "verify-before-send",
+        "verify-before-send"
+      ],
+      "majority": "verify-before-send",
+      "ok": true
+    },
+    {
+      "id": "R40",
+      "expect": [
+        "verify-before-send"
+      ],
+      "picks": [
+        "verify-before-send",
+        "verify-before-send",
+        "verify-before-send"
+      ],
+      "majority": "verify-before-send",
+      "ok": true
+    },
+    {
+      "id": "R41",
+      "expect": [
+        "grill-me"
+      ],
+      "picks": [
+        "grill-me",
+        "grill-me",
+        "grill-me"
+      ],
+      "majority": "grill-me",
+      "ok": true
+    },
+    {
+      "id": "R42",
+      "expect": [
+        "idea-to-verdict"
+      ],
+      "picks": [
+        "idea-to-verdict",
+        "idea-to-verdict",
+        "idea-to-verdict"
+      ],
+      "majority": "idea-to-verdict",
+      "ok": true
+    },
+    {
+      "id": "R43",
+      "expect": [
+        "research-brief"
+      ],
+      "picks": [
+        "research-brief",
+        "research-brief",
+        "research-brief"
+      ],
+      "majority": "research-brief",
+      "ok": true
+    },
+    {
+      "id": "R44",
+      "expect": [
+        "feedback-to-idea"
+      ],
+      "picks": [
+        "build-personas",
+        "build-personas",
+        "build-personas"
+      ],
+      "majority": "build-personas",
+      "ok": false
+    },
+    {
+      "id": "R45",
+      "expect": [
+        "factory-compass"
+      ],
+      "picks": [
+        "run-the-line",
+        "run-the-line",
+        "run-the-line"
+      ],
+      "majority": "run-the-line",
+      "ok": false
+    },
+    {
+      "id": "R46",
+      "expect": [
+        "check-factory"
+      ],
+      "picks": [
+        "check-factory",
+        "check-factory",
+        "check-factory"
+      ],
+      "majority": "check-factory",
+      "ok": true
+    },
+    {
+      "id": "R47",
+      "expect": [
+        "story-to-tests"
+      ],
+      "picks": [
+        "story-to-tests",
+        "story-to-tests",
+        "story-to-tests"
+      ],
+      "majority": "story-to-tests",
+      "ok": true
+    },
+    {
+      "id": "R48",
+      "expect": [
+        "story-to-tests"
+      ],
+      "picks": [
+        "story-to-tests",
+        "story-to-tests",
+        "story-to-tests"
+      ],
+      "majority": "story-to-tests",
+      "ok": true
+    },
+    {
+      "id": "R49",
+      "expect": [
+        "story-to-tests"
+      ],
+      "picks": [
+        "story-to-tests",
+        "story-to-tests",
+        "story-to-tests"
+      ],
+      "majority": "story-to-tests",
+      "ok": true
+    },
+    {
+      "id": "R50",
+      "expect": [
+        "build-basis"
+      ],
+      "picks": [
+        "build-basis",
+        "build-basis",
+        "build-basis"
+      ],
+      "majority": "build-basis",
+      "ok": true
+    },
+    {
+      "id": "R51",
+      "expect": [
+        "build-basis"
+      ],
+      "picks": [
+        "build-basis",
+        "build-basis",
+        "build-basis"
+      ],
+      "majority": "build-basis",
+      "ok": true
+    },
+    {
+      "id": "R52",
+      "expect": [
+        "check-basis"
+      ],
+      "picks": [
+        "check-basis",
+        "check-basis",
+        "check-basis"
+      ],
+      "majority": "check-basis",
+      "ok": true
+    },
+    {
+      "id": "R53",
+      "expect": [
+        "check-basis"
+      ],
+      "picks": [
+        "check-basis",
+        "check-basis",
+        "check-basis"
+      ],
+      "majority": "check-basis",
+      "ok": true
+    },
+    {
+      "id": "R54",
+      "expect": [
+        "write-scenarios"
+      ],
+      "picks": [
+        "write-scenarios",
+        "write-scenarios",
+        "write-scenarios"
+      ],
+      "majority": "write-scenarios",
+      "ok": true
+    },
+    {
+      "id": "R55",
+      "expect": [
+        "write-scenarios"
+      ],
+      "picks": [
+        "write-scenarios",
+        "write-scenarios",
+        "write-scenarios"
+      ],
+      "majority": "write-scenarios",
+      "ok": true
+    },
+    {
+      "id": "R56",
+      "expect": [
+        "domain-model"
+      ],
+      "picks": [
+        "domain-model",
+        "domain-model",
+        "domain-model"
+      ],
+      "majority": "domain-model",
+      "ok": true
+    },
+    {
+      "id": "R57",
+      "expect": [
+        "domain-model"
+      ],
+      "picks": [
+        "domain-model",
+        "domain-model",
+        "domain-model"
+      ],
+      "majority": "domain-model",
+      "ok": true
+    },
+    {
+      "id": "R58",
+      "expect": [
+        "domain-model"
+      ],
+      "picks": [
+        "domain-model",
+        "domain-model",
+        "domain-model"
+      ],
+      "majority": "domain-model",
+      "ok": true
+    },
+    {
+      "id": "R59",
+      "expect": [
+        "risk-register"
+      ],
+      "picks": [
+        "risk-register",
+        "risk-register",
+        "risk-register"
+      ],
+      "majority": "risk-register",
+      "ok": true
+    },
+    {
+      "id": "R60",
+      "expect": [
+        "risk-register"
+      ],
+      "picks": [
+        "risk-register",
+        "risk-register",
+        "risk-register"
+      ],
+      "majority": "risk-register",
+      "ok": true
+    },
+    {
+      "id": "R61",
+      "expect": [
+        "risk-register"
+      ],
+      "picks": [
+        "risk-register",
+        "risk-register",
+        "risk-register"
+      ],
+      "majority": "risk-register",
+      "ok": true
+    },
+    {
+      "id": "R62",
+      "expect": [
+        "prd-to-prototype"
+      ],
+      "picks": [
+        "prd-to-prototype",
+        "prd-to-prototype",
+        "prd-to-prototype"
+      ],
+      "majority": "prd-to-prototype",
+      "ok": true
+    },
+    {
+      "id": "R63",
+      "expect": [
+        "prd-to-prototype"
+      ],
+      "picks": [
+        "prd-to-prototype",
+        "prd-to-prototype",
+        "prd-to-prototype"
+      ],
+      "majority": "prd-to-prototype",
+      "ok": true
+    },
+    {
+      "id": "R64",
+      "expect": [
+        "design-lens-review"
+      ],
+      "picks": [
+        "design-lens-review",
+        "design-lens-review",
+        "design-lens-review"
+      ],
+      "majority": "design-lens-review",
+      "ok": true
+    },
+    {
+      "id": "R65",
+      "expect": [
+        "design-lens-review"
+      ],
+      "picks": [
+        "design-lens-review",
+        "design-lens-review",
+        "design-lens-review"
+      ],
+      "majority": "design-lens-review",
+      "ok": true
+    },
+    {
+      "id": "R66",
+      "expect": [
+        "user-panel-review"
+      ],
+      "picks": [
+        "user-panel-review",
+        "user-panel-review",
+        "user-panel-review"
+      ],
+      "majority": "user-panel-review",
+      "ok": true
+    },
+    {
+      "id": "R67",
+      "expect": [
+        "user-panel-review"
+      ],
+      "picks": [
+        "user-panel-review",
+        "user-panel-review",
+        "user-panel-review"
+      ],
+      "majority": "user-panel-review",
+      "ok": true
+    },
+    {
+      "id": "R68",
+      "expect": [
+        "leadership-review"
+      ],
+      "picks": [
+        "leadership-review",
+        "leadership-review",
+        "leadership-review"
+      ],
+      "majority": "leadership-review",
+      "ok": true
+    },
+    {
+      "id": "R69",
+      "expect": [
+        "leadership-review"
+      ],
+      "picks": [
+        "leadership-review",
+        "leadership-review",
+        "leadership-review"
+      ],
+      "majority": "leadership-review",
+      "ok": true
+    },
+    {
+      "id": "R70",
+      "expect": [
+        "behavioural-read"
+      ],
+      "picks": [
+        "behavioural-read",
+        "behavioural-read",
+        "behavioural-read"
+      ],
+      "majority": "behavioural-read",
+      "ok": true
+    },
+    {
+      "id": "R71",
+      "expect": [
+        "behavioural-read"
+      ],
+      "picks": [
+        "behavioural-read",
+        "behavioural-read",
+        "behavioural-read"
+      ],
+      "majority": "behavioural-read",
+      "ok": true
+    },
+    {
+      "id": "R72",
+      "expect": [
+        "decision-log"
+      ],
+      "picks": [
+        "decision-log",
+        "decision-log",
+        "decision-log"
+      ],
+      "majority": "decision-log",
+      "ok": true
+    },
+    {
+      "id": "R73",
+      "expect": [
+        "decision-log"
+      ],
+      "picks": [
+        "decision-log",
+        "decision-log",
+        "decision-log"
+      ],
+      "majority": "decision-log",
+      "ok": true
+    },
+    {
+      "id": "R74",
+      "expect": [
+        "log-correction"
+      ],
+      "picks": [
+        "log-correction",
+        "log-correction",
+        "log-correction"
+      ],
+      "majority": "log-correction",
+      "ok": true
+    },
+    {
+      "id": "R75",
+      "expect": [
+        "log-correction"
+      ],
+      "picks": [
+        "log-correction",
+        "log-correction",
+        "log-correction"
+      ],
+      "majority": "log-correction",
+      "ok": true
+    },
+    {
+      "id": "R76",
+      "expect": [
+        "convene-council"
+      ],
+      "picks": [
+        "convene-council",
+        "convene-council",
+        "convene-council"
+      ],
+      "majority": "convene-council",
+      "ok": true
+    },
+    {
+      "id": "R77",
+      "expect": [
+        "grill-me"
+      ],
+      "picks": [
+        "grill-me",
+        "grill-me",
+        "grill-me"
+      ],
+      "majority": "grill-me",
+      "ok": true
+    },
+    {
+      "id": "R78",
+      "expect": [
+        "verify-before-send"
+      ],
+      "picks": [
+        "verify-before-send",
+        "verify-before-send",
+        "verify-before-send"
+      ],
+      "majority": "verify-before-send",
+      "ok": true
+    },
+    {
+      "id": "R79",
+      "expect": [
+        "prd-to-stories"
+      ],
+      "picks": [
+        "prd-to-stories",
+        "prd-to-stories",
+        "prd-to-stories"
+      ],
+      "majority": "prd-to-stories",
+      "ok": true
+    },
+    {
+      "id": "R80",
+      "expect": [
+        "idea-to-verdict"
+      ],
+      "picks": [
+        "idea-to-verdict",
+        "idea-to-verdict",
+        "idea-to-verdict"
+      ],
+      "majority": "idea-to-verdict",
+      "ok": true
+    },
+    {
+      "id": "R81",
+      "expect": [
+        "stories-to-build"
+      ],
+      "picks": [
+        "stories-to-build",
+        "stories-to-build",
+        "stories-to-build"
+      ],
+      "majority": "stories-to-build",
+      "ok": true
+    },
+    {
+      "id": "R82",
+      "expect": [
+        "stories-to-build"
+      ],
+      "picks": [
+        "stories-to-build",
+        "stories-to-build",
+        "stories-to-build"
+      ],
+      "majority": "stories-to-build",
+      "ok": true
+    },
+    {
+      "id": "R83",
+      "expect": [
+        "stories-to-build"
+      ],
+      "picks": [
+        "stories-to-build",
+        "stories-to-build",
+        "stories-to-build"
+      ],
+      "majority": "stories-to-build",
+      "ok": true
+    },
+    {
+      "id": "R84",
+      "expect": [
+        "exploratory-qa"
+      ],
+      "picks": [
+        "exploratory-qa",
+        "exploratory-qa",
+        "exploratory-qa"
+      ],
+      "majority": "exploratory-qa",
+      "ok": true
+    },
+    {
+      "id": "R85",
+      "expect": [
+        "exploratory-qa"
+      ],
+      "picks": [
+        "exploratory-qa",
+        "exploratory-qa",
+        "exploratory-qa"
+      ],
+      "majority": "exploratory-qa",
+      "ok": true
+    },
+    {
+      "id": "R86",
+      "expect": [
+        "persona-uat"
+      ],
+      "picks": [
+        "persona-uat",
+        "persona-uat",
+        "persona-uat"
+      ],
+      "majority": "persona-uat",
+      "ok": true
+    },
+    {
+      "id": "R87",
+      "expect": [
+        "persona-uat"
+      ],
+      "picks": [
+        "persona-uat",
+        "persona-uat",
+        "persona-uat"
+      ],
+      "majority": "persona-uat",
+      "ok": true
+    },
+    {
+      "id": "R88",
+      "expect": [
+        "accessibility-audit"
+      ],
+      "picks": [
+        "accessibility-audit",
+        "accessibility-audit",
+        "accessibility-audit"
+      ],
+      "majority": "accessibility-audit",
+      "ok": true
+    },
+    {
+      "id": "R89",
+      "expect": [
+        "accessibility-audit"
+      ],
+      "picks": [
+        "accessibility-audit",
+        "accessibility-audit",
+        "accessibility-audit"
+      ],
+      "majority": "accessibility-audit",
+      "ok": true
+    },
+    {
+      "id": "R90",
+      "expect": [
+        "tests-to-bugs"
+      ],
+      "picks": [
+        "tests-to-bugs",
+        "tests-to-bugs",
+        "tests-to-bugs"
+      ],
+      "majority": "tests-to-bugs",
+      "ok": true
+    },
+    {
+      "id": "R91",
+      "expect": [
+        "tests-to-bugs"
+      ],
+      "picks": [
+        "tests-to-bugs",
+        "tests-to-bugs",
+        "tests-to-bugs"
+      ],
+      "majority": "tests-to-bugs",
+      "ok": true
+    },
+    {
+      "id": "R92",
+      "expect": [
+        "code-qa"
+      ],
+      "picks": [
+        "code-qa",
+        "code-qa",
+        "code-qa"
+      ],
+      "majority": "code-qa",
+      "ok": true
+    },
+    {
+      "id": "R93",
+      "expect": [
+        "code-qa"
+      ],
+      "picks": [
+        "code-qa",
+        "code-qa",
+        "code-qa"
+      ],
+      "majority": "code-qa",
+      "ok": true
+    },
+    {
+      "id": "R94",
+      "expect": [
+        "release-notes"
+      ],
+      "picks": [
+        "release-notes",
+        "release-notes",
+        "release-notes"
+      ],
+      "majority": "release-notes",
+      "ok": true
+    },
+    {
+      "id": "R95",
+      "expect": [
+        "release-notes"
+      ],
+      "picks": [
+        "release-notes",
+        "release-notes",
+        "release-notes"
+      ],
+      "majority": "release-notes",
+      "ok": true
+    },
+    {
+      "id": "R96",
+      "expect": [
+        "launch-pack"
+      ],
+      "picks": [
+        "launch-pack",
+        "launch-pack",
+        "launch-pack"
+      ],
+      "majority": "launch-pack",
+      "ok": true
+    },
+    {
+      "id": "R97",
+      "expect": [
+        "launch-pack"
+      ],
+      "picks": [
+        "launch-pack",
+        "launch-pack",
+        "launch-pack"
+      ],
+      "majority": "launch-pack",
+      "ok": true
+    },
+    {
+      "id": "R98",
+      "expect": [
+        "metrics-review"
+      ],
+      "picks": [
+        "metrics-review",
+        "metrics-review",
+        "metrics-review"
+      ],
+      "majority": "metrics-review",
+      "ok": true
+    },
+    {
+      "id": "R99",
+      "expect": [
+        "metrics-review"
+      ],
+      "picks": [
+        "metrics-review",
+        "metrics-review",
+        "metrics-review"
+      ],
+      "majority": "metrics-review",
+      "ok": true
+    },
+    {
+      "id": "R100",
+      "expect": [
+        "metrics-review"
+      ],
+      "picks": [
+        "metrics-review",
+        "metrics-review",
+        "metrics-review"
+      ],
+      "majority": "metrics-review",
+      "ok": true
+    }
+  ]
+}

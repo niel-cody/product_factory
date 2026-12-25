@@ -1,0 +1,73 @@
+Each fault tried again, three times each from fresh data, on a copy of build/ at commit daedee1, 2027-05-07.
+Driven by sending the same page requests a browser sends. Invented data only.
+F numbers are those in `tests/REL-001-verdict.md`.
+
+F01
+  try 1: pressed on the page showing 12:00 to 14:00; held now 2027-05-15T08:00:00Z to 2027-05-15T09:00:00Z, marks ["crib-05-15"]; 15 May: Open; traveller pressing Book reads: Waypoint Pay for your seat Trip Crib Goch ridge day Guide Ro
+  try 2: pressed on the page showing 12:00 to 14:00; held now 2027-05-15T08:00:00Z to 2027-05-15T09:00:00Z, marks ["crib-05-15"]; 15 May: Open; traveller pressing Book reads: Waypoint Pay for your seat Trip Crib Goch ridge day Guide Ro
+  try 3: pressed on the page showing 12:00 to 14:00; held now 2027-05-15T08:00:00Z to 2027-05-15T09:00:00Z, marks ["crib-05-15"]; 15 May: Open; traveller pressing Book reads: Waypoint Pay for your seat Trip Crib Goch ridge day Guide Ro
+
+F02
+  try 1: 15 May before: Closed; after: Open; page: Latest try Worked Some calenda
+  try 2: 15 May before: Closed; after: Open; page: Latest try Worked Some calenda
+  try 3: 15 May before: Closed; after: Open; page: Latest try Worked Some calenda
+
+F03
+  try 1: 17:00 at +02:00 is 16:00 in London; departure 08:30 to 16:30 on 18 May: Open; stored 2027-05-18T17:00:00
+  try 2: 17:00 at +02:00 is 16:00 in London; departure 08:30 to 16:30 on 18 May: Open; stored 2027-05-18T17:00:00
+  try 3: 17:00 at +02:00 is 16:00 in London; departure 08:30 to 16:30 on 18 May: Open; stored 2027-05-18T17:00:00
+
+F04
+  try 1: 15 May: Open; busy times held: 1; page reads: "Guide calendar Calendar connected. No departures closed. Your calendar last read Wed 12 May, 18:30. The latest try worked. Some calendars take a few hours to show changes. Connected calendars Taken a booking by phone? Close the da"
+  try 2: 15 May: Open; busy times held: 1; page reads: "Guide calendar Calendar connected. No departures closed. Your calendar last read Wed 12 May, 18:30. The latest try worked. Some calendars take a few hours to show changes. Connected calendars Taken a booking by phone? Close the da"
+  try 3: 15 May: Open; busy times held: 1; page reads: "Guide calendar Calendar connected. No departures closed. Your calendar last read Wed 12 May, 18:30. The latest try worked. Some calendars take a few hours to show changes. Connected calendars Taken a booking by phone? Close the da"
+
+F05
+  try 1: clearing one first: 2 closes; clearing one second: 1 closes
+  try 2: clearing one first: 2 closes; clearing one second: 1 closes
+  try 3: clearing one first: 2 closes; clearing one second: 1 closes
+
+F10_firstRead_on_1_July
+  try 1: counts {}, closingTimes {}; calendar still holds connectedAt 2027-05-12T17:30:00.000Z, firstRead {"closed":["crib-05-15","crib-05-18","lead-05-22","crib-05-25","glacier-05-28","tryfan-05-31"]}
+  try 2: counts {}, closingTimes {}; calendar still holds connectedAt 2027-05-12T17:30:00.000Z, firstRead {"closed":["crib-05-15","crib-05-18","lead-05-22","crib-05-25","glacier-05-28","tryfan-05-31"]}
+  try 3: counts {}, closingTimes {}; calendar still holds connectedAt 2027-05-12T17:30:00.000Z, firstRead {"closed":["crib-05-15","crib-05-18","lead-05-22","crib-05-25","glacier-05-28","tryfan-05-31"]}
+
+F15_departure_moved_while_removal_list_open
+  try 1: list showed: Sat 15 May; moved to 2027-06-05; after Remove: /guide "Guide calendar calendar.example.com removed. 1 departure is back on sale. Keep your real calendar somewhere else? Connect it, and Waypoint closes the departures it overlaps. This is optional. Connect a calendar May 2027 Fri 14 May Evening slate climb, Llanberi"; calendars 0; departure Open
+  try 2: list showed: Sat 15 May; moved to 2027-06-05; after Remove: /guide "Guide calendar calendar.example.com removed. 1 departure is back on sale. Keep your real calendar somewhere else? Connect it, and Waypoint closes the departures it overlaps. This is optional. Connect a calendar May 2027 Fri 14 May Evening slate climb, Llanberi"; calendars 0; departure Open
+  try 3: list showed: Sat 15 May; moved to 2027-06-05; after Remove: /guide "Guide calendar calendar.example.com removed. 1 departure is back on sale. Keep your real calendar somewhere else? Connect it, and Waypoint closes the departures it overlaps. This is optional. Connect a calendar May 2027 Fri 14 May Evening slate climb, Llanberi"; calendars 0; departure Open
+
+F16_new_hidden_id_same_hours
+  try 1: marked: Open; same hours, new hidden id: Closed, marks []
+  try 2: marked: Open; same hours, new hidden id: Closed, marks []
+  try 3: marked: Open; same hours, new hidden id: Closed, marks []
+
+F17_same_link_twice
+  try 1: calendars 2: calendar.example.com 1, calendar.example.com 2
+  try 2: calendars 2: calendar.example.com 1, calendar.example.com 2
+  try 3: calendars 2: calendar.example.com 1, calendar.example.com 2
+
+F11_F18_paying_after_a_close
+  try 1: trip page says Closed: true; pay page says closed: false; paid page has the warning: true, links or buttons in it: 0, "Message your guide": false
+  try 2: trip page says Closed: true; pay page says closed: false; paid page has the warning: true, links or buttons in it: 0, "Message your guide": false
+  try 3: trip page says Closed: true; pay page says closed: false; paid page has the warning: true, links or buttons in it: 0, "Message your guide": false
+
+F13_clash_departure_page
+  try 1: names Tom Reyes: true; "message" or "cancel" on it: false
+  try 2: names Tom Reyes: true; "message" or "cancel" on it: false
+  try 3: names Tom Reyes: true; "message" or "cancel" on it: false
+
+F19_link_without_https
+  try 1: bare link: "We could not open that link. Check it and try again."; empty box: "We could not open that link. Check it and try again."
+  try 2: bare link: "We could not open that link. Check it and try again."; empty box: "We could not open that link. Check it and try again."
+  try 3: bare link: "We could not open that link. Check it and try again."; empty box: "We could not open that link. Check it and try again."
+
+F20_reopen_button
+  try 1: Closed: true; Reopen button: true
+  try 2: Closed: true; Reopen button: true
+  try 3: Closed: true; Reopen button: true
+
+F08_back_after_paying
+  try 1: /bookings/booking-1; the page before it now: 404 Page not found; Your seats shows it booked: true
+  try 2: /bookings/booking-1; the page before it now: 404 Page not found; Your seats shows it booked: true
+  try 3: /bookings/booking-1; the page before it now: 404 Page not found; Your seats shows it booked: true

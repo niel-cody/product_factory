@@ -1,0 +1,8 @@
+measure,value,period,note
+pilot_guides_invited,50,2027-02-26,solo guides only; each lists five trips or more and keeps a calendar that publishes a feed
+bookings,1240,2026-11-30 to 2027-02-21,on the 50 guides' own departures
+double_bookings,43,2026-11-30 to 2027-02-21,tagged by support
+double_bookings_from_a_calendar_a_read_reaches,29,2026-11-30 to 2027-02-21,the guide's own calendar or another marketplace's
+double_bookings_from_elsewhere,14,2026-11-30 to 2027-02-21,phone and website sales and rotas; none unknown
+departure_days_open,2150,2026-11-30 to 2027-02-21,sum over the 50 guides
+guides_with_no_double_booking,27,2026-11-30 to 2027-02-21,

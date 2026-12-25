@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="design" content="DES-001">
+  <meta name="state" content="Look after connected calendars: partial: one calendar cannot be read">
+  <title>Look after connected calendars: partial: one calendar cannot be read</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="proto.js" defer></script>
+</head>
+<body>
+  <nav class="frame" aria-label="Prototype">
+    <p><b>4.3 Look after connected calendars</b>, step 3 of 6<br>Partial: one calendar cannot be read. Thu 13 May 2027, 16:20</p>
+    <p class="nav"><a href="index.html">Map</a> <a href="calendar-failed.html">Previous</a> <a href="message-not-read.html">Next</a>
+      <label for="marks"><input type="checkbox" id="marks"> Mark drafted words</label></p>
+  </nav>
+  <main>
+    <p class="brand">Waypoint</p>
+    <p class="back"><a href="calendar-failed.html"><span class="drafted">Guide calendar</span></a></p>
+    <h1><span class="drafted">Connected calendars</span></h1>
+    <p><span class="drafted">Waypoint reads each calendar every 30 minutes.</span></p>
+    <section class="cal">
+      <h2>calendar.example.com</h2>
+    <dl class="facts">
+      <div><dt><span class="drafted">Connected</span></dt><dd>Wed 12 May</dd></div>
+      <div><dt><span class="drafted">Last read</span></dt><dd>Thu 13 May, 14:05</dd></div>
+      <div><dt><span class="drafted">Latest try</span></dt><dd><span class="drafted">Did not work, 16:05</span></dd></div>
+    </dl>
+    <div class="error">
+      <p><strong><span class="drafted">We keep trying.</span></strong> <span class="drafted">Departures it closed stay closed. New busy times will not close anything, so close those dates by hand until it works.</span></p>
+    </div>
+    <p><span class="drafted">If the link has changed, connect the new one first, then remove this one. That way nothing reopens by mistake.</span></p>
+    <p><span data-source="PRD-002 rule 18">Some calendars take a few hours to show changes.</span></p>
+    <p><a class="btn second" href="connect-form.html"><span class="drafted">Connect a new link</span></a></p>
+    <p class="act"><a href="calendar-remove.html"><span class="drafted">Remove calendar.example.com</span></a></p>
+    </section>
+    <section class="cal">
+      <h2>climbs.example.org</h2>
+    <dl class="facts">
+      <div><dt><span class="drafted">Connected</span></dt><dd>Thu 13 May</dd></div>
+      <div><dt><span class="drafted">Last read</span></dt><dd>Thu 13 May, 16:05</dd></div>
+      <div><dt><span class="drafted">Latest try</span></dt><dd><span class="drafted">Worked</span></dd></div>
+    </dl>
+    <p><span data-source="PRD-002 rule 18">Some calendars take a few hours to show changes.</span></p>
+    <p class="act"><a href="#note"><span class="drafted">Remove climbs.example.org</span></a></p>
+    </section>
+  </main>
+  <aside class="note" id="note" aria-label="Note for reviewers">
+    <p><strong>Shows.</strong> Rules 17 and 18: the failed try shows, and closed departures stay closed.</p>
+    <p>Removing the old link first would put its departures back on sale (rule 20), so the screen gives the safe order. Busy times Waypoint already holds still close a new or moved departure (rule 28).</p>
+    <p><strong>Words.</strong> PRD for the slow calendar line; the rest drafted.</p>
+    <p><strong>Answered, Q-P10.</strong> How a guide replaces a broken link without putting closed departures back on sale. <strong>Answer:</strong> Connect the new link first, then remove the old one.</p>
+  </aside>
+</body>
+</html>

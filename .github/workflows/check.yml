@@ -1,0 +1,28 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: npm run check
+        env:
+          # The scrub terms live only in this repository secret, one term per line. Never commit them.
+          SCRUB_TERMS: ${{ secrets.SCRUB_TERMS }}
+          # A pull request from a fork cannot read secrets, so only a push must run the scrub.
+          SCRUB_REQUIRED: ${{ github.event_name == 'push' && '1' || '0' }}
+        run: npm run check
+      - name: Test the runner and the Waypoint app
+        run: npm test

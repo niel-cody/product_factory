@@ -1,0 +1,9 @@
+{
+  "name": "product-factory",
+  "description": "The product team you never had: a factory of skills that takes a product person from a raw idea to research, a tested spec, a prototype, stories, tests, a launch and a measured result.",
+  "author": { "name": "Pixie Dust Industries" },
+  "homepage": "https://pixiedustindustries.com",
+  "repository": "https://github.com/niel-cody/product_factory",
+  "license": "Apache-2.0",
+  "keywords": ["product management", "skills", "prd", "user stories", "personas", "research"]
+}

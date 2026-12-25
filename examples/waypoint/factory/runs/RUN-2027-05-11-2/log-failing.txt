@@ -1,0 +1,10 @@
+node --test on STORY-026, 028 and 029, before the log was fixed. Cut to names, differences and counts.
+not ok 46 - STORY-028 the log says nothing of any message, whatever its kind
+  error: |-
+not ok 67 - STORY-029 S20: on 1 July, nothing stored says when a calendar still connected closed a departure
+  error: |-
+    + actual - expected
+    +   '2027-05-12T17:35:00.000Z mail sent: clash, to robin',
+# tests 72
+# pass 70
+# fail 2

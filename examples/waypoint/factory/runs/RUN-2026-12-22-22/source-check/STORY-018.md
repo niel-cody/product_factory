@@ -1,0 +1,10 @@
+STORY-018 source check
+Fails:
+- c · The office's message is quoted in full twice: in AC4, and again in the Constraints row "Ruling, Sam Rivera, 2026-12-22, on the office's message". Screen words are quoted in full once per story, and a second copy drifts. The row also dresses PRD text as a person's ruling: the words sit in PRD-001 D48, Who and when, which says D48 is "Not a root decision", so they are a PRD line, not a ruling with a decision file. Drop the row and let AC4 quote the words with D48 as its line, as it already does; or cut the row's quote to "..." with "Words: AC4".
+- g · Constraints, Rule 11 row, says "Home: STORY-013 for the first three". This story's own Out of scope hands "Rule 11, third sentence, all but its reminder" to STORY-023, and only "the third sentence's reminder" to STORY-013. Opened, STORY-023 keeps "third sentence (AC1, AC4)", and STORY-013's own Out of scope hands that same part to STORY-023. So the row names one home and the Out of scope line another for most of the third sentence. Write "Home: STORY-013 for the first two sentences and the third's reminder; STORY-023 for the rest of the third". For the set's sweep: STORY-013's Rule 11 row also says it holds the "first three sentences" while its Out of scope hands the third, bar the reminder, to STORY-023.
+- c · The brief's Done says that with no guide logins "AC1 is dropped as D13's Why says, and AC3 by the story's own reading". AC4 says "this criterion drops with AC1", and First tests leave AC4 "pending if guides have no login". The Done copy drops AC4. Add "and AC4 with AC1" to Done, or point Done to the criteria's own Q10 lines.
+Conflicts:
+- None found. Rule 11, rows 2 and 8, D13, D48, DEC-015 and DEC-020 call 11 agree on who records a leaving and who is told.
+Not read:
+- None that the story cites. PRD-001 D48 names a run file as where its words were given; not opened, as a run file is not a source, and D48's own text in the approved PRD holds the words AC4 quotes.
+Passes: a, b, d, e, f, h

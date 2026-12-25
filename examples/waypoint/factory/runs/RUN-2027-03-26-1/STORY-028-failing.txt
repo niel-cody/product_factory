@@ -1,0 +1,37 @@
+node --test test/STORY-028.test.mjs, before STORY-028's code was written. Cut to names, errors and counts.
+not ok 1 - STORY-028 S01: a read that closes a departure leaves its four bookings, and shows the clash
+  error: |-
+    Expected values to be strictly equal:
+ok 2 - STORY-028 S17: nothing is refunded, and the travellers are sent nothing
+ok 3 - STORY-028 S18: once closed, a new traveller can neither start a checkout nor pay
+not ok 4 - STORY-028 S03: a held seat and a checkout under way can both still be paid, and both are told
+  error: |-
+    Expected values to be strictly equal:
+not ok 5 - STORY-028 S05: a seat held after the close can be paid, and the email says the date has closed
+  error: 'Trip: Ridge walk Guide: Robin Ashdown Date: Thu 20 May, 09:00 to 13:00 Seats: 1 Paid: £90'
+not ok 6 - STORY-028 S06: three clashes in one read make one message, with no busy times in it
+  error: |-
+    Expected values to be strictly equal:
+ok 7 - STORY-028 S08: closing a departure with no bookings and no held seats sends nothing
+not ok 8 - STORY-028 S09: a held seat that is then paid is the same clash, so no second message
+  error: |-
+    Expected values to be strictly equal:
+not ok 9 - STORY-028 S19: the busy time goes, and the clash leaves the list
+  error: |-
+    Expected values to be strictly equal:
+not ok 10 - STORY-028 S11: the busy time comes back, which is a new clash and a second message
+  error: |-
+    Expected values to be strictly equal:
+not ok 11 - STORY-028 S10: a checkout paid just after the close is listed at the next read
+  error: |-
+    Expected values to be strictly equal:
+not ok 12 - STORY-028 S12: closed by hand only, a guide with a calendar connected: the traveller is told
+  error: |-
+    The expression evaluated to a falsy value:
+ok 13 - STORY-028 S13: paid while still open, at 08:59, the traveller is told nothing more
+ok 14 - STORY-028 S14: closed by hand, no calendar connected: the traveller is told nothing more
+ok 15 - STORY-028 S15: on the trip page, a date a calendar closed looks exactly like one closed by hand
+ok 16 - STORY-028 S16: no traveller page or email calls availability synced, live or real time
+# tests 16
+# pass 7
+# fail 9

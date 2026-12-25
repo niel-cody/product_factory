@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="design" content="DES-001">
+  <meta name="state" content="Run the guide calendar: refused: reopen while busy">
+  <title>Run the guide calendar: refused: reopen while busy</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="proto.js" defer></script>
+</head>
+<body>
+  <nav class="frame" aria-label="Prototype">
+    <p><b>3.1 Run the guide calendar</b>, step 1 of 3<br>Refused: reopen while busy. Wed 12 May 2027, 18:50</p>
+    <p class="nav"><a href="index.html">Map</a> <a href="clash-changed.html">Previous</a> <a href="calendar-reopened.html">Next</a>
+      <label for="marks"><input type="checkbox" id="marks"> Mark drafted words</label></p>
+  </nav>
+  <main>
+    <p class="brand">Waypoint</p>
+    <p class="back"><a href="calendar-closed.html"><span class="drafted">Guide calendar</span></a></p>
+    <h1>Crib Goch ridge day</h1>
+    <dl class="facts">
+      <div><dt><span class="drafted">Departure</span></dt><dd>Tue 18 May, 08:30 to 16:30</dd></div>
+      <div><dt><span class="drafted">Calendar busy</span></dt><dd>10:00 to 12:00</dd></div>
+      <div><dt><span class="drafted">Seats</span></dt><dd><span class="drafted">0 of 3 booked</span></dd></div>
+      <div><dt><span class="drafted">State</span></dt><dd><span data-source="PRD-002 rule 9">Closed</span></dd></div>
+    </dl>
+    <p><a class="btn second" href="#refusal"><span class="drafted">Reopen</span></a></p>
+    <div class="error" id="refusal" role="alert">
+      <p><span data-source="PRD-002 rule 15">This time is busy in calendar.example.com. Change it there first.</span> <span data-source="PRD-002 rule 15">It then opens by itself.</span></p>
+      <p><span class="drafted">We next read it by 19:05.</span> <span data-source="PRD-002 rule 18">Some calendars take a few hours to show changes.</span></p>
+    </div>
+  </main>
+  <aside class="note" id="note" aria-label="Note for reviewers">
+    <p><strong>Shows.</strong> Rule 15: nobody can reopen it while a calendar shows the time as busy.</p>
+    <p>The guide has just tapped Reopen. The refusal is announced as an alert. Where two calendars are busy, it names both, numbered if they share a site (rule 6). If the guide had also closed the departure by hand, “It then opens by itself.” would not show.</p>
+    <p><strong>Words.</strong> PRD for the refusal and the slow calendar line; the rest drafted.</p>
+  </aside>
+</body>
+</html>

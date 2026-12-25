@@ -1,0 +1,36 @@
+name: A skill got it wrong
+description: Tell us what a skill did, what it should have done, and the evidence.
+labels: [correction]
+body:
+  - type: markdown
+    attributes:
+      value: Run `log-correction` first. It drafts this report on your machine with private details stripped, so you never paste your own work here.
+  - type: input
+    id: skill
+    attributes:
+      label: Which skill
+      placeholder: prd-to-stories
+    validations:
+      required: true
+  - type: textarea
+    id: did
+    attributes:
+      label: What it did
+    validations:
+      required: true
+  - type: textarea
+    id: should
+    attributes:
+      label: What it should have done
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: The standard, source or example that shows the right answer. No private data.
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and model
+      placeholder: Claude Code, Opus

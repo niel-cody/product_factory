@@ -1,0 +1,15 @@
+{
+  "name": "pixie-dust-industries",
+  "owner": { "name": "Pixie Dust Industries" },
+  "metadata": {
+    "description": "Free, open-source skills from Pixie Dust Industries."
+  },
+  "plugins": [
+    {
+      "name": "product-factory",
+      "source": "./",
+      "description": "The product team you never had: from raw idea to research, spec, prototype, stories, tests, launch and measured result, with a person signing off everything that counts.",
+      "license": "Apache-2.0"
+    }
+  ]
+}

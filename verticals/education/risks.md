@@ -1,0 +1,27 @@
+# Risks: education
+
+Checked: 2026-12-23, by web search, by an agent that did not write it. Rows were compared with search extracts and later changes sought; the pages could not be opened. Open the source before relying on a row, and ask a local lawyer.
+
+If a trigger matches your product, run `risk-register` before the PRD is approved.
+
+## Rules that set off a risk review
+
+| Rule and place | Kind | What sets it off | What it asks of a product | Source |
+|---|---|---|---|---|
+| FERPA, US | Data | A school shares student records with you without each parent's consent | Do a job the school would otherwise do, under its direct control, and use records for nothing else. New supplier rules are planned | [Education Department](https://studentprivacy.ed.gov/faq/who-school-official-under-ferpa), [law firm on the agenda](https://www.nixonpeabody.com/insights/alerts/2026/07/14/department-of-education-sets-2026-higher-ed-rule-agenda) |
+| COPPA, US | Data | Collecting personal data online from under-13s | Parental consent. A school may agree for parents, for educational use only: that is FTC policy, not in the 2025 rule. A written retention policy, since 22 April 2026 | [Rule](https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule), [FTC policy](https://www.ftc.gov/system/files/ftc_gov/pdf/Policy%20Statement%20of%20the%20Federal%20Trade%20Commission%20on%20Education%20Technology.pdf) |
+| Student data law, California | Data | A product made and marketed for K-12 schools | No targeted adverts, selling student data, or profiles beyond school purposes. From 1 January 2027 AB 1159 widens it, limits AI training on student data and lets students sue. College rules start 1 July 2027. Other states differ | [Section 22584](https://california.public.law/codes/business_and_professions_code_section_22584), [AB 1159](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1159), [law firm on it](https://www.lcwlegal.com/news/ab-1159-expands-student-data-privacy-protections-and-restricts-the-use-of-student-information-for-artificial-intelligence/) |
+| Children's code, UK | Data, safety | Under-18s are likely to use it, at home, or at school if you shape how the data is used | Meet the code and assess the risk. Since 5 February 2026 you must also weigh how children are best protected. An edtech code is being discussed | [ICO](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/the-children-s-code-and-education-technologies-edtech/), [the 2025 Act](https://www.legislation.gov.uk/ukpga/2025/18/section/81), [its start date](https://www.legislation.gov.uk/uksi/2026/82/regulation/2/made), [ICO, June 2026](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/06/ico-statement-on-edtech-examined-report/) |
+| Children's Online Privacy Code, Australia | Data | Online services under-18s are likely to use, learning apps included | Check who is a child, or protect everyone as one. Parents' permission for under-15s, and deletion on request, were in the draft: check the final code. Applies from 10 December 2027 | [OAIC](https://www.oaic.gov.au/news/media-centre/landmark-code-sets-new-standard-for-childrens-online-privacy), [the final code](https://www.oaic.gov.au/privacy/privacy-for-kids/privacy-childrens-online-privacy-code-2026) |
+| AI Act, EU | Regulation | AI that decides admission, marks or steers learning, sets a level, or watches for cheating in tests | High-risk duties from 2 December 2027, moved from August 2026. Reading emotions from faces or voices is already banned in education, except for medical or safety reasons | [Annex III](https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3), [Article 5](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5), [the change of date](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf) |
+| Safeguarding, England | Safety | Schools or colleges use it | The school holds the duty and will ask about filtering, monitoring and who can contact a child. The September 2026 edition applies: check the date of the latest version | [DfE](https://www.gov.uk/government/publications/keeping-children-safe-in-education--2), [filtering](https://www.gov.uk/guidance/meeting-digital-and-technology-standards-in-schools-and-colleges/filtering-and-monitoring-core-standard) |
+| Generative AI standards, England | Safety | AI that writes or talks, used in schools | Standards updated 19 January 2026, now covering thinking skills and manipulation | [DfE](https://www.gov.uk/government/publications/generative-ai-product-safety-standards) |
+| Web access, US | Regulation | State schools, colleges and universities, and products they use | WCAG 2.1 AA, a web access standard, by 26 April 2027, or 2028 for areas under 50,000 people. New K-12 rules are being considered | [Justice Department](https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web) |
+
+## Questions to ask early
+
+- Who agreed to the use of this child's data, and can they withdraw?
+- Can an adult reach a child here, and who would see it?
+- Does a result change a grade or a place? Who hears the appeal?
+- What happens to records when pupils leave?
+- Add to "always stop and ask": marks, messages to children, sharing records, training a model on pupil work.
