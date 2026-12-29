@@ -64,5 +64,6 @@ The done-when lines for the contract, by the kind of thing being made. Take the 
 
 - The record changed is the one meant, confirmed by its id rather than a similar title.
 - The action happened, and the record now shows it.
+- Only the fields the contract names were changed; other problems on the record are reported.
 - The action's light was respected: Amber and Red waited for a yes.
 - If the adapter's tool was not reachable, the change was written to files instead and the hand-back says so.

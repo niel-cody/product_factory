@@ -2,6 +2,11 @@
 
 Newest first. Dates are when the work was done.
 
+## 2026-12-29: drive keeps its edits to the request
+
+- `drive` touches only what its contract needs. Anything else that looks wrong goes in the hand-back under "Noticed, left alone".
+- In planned mode, each step of the plan carries a check, and the next step waits for it to pass.
+
 ## 2026-12-25: a repo of its own
 
 - The factory now has its own repo, with nothing in it but the factory. Install it in Claude Code as a plugin.

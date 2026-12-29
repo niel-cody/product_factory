@@ -37,10 +37,20 @@ Pick the lightest mode that fits, and say which in the plan.
 | Mode | When | How |
 |---|---|---|
 | Direct | The ask is plain, the scope has edges, and it fits in this session | Do it |
-| Planned | Several connected steps or outputs | The plan in the contract is the checklist |
+| Planned | Several connected steps or outputs | The plan is the checklist, each step with its check (below) |
 | Exploratory | Nobody yet knows which option is best | Compare options, separate fact from judgement, and land on a recommendation |
 | Long | A measurable end, several stages, a risk of stopping halfway | Keep the contract at the top of each reply and work until done or blocked |
 | Repeat | The same operation over many items | Set a maximum count and a stop rule; check each pass made progress |
+
+In planned mode, each step names something you can look at to know it worked:
+
+```text
+1. Pull the payout complaints from the interviews → verify: each one quotes its line in the source file.
+2. Merge them into IDEA-002 → verify: the idea lists every new source, and nothing else in it changed.
+3. Recount the evidence share → verify: the figure matches the labels when counted again.
+```
+
+"Check it looks right" is not a check. If a check fails, fix that step before starting the next.
 
 A repeat with no maximum, or an exploration with no recommendation at the end, is unfinished work.
 
@@ -52,7 +62,7 @@ Ask only when the answer is not in the conversation, the workspace or the files 
 - it is a personal or strategic call that belongs to the person;
 - it would trigger an Amber or Red action.
 
-Otherwise make the low-risk, reversible choice and state it in the contract.
+Otherwise make the low-risk, reversible choice and state it in the contract. Doubt alone is not a reason to ask.
 
 ## The hand-back
 
@@ -61,8 +71,9 @@ Completed: two ideas filed and one merged into IDEA-002.
 Outputs: ideas/IDEA-003-guide-payout-timing.md, ideas/IDEA-004-weather-cancellations.md;
 IDEA-002 gained one source.
 Verified: each idea checked against its done-when lines; verify-before-send GRADE: pass LIGHT: green.
+Noticed, left alone: one interview quote is credited to two different guides.
 Waiting for you: nothing.
 Limits: the weather idea rests on one interview, so its evidence share is 0.33.
 ```
 
-Leave out "Waiting for you" or "Limits" only when there is truly nothing to say. Never close with an offer of more help; the hand-back is the end.
+Leave out "Noticed, left alone", "Waiting for you" or "Limits" only when there is truly nothing to say. Never close with an offer of more help; the hand-back is the end.

@@ -18,7 +18,7 @@ One block per workflow step. Each says what the step did, why it matters, and wh
 
 - **What it did:** wrote the goal, scope, done criteria, constraints and what needs your sign-off, plus a plan.
 - **Why it matters:** a written finish line stops work drifting and makes "done" a check, not an opinion.
-- **Watch for:** vague done-when lines. "Looks good" cannot be checked; "every metric has a baseline" can.
+- **Watch for:** vague done-when lines. "Looks good" cannot be checked; "every metric has a baseline" can. The same goes for the check beside each step of a plan.
 
 ## 4. Play it back for a yes
 
@@ -30,7 +30,7 @@ One block per workflow step. Each says what the step did, why it matters, and wh
 
 - **What it did:** ran the right skills in order, and stopped at anything that needs your sign-off.
 - **Why it matters:** each skill carries a standard, so the work meets the bar a specialist would set.
-- **Watch for:** staged changes waiting for you. A yes to the goal is not a yes to sending or deleting.
+- **Watch for:** staged changes waiting for you. A yes to the goal is not a yes to sending or deleting. Watch too for helpful extras: an edit you did not ask for is one more thing to review.
 
 ## 6. Verify
 
